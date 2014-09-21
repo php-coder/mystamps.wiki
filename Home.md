@@ -9,7 +9,7 @@ These materials will be useful for developers who want to get started or just to
 ## Tests:
 * [[How to run unit tests (Java)|unit-tests]]
 * [[How to run unit tests (JavaScript)|unit-tests-js]]
-* [[Hot to run integration tests|integration-tests]]
+* [[How to run integration tests|integration-tests]]
 
 ## Quality:
 * [[How to check by CheckStyle|checkstyle]]
