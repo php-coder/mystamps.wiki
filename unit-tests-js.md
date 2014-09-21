@@ -11,3 +11,7 @@ Tests' results will be printed on console.
 ## Where to find tests' code
 
 Tests are written on JavaScript and located under `src/test/javascript` directory.
+
+## Links
+
+* [Jasmine Maven Plugin](http://searls.github.io/jasmine-maven-plugin/)
