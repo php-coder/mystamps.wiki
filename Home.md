@@ -6,18 +6,18 @@ These materials will be useful for developers who want to get started or just to
 * [[Description of project's dependencies|project-dependencies]]
 * [[What's the difference between profiles|profiles]]
 
-## About tests:
+## Tests:
 * [[How to run unit tests (Java)|unit-tests]]
 * [[How to run unit tests (JavaScript)|unit-tests-js]]
 * [[Hot to run integration tests|integration-tests]]
 
-## About quality:
+## Quality:
 * [[How to check by CheckStyle|checkstyle]]
 * [[How to check by PMD/CPD|pmd-cpd]]
 * [[How to calculate code coverage|code-coverage]]
 * [[How to check presence of license headers|check-license-header]]
 
-About documentation:
+## Documentation/API:
 * [[How to generate JavaDoc|javadoc]]
 
 P.S. Documentation process is in progress, so stay tuned!
