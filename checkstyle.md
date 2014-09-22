@@ -11,6 +11,7 @@ Results will be printed on console. HTML report will be available at `target/sit
 ## Configuration
 
 Configuration file: `src/main/config/checkstyle.xml`
+
 Suppressions file: `src/main/config/checkstyle-suppressions.xml`
 
 ## Links
