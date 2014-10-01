@@ -2,6 +2,10 @@
 
 ## How to run
 
+    mvn checkstyle:check
+
+In case you want to have an HTML report:
+
     mvn checkstyle:checkstyle
 
 ## Where to find results
