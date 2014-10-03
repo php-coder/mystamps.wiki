@@ -1,5 +1,9 @@
-| groupId                         | artifactId                       | Description |
-| ------------------------------- | -------------------------------- | ----------- |
+# Description of project's dependencies
+
+## For web-application
+
+| groupId                            | artifactId                           | Description |
+| ---------------------------------- | ------------------------------------ | ----------- |
 | `org.mortbay.jetty`                | `servlet-api`                        |  |
 | `javax.inject`                     | `javax.inject`                       |  |
 | `javax.mail`                       | `javax.mail-api`                     |  |
@@ -31,15 +35,9 @@
 | `org.webjars`                      | `bootstrap`                          |  |
 | `org.webjars`                      | `jquery`                             |  |
 | `org.projectlombok`                | `lombok`                             |  |
-| `org.testng`                       | `testng`                             |  |
-| `org.spockframework`               | `spock-core`                         |  |
 | `cglib`                            | `cglib-nodep`                        |  |
-| `org.easytesting`                  | `fest-assert-core`                   |  |
 | `org.springframework`              | `spring-test`                        |  |
-| `org.togglz`                       | `togglz-testing`                     |  |
-| `org.subethamail`                  | `subethasmtp`                        |  |
 | `com.sun.mail`                     | `javax.mail`                         |  |
-| `org.seleniumhq.selenium`          | `selenium-java`                      |  |
 | `xml-apis`                         | `xml-apis`                           |  |
 | `org.hibernate`                    | `hibernate-validator`                |  |
 | `org.slf4j`                        | `slf4j-api`                          |  |
@@ -49,3 +47,19 @@
 | `mysql`                            | `mysql-connector-java`               |  |
 | `org.springframework`              | `spring-jdbc`                        |  |
 | `com.h2database`                   | `h2`                                 |  |
+
+## For unit tests
+
+| groupId                            | artifactId                           | Description |
+| ---------------------------------- | ------------------------------------ | ----------- |
+| `org.spockframework`               | `spock-core`                         |  |
+| `org.togglz`                       | `togglz-testing`                     |  |
+
+## For integration tests
+
+| groupId                            | artifactId                           | Description |
+| ---------------------------------- | ------------------------------------ | ----------- |
+| `org.testng`                       | `testng`                             |  |
+| `org.easytesting`                  | `fest-assert-core`                   |  |
+| `org.seleniumhq.selenium`          | `selenium-java`                      |  |
+| `org.subethamail`                  | `subethasmtp`                        |  |
