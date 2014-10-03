@@ -14,7 +14,7 @@ List of affected files will be printed on console.
 
 ## Configuration
 
-Configuration file: `src/main/config/license_header.txt`
+Header template: `src/main/config/license_header.txt`
 
 ## Links
 
