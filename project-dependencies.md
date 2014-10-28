@@ -40,6 +40,7 @@
 | `com.sun.mail`                     | `javax.mail`                         |  |
 | `xml-apis`                         | `xml-apis`                           |  |
 | `org.hibernate`                    | `hibernate-validator`                |  |
+| `org.hibernate`                    | `hibernate-validator-annotation-processor` | [Hibernate Validator Annotation Processor](http://docs.jboss.org/hibernate/validator/5.1/reference/en-US/html_single/#validator-annotation-processor) used only during compilation for checking correctness of placement of validation annotations |
 | `org.slf4j`                        | `slf4j-api`                          |  |
 | `org.slf4j`                        | `jcl-over-slf4j`                     |  |
 | `org.slf4j`                        | `slf4j-log4j12`                      |  |
