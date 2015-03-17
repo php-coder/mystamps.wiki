@@ -5,7 +5,7 @@ These materials will be useful for developers who want to get started or just to
 ## General themes
 * [[Description of project's dependencies|project-dependencies]]
 * [[What's the difference between profiles|profiles]]
-* [[Step by step installation guide for empty server|manual_installation_process]]
+* [[Step by step installation guide on empty server|manual_installation_process]]
 
 ## Tests
 * [[How to run unit tests (Java)|unit-tests]]
