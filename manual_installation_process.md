@@ -108,5 +108,5 @@ removed ‘/etc/nginx/conf.d/example_ssl.conf’
 ```
 coder@my-server$ sudo mkdir /data/backups
 coder@my-server$ sudo chown mystamps:mystamps /data/backups
-mystamps@my-server$ mysqldump --single-transaction --opt -u mystamps -p mystamps >mysql_backup_mystamps_$(date +%Y%m%d-%H%M%S).sql
+mystamps@my-server$ mysqldump --single-transaction --opt -u mystamps -p mystamps >/data/backups/mysql_backup_mystamps_$(date +%Y%m%d-%H%M%S).sql
 ```
