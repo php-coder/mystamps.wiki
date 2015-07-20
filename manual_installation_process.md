@@ -77,7 +77,7 @@ mysql> FLUSH PRIVILEGES;
 ## Restoring database backup (optional)
 
 ```
-user@home$  scp /path/to/backups/mysql_backup_mystamps_20140430-231001.sql.bz2 coder@my-server:~
+user@home$ scp /path/to/backups/mysql_backup_mystamps_20140430-231001.sql.bz2 coder@my-server:~
 coder@my-server$ bzcat mysql_backup_mystamps_20140430-231001.sql.bz2 |  mysql -u mystamps -p mystamps
 coder@my-server$ rm -fv mysql_backup_mystamps_20140430-231001.sql.bz2
 ```
