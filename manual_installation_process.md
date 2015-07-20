@@ -1,6 +1,6 @@
 # Step by step installation guide of production server
 
-# Create unprivileged user
+# Creating unprivileged user
 
 ```
 root@my-server# useradd coder --create-home --shell /bin/bash --comment 'Slava Semushin'
@@ -9,7 +9,21 @@ root@my-server# vim /etc/sudoers.d/01_coder
 coder ALL=(ALL) NOPASSWD: ALL
 root@my-server# chmod 0440 /etc/sudoers.d/01_coder
 ```
-# Install MySQL server
+# Upgrading operating system
+
+```
+coder@my-server$ sudo apt-get update
+coder@my-server$ sudo apt-get upgrade
+coder@my-server$ sudo apt-get clean
+```
+
+And if reboot is required:
+
+```
+coder@my-server$ sudo reboot
+```
+
+# Installing MySQL server
 
 ```
 coder@my-server$ sudo apt-get install mysql-server-5.5
@@ -23,7 +37,7 @@ mysql> CREATE USER mystamps@localhost IDENTIFIED BY 'p@assword';
 mysql> GRANT ALL PRIVILEGES ON mystamps.* TO mystamps@localhost;
 mysql> FLUSH PRIVILEGES;
 ```
-# Restore backup (optional)
+# Restoring backup (optional)
 
 ```
 user@home$  scp /path/to/backups/mysql_backup_mystamps_20140430-231001.sql.bz2 coder@my-server:~
