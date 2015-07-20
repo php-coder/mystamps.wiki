@@ -2,7 +2,7 @@
 
 This instruction is an example of setting up production server on Ubuntu 14.04. from scratch.
 
-# Creating unprivileged user
+# Creating unprivileged user for accessing the server
 
 ```
 root@my-server# useradd coder --create-home --shell /bin/bash --comment 'Slava Semushin'
@@ -10,6 +10,13 @@ root@my-server# passwd coder
 root@my-server# vim /etc/sudoers.d/01_coder
 coder ALL=(ALL) NOPASSWD: ALL
 root@my-server# chmod 0440 /etc/sudoers.d/01_coder
+```
+
+# Creating unprivileged user for running application
+
+```
+$ sudo mkdir /data
+$ sudo useradd mystamps --comment 'MyStamps' --home /data/mystamps --create-home
 ```
 
 # Configuring hostname
