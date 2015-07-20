@@ -56,3 +56,14 @@ coder@my-server$ sudo apt-get update
 coder@my-server$ sudo apt-get install -y oracle-java8-installer oracle-java8-set-default
 ```
 
+# Installing nginx
+
+```
+coder@my-server$ echo "deb http://nginx.org/packages/ubuntu/ $(lsb_release -cs) nginx" | sudo tee /etc/apt/sources.list.d/nginx.list
+coder@my-server$ curl http://nginx.org/keys/nginx_signing.key | sudo apt-key add -
+coder@my-server$ sudo apt-get update
+coder@my-server$ sudo apt-get install nginx
+coder@my-server$ sudo rm -fv /etc/nginx/conf.d/*
+removed ‘/etc/nginx/conf.d/default.conf’
+removed ‘/etc/nginx/conf.d/example_ssl.conf’
+```
