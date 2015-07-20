@@ -1,0 +1,32 @@
+# Step by step installation guide of production server
+
+# Create unprivileged user
+
+```
+root@my-server# useradd coder --create-home --shell /bin/bash --comment 'Slava Semushin'
+root@my-server# passwd coder
+root@my-server# vim /etc/sudoers.d/01_coder
+coder ALL=(ALL) NOPASSWD: ALL
+root@my-server# chmod 0440 /etc/sudoers.d/01_coder
+```
+# Install MySQL server
+
+```
+coder@my-server$ sudo apt-get install mysql-server-5.5
+coder@my-server$ sudo vim /etc/mysql/conf.d/utf8.cnf
+[mysqld]
+character_set_server=utf8
+coder@my-server$ sudo service mysql restart
+coder@my-server$ sudo mysql -u root -p
+mysql> CREATE DATABASE mystamps CHARACTER SET utf8;
+mysql> CREATE USER mystamps@localhost IDENTIFIED BY 'p@assword';
+mysql> GRANT ALL PRIVILEGES ON mystamps.* TO mystamps@localhost;
+mysql> FLUSH PRIVILEGES;
+```
+# Restore backup (optional)
+
+```
+user@home$  scp /path/to/backups/mysql_backup_mystamps_20140430-231001.sql.bz2 coder@my-server:~
+coder@my-server$ bzcat mysql_backup_mystamps_20140430-231001.sql.bz2 |  mysql -u mystamps -p mystamps
+coder@my-server$ rm -fv mysql_backup_mystamps_20140430-231001.sql.bz2
+```
