@@ -102,3 +102,11 @@ coder@my-server$ sudo rm -fv /etc/nginx/conf.d/*
 removed ‘/etc/nginx/conf.d/default.conf’
 removed ‘/etc/nginx/conf.d/example_ssl.conf’
 ```
+
+## Creating first backup
+
+``
+coder@my-server$ sudo mkdir /data/backups
+coder@my-server$ sudo chown mystamps:mystamps /data/backups
+mystamps@my-server$ mysqldump --single-transaction --opt -u mystamps -p mystamps >mysql_backup_mystamps_$(date +%Y%m%d-%H%M%S).sql
+```
