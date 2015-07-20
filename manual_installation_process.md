@@ -15,8 +15,8 @@ root@my-server# chmod 0440 /etc/sudoers.d/01_coder
 # Creating unprivileged user for running application
 
 ```
-$ sudo mkdir /data
-$ sudo useradd mystamps --comment 'MyStamps' --home /data/mystamps --create-home
+root@my-server# mkdir /data
+root@my-server# useradd mystamps --comment 'MyStamps' --home /data/mystamps --create-home
 ```
 
 # Configuring hostname
