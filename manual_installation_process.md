@@ -2,7 +2,7 @@
 
 This instruction is an example of setting up production server on Ubuntu 14.04. from scratch.
 
-# Creating unprivileged user for accessing the server
+## Creating unprivileged user for accessing the server
 
 ```
 root@my-server# useradd coder --create-home --shell /bin/bash --comment 'Slava Semushin'
@@ -12,14 +12,14 @@ coder ALL=(ALL) NOPASSWD: ALL
 root@my-server# chmod 0440 /etc/sudoers.d/01_coder
 ```
 
-# Creating unprivileged user for running application
+## Creating unprivileged user for running application
 
 ```
 root@my-server# mkdir /data
 root@my-server# useradd mystamps --comment 'MyStamps' --home /data/mystamps --create-home
 ```
 
-# Configuring hostname
+## Configuring hostname
 
 ```
 coder@my-server$ sudo vim /etc/hostname
@@ -31,7 +31,7 @@ coder@my-server$ sudo vim /etc/hosts
 +127.0.1.1       my-stamps.ru
 ```
 
-# Configuring SSH
+## Configuring SSH
 
 ```
 coder@my-server$ sudo vim /etc/ssh/sshd_config
@@ -46,7 +46,7 @@ coder@my-server$ sudo vim /etc/ssh/sshd_config
 coder@my-server$ sudo service ssh reload
 ```
 
-# Upgrading operating system
+## Upgrading operating system
 
 ```
 coder@my-server$ sudo apt-get update
@@ -60,7 +60,7 @@ And if reboot is required:
 coder@my-server$ sudo reboot
 ```
 
-# Installing MySQL server
+## Installing MySQL server
 
 ```
 coder@my-server$ sudo apt-get install mysql-server-5.5
@@ -74,7 +74,7 @@ mysql> CREATE USER mystamps@localhost IDENTIFIED BY 'p@assword';
 mysql> GRANT ALL PRIVILEGES ON mystamps.* TO mystamps@localhost;
 mysql> FLUSH PRIVILEGES;
 ```
-# Restoring database backup (optional)
+## Restoring database backup (optional)
 
 ```
 user@home$  scp /path/to/backups/mysql_backup_mystamps_20140430-231001.sql.bz2 coder@my-server:~
@@ -82,7 +82,7 @@ coder@my-server$ bzcat mysql_backup_mystamps_20140430-231001.sql.bz2 |  mysql -u
 coder@my-server$ rm -fv mysql_backup_mystamps_20140430-231001.sql.bz2
 ```
 
-# Installing JDK
+## Installing JDK
 
 ```
 coder@my-server$ sudo apt-get install -y software-properties-common
@@ -91,7 +91,7 @@ coder@my-server$ sudo apt-get update
 coder@my-server$ sudo apt-get install -y oracle-java8-installer oracle-java8-set-default
 ```
 
-# Installing nginx
+## Installing nginx
 
 ```
 coder@my-server$ echo "deb http://nginx.org/packages/ubuntu/ $(lsb_release -cs) nginx" | sudo tee /etc/apt/sources.list.d/nginx.list
