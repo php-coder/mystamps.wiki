@@ -46,3 +46,13 @@ user@home$  scp /path/to/backups/mysql_backup_mystamps_20140430-231001.sql.bz2 c
 coder@my-server$ bzcat mysql_backup_mystamps_20140430-231001.sql.bz2 |  mysql -u mystamps -p mystamps
 coder@my-server$ rm -fv mysql_backup_mystamps_20140430-231001.sql.bz2
 ```
+
+# Installing JDK
+
+```
+coder@my-server$ sudo apt-get install -y software-properties-common
+coder@my-server$ sudo add-apt-repository ppa:webupd8team/java
+coder@my-server$ sudo apt-get update
+coder@my-server$ sudo apt-get install -y oracle-java8-installer oracle-java8-set-default
+```
+
