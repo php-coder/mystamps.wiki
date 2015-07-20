@@ -103,7 +103,68 @@ removed ‘/etc/nginx/conf.d/default.conf’
 removed ‘/etc/nginx/conf.d/example_ssl.conf’
 ```
 
-## Creating first backup
+## Setting up application
+
+### Building application
+
+```
+user@home$ git clone https://github.com/php-coder/mystamps.git
+user@home$ cd mystamps
+user@home$ mvn clean package
+```
+
+### Copying application
+
+```
+user@home$ scp target/mystamps.war coder@my-server:/tmp
+coder@my-server$ sudo mv /tmp/mystamps.war /data/mystamps
+coder@my-server$ sudo chown mystamps:mystamps /data/mystamps/mystamps.war
+coder@my-server$ sudo chmod 755 /data/mystamps/mystamps.war
+```
+
+### Setting up log directories
+
+```
+coder@my-server$ sudo mkdir /data/logs
+coder@my-server$ sudo chown mystamps:mystamps /data/logs
+coder@my-server$ sudo chgrp nginx /data/logs
+coder@my-server$ sudo chmod 775 /data/logs
+```
+
+### Setting up upload directory
+
+```
+coder@my-server$ sudo mkdir /data/uploads
+coder@my-server$ sudo chown mystamps:mystamps /data/uploads
+```
+
+And if you have backup of uploaded files:
+
+```
+user@home$ scp -r /path/to/uploads coder@my-server:/tmp
+coder@my-server$ sudo mv /tmp/uploads/* /data/uploads
+coder@my-server$ rm -rfv /tmp/uploads
+coder@my-server$ sudo chown -R mystamps:mystamps /data/uploads
+```
+
+### Setting up init script
+
+```
+coder@my-server$ sudo ln -s /data/mystamps/mystamps.war /etc/init.d/mystamps
+coder@my-server$ sudo update-rc.d mystamps defaults
+```
+
+### Running application
+
+```
+coder@my-server$ sudo -u mystamps service mystamps start
+```
+
+### Configuring nginx
+
+TBD
+
+## Creating first database backup
 
 ```
 coder@my-server$ sudo mkdir /data/backups
