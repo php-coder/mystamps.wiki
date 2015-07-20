@@ -11,6 +11,34 @@ root@my-server# vim /etc/sudoers.d/01_coder
 coder ALL=(ALL) NOPASSWD: ALL
 root@my-server# chmod 0440 /etc/sudoers.d/01_coder
 ```
+
+# Configuring hostname
+
+```
+coder@my-server$ sudo vim /etc/hostname
+-vm97429.local
++my-stamps.ru
+coder@my-server$ sudo vim /etc/hosts
+-127.0.1.1       ubuntu-20140330.flops.ru        ubuntu-20140330
+-10.7.40.29      vm97429.local
++127.0.1.1       my-stamps.ru
+```
+
+# Configuring SSH
+
+```
+coder@my-server$ sudo vim /etc/ssh/sshd_config
+-PermitRootLogin yes
++PermitRootLogin no
++DebianBanner no
+-#PasswordAuthentication yes
++PasswordAuthentication no
++PubkeyAuthentication yes
++AllowUsers coder
++UseDNS no
+coder@my-server$ sudo service ssh reload
+```
+
 # Upgrading operating system
 
 ```
