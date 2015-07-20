@@ -39,7 +39,7 @@ mysql> CREATE USER mystamps@localhost IDENTIFIED BY 'p@assword';
 mysql> GRANT ALL PRIVILEGES ON mystamps.* TO mystamps@localhost;
 mysql> FLUSH PRIVILEGES;
 ```
-# Restoring backup (optional)
+# Restoring database backup (optional)
 
 ```
 user@home$  scp /path/to/backups/mysql_backup_mystamps_20140430-231001.sql.bz2 coder@my-server:~
