@@ -172,6 +172,10 @@ coder@my-server$ sudo chown mystamps:mystamps /data/backups
 mystamps@my-server$ mysqldump --single-transaction --opt -u mystamps -p mystamps >/data/backups/mysql_backup_mystamps_$(date +%Y%m%d-%H%M%S).sql
 ```
 
+## Installing NewRelic agent for application monitoring
+
+TBD
+
 ## Installing NewRelic agent for server monitoring
 
 Follow the [instructions from official site](https://docs.newrelic.com/docs/servers/new-relic-servers-linux/installation-configuration/servers-installation-ubuntu-debian#apt):
