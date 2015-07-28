@@ -171,3 +171,23 @@ coder@my-server$ sudo mkdir /data/backups
 coder@my-server$ sudo chown mystamps:mystamps /data/backups
 mystamps@my-server$ mysqldump --single-transaction --opt -u mystamps -p mystamps >/data/backups/mysql_backup_mystamps_$(date +%Y%m%d-%H%M%S).sql
 ```
+
+## Installing NewRelic agent for server monitoring
+
+Follow the [instructions from official site](https://docs.newrelic.com/docs/servers/new-relic-servers-linux/installation-configuration/servers-installation-ubuntu-debian#apt):
+
+```
+coder@my-server$ echo 'deb http://apt.newrelic.com/debian/ newrelic non-free' | sudo tee /etc/apt/sources.list.d/newrelic.list
+coder@my-server$ wget -O- https://download.newrelic.com/548C16BF.gpg | sudo apt-key add -
+coder@my-server$ sudo apt-get update
+coder@my-server$ sudo apt-get install -y newrelic-sysmond
+coder@my-server$ sudo vim /etc/newrelic/nrsysmond.cfg
+-#license_key=REPLACE_WITH_REAL_KEY
++license_key=xxxxxxxxxxxxxxxxxxxx
+-#disable_nfs=false
++disable_nfs=true
+-#disable_docker=false
++disable_docker=true
+coder@my-server$ sudo update-rc.d newrelic-sysmond defaults
+coder@my-server$ sudo update-rc.d newrelic-sysmond enable
+```
