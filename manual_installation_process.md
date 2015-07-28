@@ -194,4 +194,5 @@ coder@my-server$ sudo vim /etc/newrelic/nrsysmond.cfg
 +disable_docker=true
 coder@my-server$ sudo update-rc.d newrelic-sysmond defaults
 coder@my-server$ sudo update-rc.d newrelic-sysmond enable
+coder@my-server$ sudo rm -fv /var/log/newrelic/php_agent.log /var/log/newrelic/newrelic-daemon.log
 ```
