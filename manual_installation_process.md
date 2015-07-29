@@ -194,3 +194,35 @@ coder@my-server$ sudo vim /etc/newrelic/nrsysmond.cfg
 +disable_docker=true
 coder@my-server$ sudo rm -fv /var/log/newrelic/php_agent.log /var/log/newrelic/newrelic-daemon.log
 ```
+
+## Installing Logentries agent for centralized logging
+
+```
+coder@my-server$ echo 'deb http://rep.logentries.com/ trusty main' | sudo tee /etc/apt/sources.list.d/logentries.list
+coder@my-server$ gpg --keyserver pgp.mit.edu --recv-keys C43C79AD && gpg -a --export C43C79AD | sudo apt-key add -
+coder@my-server$ sudo apt-get update
+coder@my-server$ sudo apt-get install -y logentries
+coder@my-server$ sudo le register
+Account key is required. Enter your Logentries login credentials or specify the account key with --account-key parameter.
+Email: xxx@example.org
+Password:
+Registered yyyy (yyyy.org)
+coder@my-server$ sudo apt-get install -y logentries-daemon
+coder@my-server$ sudo le follow /data/logs/mystamps.log
+coder@my-server$ sudo le follow /data/logs/nginx.log
+coder@my-server$ sudo le follow /data/logs/nginx-static.log
+coder@my-server$ sudo le follow /var/log/auth.log
+coder@my-server$ sudo le follow /var/log/kern.log
+coder@my-server$ sudo le follow /var/log/mysql.err
+coder@my-server$ sudo le follow /var/log/mysql.log
+coder@my-server$ sudo le follow /var/log/newrelic/nrsysmond.log
+coder@my-server$ sudo le follow /var/log/ufw.log
+coder@my-server$ sudo le follow /var/log/syslog
+coder@my-server$ sudo le follow /var/log/mail.log
+coder@my-server$ sudo le follow /var/log/mail.err
+coder@my-server$ sudo le follow /var/log/nginx/access.log
+coder@my-server$ sudo le follow /var/log/nginx/error.log
+coder@my-server$ sudo le follow /var/log/mysql/error.log --name mysql-error.log
+coder@my-server$ sudo service logentries restart
+```
+
