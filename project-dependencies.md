@@ -5,7 +5,6 @@
 | groupId                            | artifactId                           | Description |
 | ---------------------------------- | ------------------------------------ | ----------- |
 | `org.mortbay.jetty`                | `servlet-api`                        |  |
-| `javax.inject`                     | `javax.inject`                       |  |
 | `javax.mail`                       | `javax.mail-api`                     |  |
 | `javax.validation`                 | `validation-api`                     |  |
 | `org.hibernate.javax.persistence`  | `hibernate-jpa-2.1-api`              |  |
