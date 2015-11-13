@@ -3,6 +3,7 @@
 These materials will be useful for developers who want to get started or just to understand what's going on. So, welcome!
 
 ## General themes
+* [[Our team|team-members]]
 * [[Description of project's dependencies|project-dependencies]] (outdated)
 * [[What's the difference between profiles|profiles]]
 * [[Step by step installation guide on empty server|manual_installation_process]] (incomplete)
