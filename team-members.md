@@ -17,4 +17,3 @@
 * [cssru](https://github.com/cssru) (Sergey Chechenev)
 * [serg-m](https://github.com/serg-m) (Sergei)
 * [PI-Victor](https://github.com/PI-Victor) (Ionut Palade)
-* Dmitriy Bulynenkov
