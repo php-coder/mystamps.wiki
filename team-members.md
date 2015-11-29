@@ -1,13 +1,15 @@
 # Our team
 
-## Closed at least 5 tickets
+## Closed at least 10 tickets
 
 * [php-coder](https://github.com/php-coder) (Slava Semushin)
+
+## Closed at least 5 tickets
 
 ## Closed at least one ticket
 
 * [aarexer](https://github.com/aarexer) (Aleksandr Kuchuk, 4 tickets)
-* [AleksSPb](https://github.com/AleksSPb) (Alexander Parkhomenko, 3 tickets)
+* [AleksSPb](https://github.com/AleksSPb) (Alexander Parkhomenko, 4 tickets)
 * [flexjoy](https://github.com/flexjoy) (Sergey Cherepanov, 1 ticket)
 * [ivanosipov95](https://github.com/ivanosipov95) (Ivan Osipov, 1 ticket)
 * [518coder](https://github.com/518coder) (Ruslan, 1 ticket)
