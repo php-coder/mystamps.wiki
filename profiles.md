@@ -8,8 +8,9 @@ A: We choose what profile will be use by setting profile property in spring-boot
 
 Q: what the differences?
 
-| test                       | prod              |
-| -------------------------- | ----------------- |
-|                            |                   |
+|Properties                  | test                       | prod              |
+|----------------------------| -------------------------- | ----------------- |
+|Database                    | H2 in memory               | MySQL             |
+|Where we store stamp images(ImagePersistenceStrategy) | DB | Server filesystem directory |
 
 
