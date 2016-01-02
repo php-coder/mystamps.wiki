@@ -169,6 +169,7 @@ TBD
 ```
 coder@my-server$ sudo mkdir /data/backups
 coder@my-server$ sudo chown mystamps:mystamps /data/backups
+
 mystamps@my-stamps:~$ vim /data/mystamps/.my.cnf
 [client]
 user = mystamps
