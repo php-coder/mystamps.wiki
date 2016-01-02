@@ -164,12 +164,20 @@ coder@my-server$ sudo -u mystamps service mystamps start
 
 TBD
 
-## Creating first database backup
+## Configuring database backup
 
 ```
 coder@my-server$ sudo mkdir /data/backups
 coder@my-server$ sudo chown mystamps:mystamps /data/backups
-mystamps@my-server$ mysqldump --single-transaction --opt -u mystamps -p mystamps >/data/backups/mysql_backup_mystamps_$(date +%Y%m%d-%H%M%S).sql
+mystamps@my-stamps:~$ vim /data/mystamps/.my.cnf
+[client]
+user = mystamps
+password = p@assword
+mystamps@my-stamps:~$ chmod 600 .my.cnf
+
+user@home$ scp /path/to/mystamps/repo/src/main/config/cron/mystamps coder@my-server:/tmp
+coder@my-server$ sudo mv /tmp/mystamps /etc/cron.d
+coder@my-server$ sudo chown root:root /etc/cron.d/mystamps
 ```
 
 ## Installing NewRelic agent for application monitoring
@@ -225,4 +233,3 @@ coder@my-server$ sudo le follow /var/log/nginx/error.log
 coder@my-server$ sudo le follow /var/log/mysql/error.log --name mysql-error.log
 coder@my-server$ sudo service logentries restart
 ```
-
