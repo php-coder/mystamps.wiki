@@ -15,7 +15,8 @@
 
 ## Install and configure IDEA
 
-TBD
+1. [Install IntelliJ IDEA Community Edition](https://www.jetbrains.com/idea/download/)
+2. Install requires plugins: [Lombok Plugin](https://plugins.jetbrains.com/plugin/6317) and [Cucumber for Java](https://plugins.jetbrains.com/plugin/7212)
 
 ## Other
 
