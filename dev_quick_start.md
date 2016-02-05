@@ -16,7 +16,9 @@
 ## Install and configure IDEA
 
 1. [Install IntelliJ IDEA Community Edition](https://www.jetbrains.com/idea/download/)
-2. Install requires plugins: [Lombok Plugin](https://plugins.jetbrains.com/plugin/6317) and [Cucumber for Java](https://plugins.jetbrains.com/plugin/7212)
+2. Install required plugins: [Lombok Plugin](https://plugins.jetbrains.com/plugin/6317) and [Cucumber for Java](https://plugins.jetbrains.com/plugin/7212)
+3. [Import MyStamps project into IDEA](https://www.jetbrains.com/idea/help/importing-project-from-maven-model.html#2)
+4. **TODO**: Configure IDEA
 
 ## Other
 
