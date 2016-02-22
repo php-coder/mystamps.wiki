@@ -19,4 +19,3 @@
 ## Working on their first commit
 
 * [serg-m](https://github.com/serg-m) (Sergei)
-* [PI-Victor](https://github.com/PI-Victor) (Ionut Palade)
