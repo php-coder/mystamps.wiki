@@ -13,12 +13,12 @@ Follow the recommendations:
 
 ### Integration tests
 
-When you're adding/modifying methods in `ru.mystamps.web.service` classes you should also add/update unit tests for this code. However, if you didn't provide unit tests then I'm asking you to [create an issue](https://github.com/php-coder/mystamps/issues/new) for adding them later.
+When you're adding/modifying application behavior (and especially when it's visible to user) you should also add/update integration tests for this. However, if you didn't provide integration tests then I'm asking you to [create an issue](https://github.com/php-coder/mystamps/issues/new) for adding them later.
 
 Follow the recommendations:
 - Add title by template: `Add integration tests for <short case description>`
 - Add labels: `techdebt`, `area/integration tests`
-- Add cases with steps that should be tested
+- Describe cases with steps that should be tested
 
 ## Remove merged branch
 
