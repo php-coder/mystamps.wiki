@@ -19,6 +19,7 @@ Follow the recommendations:
 - Add title by template: `Add integration tests for <short case description>`
 - Add labels: `techdebt`, `area/integration tests`
 - Describe cases with steps that should be tested
+- Append to line to comment: `Tech debt for: <commit> (#<issueNumber>)`
 
 ## Remove merged branch
 
