@@ -20,7 +20,6 @@
 | `org.apache.commons`               | `commons-lang3`                      |  |
 | `commons-beanutils`                | `commons-beanutils`                  |  |
 | `commons-io`                       | `commons-io`                         |  |
-| `commons-collections`              | `commons-collections`                |  |
 | `org.thymeleaf`                    | `thymeleaf-spring4`                  |  |
 | `org.thymeleaf.extras`             | `thymeleaf-extras-springsecurity3`   |  |
 | `com.github.heneke.thymeleaf`      | `thymeleaf-extras-togglz`            |  |
