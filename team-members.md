@@ -3,10 +3,9 @@
 ## Closed at least 10 tickets
 
 * [php-coder](https://github.com/php-coder) (Slava Semushin)
+* [cssru](https://github.com/cssru) (Sergey Chechenev, 10 tickets)
 
 ## Closed at least 5 tickets
-
-* [cssru](https://github.com/cssru) (Sergey Chechenev, 9 tickets)
 
 ## Closed at least one ticket
 
