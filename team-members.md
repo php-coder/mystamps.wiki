@@ -1,8 +1,15 @@
 # Our team
 
-## Closed at least 10 tickets
+## Closed at least 100 tickets
 
 * [php-coder](https://github.com/php-coder) (Slava Semushin)
+
+## Closed at least 50 tickets
+
+## Closed at least 25 tickets
+
+## Closed at least 10 tickets
+
 * [cssru](https://github.com/cssru) (Sergey Chechenev, 10 tickets)
 
 ## Closed at least 5 tickets
