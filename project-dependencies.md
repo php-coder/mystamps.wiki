@@ -7,16 +7,11 @@
 | `org.mortbay.jetty`                | `servlet-api`                        |  |
 | `javax.mail`                       | `javax.mail-api`                     |  |
 | `javax.validation`                 | `validation-api`                     |  |
-| `org.hibernate.javax.persistence`  | `hibernate-jpa-2.1-api`              |  |
 | `org.springframework`              | `spring-webmvc`                      |  |
-| `org.springframework`              | `spring-orm`                         |  |
 | `org.springframework`              | `spring-tx`                          |  |
 | `org.springframework`              | `spring-context-support`             |  |
-| `org.springframework.data`         | `spring-data-jpa`                    |  |
 | `org.springframework.security`     | `spring-security-web`                |  |
 | `org.springframework.security`     | `spring-security-config`             |  |
-| `org.hibernate`                    | `hibernate-core`                     |  |
-| `org.hibernate`                    | `hibernate-entitymanager`            |  |
 | `org.apache.commons`               | `commons-lang3`                      |  |
 | `commons-beanutils`                | `commons-beanutils`                  |  |
 | `commons-io`                       | `commons-io`                         |  |
@@ -36,7 +31,6 @@
 | `cglib`                            | `cglib-nodep`                        |  |
 | `org.springframework`              | `spring-test`                        |  |
 | `com.sun.mail`                     | `javax.mail`                         |  |
-| `xml-apis`                         | `xml-apis`                           |  |
 | `org.hibernate`                    | `hibernate-validator`                |  |
 | `org.hibernate`                    | `hibernate-validator-annotation-processor` | [Hibernate Validator Annotation Processor](http://docs.jboss.org/hibernate/validator/5.1/reference/en-US/html_single/#validator-annotation-processor) used only during compilation for checking correctness of placement of validation annotations |
 | `org.slf4j`                        | `slf4j-api`                          |  |
