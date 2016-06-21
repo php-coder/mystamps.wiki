@@ -119,7 +119,7 @@ user@home$ mvn clean package
 user@home$ scp target/mystamps.war coder@my-server:/tmp
 coder@my-server$ sudo mv /tmp/mystamps.war /data/mystamps
 coder@my-server$ sudo chown mystamps:mystamps /data/mystamps/mystamps.war
-coder@my-server$ sudo chmod 755 /data/mystamps/mystamps.war
+coder@my-server$ sudo chmod 700 /data/mystamps/mystamps.war
 ```
 
 ### Setting up log directories
