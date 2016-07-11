@@ -11,6 +11,8 @@ Follow the recommendations:
 - Add labels: `techdebt`, `area/unit tests`
 - Fill comment by template: `Tech debt for: <commit> (#<issueNumber>)`
 
+Hint: for a very trivial methods you can generate unit test by using this Go code: https://play.golang.org/p/cRZE41eoL2
+
 ### Integration tests
 
 When you're adding/modifying application behavior (and especially when it's visible to user) you should also add/update integration tests for this. However, if you didn't provide integration tests then I'm asking you to [create an issue](https://github.com/php-coder/mystamps/issues/new) for adding them later.
