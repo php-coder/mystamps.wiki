@@ -25,3 +25,4 @@
 ## Working on their first commit
 
 * [serg-m](https://github.com/serg-m) (Sergei)
+* [azorinmsu](https://github.com/azorinmsu)(Aleksandr Zorin)
