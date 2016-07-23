@@ -66,6 +66,7 @@ coder@my-server$ sudo service ssh reload
 coder@my-server$ sudo apt-get update
 coder@my-server$ sudo apt-get upgrade
 coder@my-server$ sudo apt-get clean
+coder@my-server$ sudo apt-get remove -y nano
 ```
 
 And if reboot is required:
@@ -204,6 +205,23 @@ user@home$ scp /path/to/mystamps/repo/src/main/config/cron/mystamps coder@my-ser
 coder@my-server$ sudo mv /tmp/mystamps /etc/cron.d
 coder@my-server$ sudo chown root:root /etc/cron.d/mystamps
 ```
+
+## Installing Apticron
+
+```
+coder@my-server$ sudo apt-get install -y apticron
+coder@my-server$ sudoedit /etc/apticron/apticron.conf
+-#EMAIL="root"
++EMAIL='slava.semushin@gmail.com'
+SYSTEM='my-stamps.ru'
+CUSTOM_FROM='apticron@my-stamps.ru'
+
+$ sudo apt-get install -y exim4
+$ sudo dpkg-reconfigure exim4-config
+# choose type "internet"
+```
+
+See also [How To Install the Send-Only Mail Server "Exim"](https://www.digitalocean.com/community/tutorials/how-to-install-the-send-only-mail-server-exim-on-ubuntu-12-04)
 
 ## Installing NewRelic agent for application monitoring
 
