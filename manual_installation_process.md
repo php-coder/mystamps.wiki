@@ -1,6 +1,6 @@
 # Step by step installation guide of production server
 
-This instruction is an example of setting up production server on Ubuntu 14.04. from scratch.
+This instruction is an example of setting up production server on Ubuntu 16.04. from scratch.
 
 ## Creating unprivileged user for accessing the server
 
