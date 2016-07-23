@@ -37,6 +37,8 @@ coder@my-server$ sudo vim /etc/hosts
 
 ## Configuring SSH
 
+**Attention:** before proceed you must create and copy certificates for users `coder` and `mystamps`.
+
 ```
 coder@my-server$ sudo vim /etc/ssh/sshd_config
 -PermitRootLogin yes
@@ -45,7 +47,7 @@ coder@my-server$ sudo vim /etc/ssh/sshd_config
 -#PasswordAuthentication yes
 +PasswordAuthentication no
 +PubkeyAuthentication yes
-+AllowUsers coder
++AllowUsers coder mystamps
 +UseDNS no
 coder@my-server$ sudo service ssh reload
 ```
