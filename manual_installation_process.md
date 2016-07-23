@@ -39,6 +39,14 @@ coder@my-server$ sudo vim /etc/hosts
 
 **Attention:** before proceed you must create and copy certificates for users `coder` and `mystamps`.
 
+For example:
+```
+coder@my-server$ mkdir .ssh
+coder@my-server$ chmod 700 .ssh
+coder@my-server$ vim .ssh/authorized_keys
+coder@my-server$ chmod 600 .ssh/authorized_keys
+```
+
 ```
 coder@my-server$ sudo vim /etc/ssh/sshd_config
 -PermitRootLogin yes
