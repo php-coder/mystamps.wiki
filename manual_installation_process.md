@@ -98,6 +98,8 @@ coder@my-server$ rm -fv mysql_backup_mystamps_20140430-231001.sql.bz2
 
 ## Installing JDK
 
+**OUTDATED:** use `php-coder.oraclejdk` Ansible role instead.
+
 ```
 coder@my-server$ sudo apt-get install -y software-properties-common
 coder@my-server$ sudo add-apt-repository ppa:webupd8team/java
@@ -106,6 +108,8 @@ coder@my-server$ sudo apt-get install -y oracle-java8-installer oracle-java8-set
 ```
 
 ## Installing nginx
+
+**OUTDATED:** use `php-coder.nginx` Ansible role instead.
 
 ```
 coder@my-server$ echo "deb http://nginx.org/packages/ubuntu/ $(lsb_release -cs) nginx" | sudo tee /etc/apt/sources.list.d/nginx.list
