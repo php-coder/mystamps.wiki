@@ -74,10 +74,16 @@ And if reboot is required:
 coder@my-server$ sudo reboot
 ```
 
+## Installing fail2ban
+
+```
+coder@my-server$ sudo apt-get install -y fail2ban
+```
+
 ## Installing MySQL server
 
 ```
-coder@my-server$ sudo apt-get install mysql-server-5.5
+coder@my-server$ sudo apt-get install -y mysql-server-5.5
 coder@my-server$ sudo vim /etc/mysql/conf.d/utf8.cnf
 [mysqld]
 character_set_server=utf8
