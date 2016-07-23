@@ -216,9 +216,10 @@ coder@my-server$ sudoedit /etc/apticron/apticron.conf
 SYSTEM='my-stamps.ru'
 CUSTOM_FROM='apticron@my-stamps.ru'
 
-$ sudo apt-get install -y exim4
-$ sudo dpkg-reconfigure exim4-config
+coder@my-server$ sudo apt-get install -y exim4
+coder@my-server$ sudo dpkg-reconfigure exim4-config
 # choose type "internet"
+coder@my-server$ echo "This is a test." | mail -s Testing slava.semushin@gmail.com
 ```
 
 See also [How To Install the Send-Only Mail Server "Exim"](https://www.digitalocean.com/community/tutorials/how-to-install-the-send-only-mail-server-exim-on-ubuntu-12-04)
