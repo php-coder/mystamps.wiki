@@ -23,6 +23,8 @@ root@my-server# useradd mystamps --comment 'MyStamps' --home /data/mystamps --cr
 
 ## Configuring hostname
 
+This step is optional. You just need to be sure that your host has correct name and you can ping `my-stamps.ru` from the server.
+
 ```
 coder@my-server$ sudo vim /etc/hostname
 -vm97429.local
