@@ -162,12 +162,16 @@ coder@my-server$ sudo chmod 775 /data/logs
 
 ### Setting up upload directory
 
+**OUTDATED:** use `mystamps-app` Ansible role instead.
+
 ```
 coder@my-server$ sudo mkdir /data/uploads
 coder@my-server$ sudo chown mystamps:mystamps /data/uploads
 ```
 
-And if you have backup of uploaded files:
+### Restoring uploaded files (optional)
+
+If you have backup of uploaded files:
 
 ```
 user@home$ scp -r /path/to/uploads coder@my-server:/tmp
@@ -178,6 +182,8 @@ coder@my-server$ sudo chown -R mystamps:mystamps /data/uploads
 
 ### Setting up init script
 
+**OUTDATED:** use `mystamps-app` Ansible role instead.
+
 ```
 coder@my-server$ sudo ln -s /data/mystamps/mystamps.war /etc/init.d/mystamps
 coder@my-server$ sudo update-rc.d mystamps defaults
@@ -185,15 +191,21 @@ coder@my-server$ sudo update-rc.d mystamps defaults
 
 ### Running application
 
+**OUTDATED:** use `mystamps-app` Ansible role instead.
+
 ```
 coder@my-server$ sudo -u mystamps service mystamps start
 ```
 
 ### Configuring nginx
 
-TBD
+**OUTDATED:** use `mystamps-nginx` Ansible role instead.
+
+TBD (create `/data/nginx`, copy vhost files, copy `503.*.html` files, copy ssl keys)
 
 ## Configuring database backup
+
+**OUTDATED:** use `mystamps-backup` Ansible role instead.
 
 ```
 coder@my-server$ sudo mkdir /data/backups
