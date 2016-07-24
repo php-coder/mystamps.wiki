@@ -140,6 +140,8 @@ user@home$ mvn clean package
 
 ### Copying application
 
+**OUTDATED:** use `mystamps-app` Ansible role instead.
+
 ```
 user@home$ scp target/mystamps.war coder@my-server:/tmp
 coder@my-server$ sudo mv /tmp/mystamps.war /data/mystamps
@@ -148,6 +150,8 @@ coder@my-server$ sudo chmod 700 /data/mystamps/mystamps.war
 ```
 
 ### Setting up log directories
+
+**OUTDATED:** use `mystamps-app` and `mystamps-nginx` Ansible roles instead.
 
 ```
 coder@my-server$ sudo mkdir /data/logs
