@@ -75,6 +75,16 @@ And if reboot is required:
 coder@my-server$ sudo reboot
 ```
 
+## Configuring timezone (optional)
+
+```
+coder@my-server$ timedatectl
+coder@my-server$ sudo timedatectl set-timezone Europe/Moscow
+coder@my-server$ timedatectl
+```
+
+See also [How To Set Up Timezone](https://www.digitalocean.com/community/tutorials/how-to-set-up-timezone-and-ntp-synchronization-on-ubuntu-14-04-quickstart)
+
 ## Installing fail2ban
 
 ```
