@@ -85,10 +85,10 @@ coder@my-server$ timedatectl
 
 See also [How To Set Up Timezone](https://www.digitalocean.com/community/tutorials/how-to-set-up-timezone-and-ntp-synchronization-on-ubuntu-14-04-quickstart)
 
-## Installing fail2ban
+## Installing logwatch
 
 ```
-coder@my-server$ sudo apt-get install -y fail2ban
+coder@my-server$ sudo apt-get install -y logwatch
 ```
 
 ## Installing MySQL server
