@@ -60,6 +60,8 @@ coder@my-server$ sudo vim /etc/ssh/sshd_config
 coder@my-server$ sudo service ssh reload
 ```
 
+Note that [since 16.04. `UseDns` has `no` by default](https://wiki.ubuntu.com/XenialXerus/ReleaseNotes#OpenSSH).
+
 ## Upgrading operating system
 
 ```
