@@ -2,7 +2,7 @@
 
 ## How to run
 
-    mvn sortpom:verify
+    mvn sortpom:verify -Dsort.verifyFail=stop
 
 To sort and modify `pom.xml`:
 
