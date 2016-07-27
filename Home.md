@@ -21,7 +21,7 @@ These materials will be useful for developers who want to get started or just to
 * [[How to check by PMD/CPD|pmd-cpd]]
 * [[How to calculate code coverage|code-coverage]]
 * [[How to check presence of license headers|check-license-header]]
-* [[How to check ordering of `pom.xml`|sortpom]]
+* [[How to check ordering of pom.xml|sortpom]]
 
 ## Documentation/API
 * [[How to generate JavaDoc|javadoc]]
