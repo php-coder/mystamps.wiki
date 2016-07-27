@@ -1,4 +1,4 @@
-# How to check by PMD/CPD
+# How to check pom.xml
 
 ## How to run
 
