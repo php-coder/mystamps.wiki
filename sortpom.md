@@ -4,6 +4,10 @@
 
     mvn sortpom:verify
 
+To sort and modify `pom.xml`:
+
+    mvn sortpom:sort
+
 ## Where to find results
 
 Results will be printed on console.
