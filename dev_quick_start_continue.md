@@ -1,6 +1,6 @@
 # How to start working on the issue?
 
-* create a separate branch where you will be working on the issue. This branch should be based on `master` branch:
+* create a separate branch where you will be working on the issue. This branch should be based on the `master` branch:
 
 ```console
 $ git checkout -b ghXXX_meaningful_name master
