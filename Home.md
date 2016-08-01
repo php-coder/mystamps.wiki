@@ -9,6 +9,7 @@ These materials will be useful for developers who want to get started or just to
 * [[What's the difference between profiles|profiles]] (outdated)
 * [[Step by step installation guide on empty server|manual_installation_process]] (incomplete)
 * [[First steps for developers|dev_quick_start]]
+* [[Second steps for developers|dev_quick_start_continue]]
 * [[After merge steps|after_merge_steps]]
 
 ## Tests
