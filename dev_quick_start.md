@@ -17,9 +17,10 @@
 
 * [Install IntelliJ IDEA Community Edition](https://www.jetbrains.com/idea/download/)
 * Install required plugins: [Lombok Plugin](https://plugins.jetbrains.com/plugin/6317) and [Cucumber for Java](https://plugins.jetbrains.com/plugin/7212)
-* [Configure Java SDK](https://www.jetbrains.com/help/idea/configuring-global-project-and-module-sdks.html#platform_sdk)
 * [Import MyStamps project into IDEA](https://www.jetbrains.com/idea/help/importing-project-from-maven-model.html#2)
 * **TODO**: Configure IDEA
+  * [Configure Java SDK](https://www.jetbrains.com/help/idea/configuring-global-project-and-module-sdks.html#platform_sdk)
+  * [Enable `Transparent native-to-ascii conversion` for properties files](https://www.jetbrains.com/help/idea/configuring-encoding-for-properties-files.html)
 
 ## Other
 
