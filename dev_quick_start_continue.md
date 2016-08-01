@@ -1,3 +1,23 @@
 # How to start working on the issue?
 
-TBD
+* create a separate branch where you will be working on the issue. This branch should be based on `master` branch:
+
+```console
+$ git checkout -b ghXXX_meaningful_name master
+```
+
+* modify files that needed to add a feature/fix the issue, create commit(s)
+
+* when you are fix issue, [run integration tests](/integration-tests) to be sure that you didn't break anything else
+
+* push branch to the GitHub
+
+* [create Pull Request](https://help.github.com/articles/creating-a-pull-request/)
+
+* check the report from TravisCI and fix possible errors from different tools for static analysis
+
+* wait for code review
+
+* (optional) create more commits to fix comments after code review
+
+* (optional) squash all the commits to one (and do `git push -f`)
