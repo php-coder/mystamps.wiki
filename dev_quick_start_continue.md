@@ -6,6 +6,8 @@
 $ git checkout -b ghXXX_meaningful_name master
 ```
 
+where `XXX` is the issue number and `meaningful_name` is a very short description of the issue.
+
 * modify files that needed to add a feature/fix the issue, create commit(s)
 
 * when you are fix issue, [run integration tests](/integration-tests) to be sure that you didn't break anything else
