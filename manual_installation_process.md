@@ -19,6 +19,9 @@ root@my-server# chmod 0440 /etc/sudoers.d/01_coder
 ```
 root@my-server# mkdir /data
 root@my-server# useradd mystamps --comment 'MyStamps' --home /data/mystamps --create-home
+root@my-server# vim /etc/sudoers.d/10_mystamps
+mystamps my-stamps.ru=(root) NOPASSWD: /bin/systemctl stop mystamps,/bin/systemctl start mystamps,/bin/systemctl restart mystamps
+root@my-server# chmod 0440 /etc/sudoers.d/10_mystamps
 ```
 
 ## Configuring hostname
