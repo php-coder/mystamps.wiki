@@ -14,7 +14,7 @@ root@my-server# chmod 0440 /etc/sudoers.d/01_coder
 
 ## Creating unprivileged user for running application
 
-**OUTDATED:** use `mystamps-user` Ansible role instead.
+**OUTDATED:** use `mystamps-user` and `mystamps-app` Ansible roles instead.
 
 ```
 root@my-server# mkdir /data
