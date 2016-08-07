@@ -345,7 +345,9 @@ vm.swappiness = 30
 
 See also: https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-16-04
 
-### 
+### Comment out all deb-src sources
 
+```
 coder@my-server$ sudoedit /etc/apt/sources.list
 # comment out all deb-src sources
+```
