@@ -222,6 +222,7 @@ TBD (create `/data/nginx`, copy vhost files, copy `503.*.html` files, copy ssl k
 ```
 coder@my-server$ sudo mkdir /data/backups
 coder@my-server$ sudo chown mystamps:mystamps /data/backups
+coder@my-server$ sudo chmod 750 /data/backups
 
 mystamps@my-stamps:~$ vim /data/mystamps/.my.cnf
 [client]
