@@ -329,3 +329,23 @@ coder@my-server$ sudo le follow /var/log/nginx/error.log
 coder@my-server$ sudo le follow /var/log/mysql/error.log --name mysql-error.log
 coder@my-server$ sudo service logentries restart
 ```
+
+## Other
+
+### Adding swap a file
+
+TODO: add more details
+
+```
+coder@my-server$ sudoedit /etc/fstab
++/swap1	none	swap	sw	0	0
+$ grep swap /etc/sysctl.conf
+vm.swappiness = 30
+```
+
+See also: https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-16-04
+
+### 
+
+coder@my-server$ sudoedit /etc/apt/sources.list
+# comment out all deb-src sources
