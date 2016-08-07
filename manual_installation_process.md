@@ -196,9 +196,28 @@ coder@my-server$ sudo chown -R mystamps:mystamps /data/uploads
 
 **OUTDATED:** use `mystamps-app` Ansible role instead.
 
+Create `/data/mystamps/mystamps.conf`:
 ```
-coder@my-server$ sudo ln -s /data/mystamps/mystamps.war /etc/init.d/mystamps
-coder@my-server$ sudo update-rc.d mystamps defaults
+user@home$ scp /path/to/mystamps/repo/vagrant/provisioning/roles/mystamps-app/templates/mystamps.conf coder@my-server:/tmp
+coder@my-server$ sed 's|{{ profile }}|prod|' mystamps.conf | sudo tee /data/mystamps/mystamps.conf
+coder@my-server$ sudo rm mystamps.conf
+coder@my-server$ sudo chown mystamps:mystamps /data/mystamps/mystamps.conf
+```
+
+Create `/data/mystamps/config/application-prod.properties`
+```
+user@home$ scp /path/to/mystamps/repo/vagrant/provisioning/roles/mystamps-app/templates/application-prod.properties coder@my-server:/tmp
+coder@my-server$ sed 's|{{ user_db_password }}|p@ss1|;s|{{ user_mail_password }}|p@ss2|' application-prod.properties | sudo tee /data/mystamps/config/application-prod.properties
+coder@my-server$ sudo rm application-prod.properties 
+coder@my-server$ sudo chown mystamps:mystamps /data/mystamps/config/application-prod.properties
+coder@my-server$ sudo chmod 600 mystamps:mystamps /data/mystamps/config/application-prod.properties
+```
+
+Create `/etc/systemd/system/mystamps.service`
+```
+user@home$ scp /path/to/mystamps/repo/vagrant/provisioning/roles/mystamps-app/files/mystamps.service coder@my-server:/tmp
+coder@my-server$ sudo mv mystamps.service /etc/systemd/system/mystamps.service
+coder@my-server$ sudo chown root:root /etc/cron.d/mystamps
 ```
 
 ### Running application
@@ -206,7 +225,8 @@ coder@my-server$ sudo update-rc.d mystamps defaults
 **OUTDATED:** use `mystamps-app` Ansible role instead.
 
 ```
-coder@my-server$ sudo -u mystamps service mystamps start
+coder@my-server$ sudo systemctl start mystamps
+coder@my-server$ sudo systemctl enable mystamps
 ```
 
 ### Configuring nginx
