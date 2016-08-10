@@ -355,15 +355,8 @@ coder@my-server$ sudoedit /etc/apt/sources.list
 ### Disable automatic updates
 
 ```
+coder@my-server$ sudo systemctl disable apt-daily.service
 coder@my-server$ sudo systemctl disable apt-daily.timer
-coder@my-server$ sudoedit /etc/apt/apt.conf.d/10periodic
--APT::Periodic::Update-Package-Lists "1";
-+APT::Periodic::Update-Package-Lists "0";
-coder@my-server$ sudoedit /etc/apt/apt.conf.d/20auto-upgrades
--APT::Periodic::Update-Package-Lists "1";
--APT::Periodic::Unattended-Upgrade "1";
-APT::Periodic::Update-Package-Lists "0";
-APT::Periodic::Unattended-Upgrade "0";
 ```
 
 See also: http://www.hiroom2.com/2016/05/18/ubuntu-16-04-auto-apt-update-and-apt-upgrade/
