@@ -232,6 +232,53 @@ coder@my-server$ sudo systemctl start mystamps
 coder@my-server$ sudo systemctl enable mystamps
 ```
 
+## Getting the SSL certificates from LetsEncrypt
+
+Install and run `certbot`:
+```
+user@home$ brew install certbot
+user@home$ sudo certbot certonly --manual -d my-stamps.ru -d www.my-stamps.ru
+```
+
+Create special file on the server:
+```
+coder@my-server$ sudoedit /etc/nginx/conf.d/mystamps-http.conf
+- return 301 https://$host$request_uri;
++ location /.well-known {
++   default_type text/plain;
++   root /tmp;
++ }
++ location / {
++   return 301 https://$host$request_uri;
++ } 
+coder@my-server$ mkdir -p /tmp/.well-known/acme-challenge
+coder@my-server$ printf "%s" mli87lFDUgUeAPRW1lJ6RxuGx0UfBJrs674vgJQ6194.alBg2nvuo5oIztKkLw1FzktggLSaYt33skyUrw2dv4g > /tmp/.well-known/acme-challenge/mli87lFDUgUeAPRW1lJ6RxuGx0UfBJrs674vgJQ6194
+coder@my-server$ sudo systemctl reload nginx
+coder@my-server$ curl -v 'https://my-stamps.ru/.well-known/acme-challenge/mli87lFDUgUeAPRW1lJ6RxuGx0UfBJrs674vgJQ6194'
+```
+
+Finishing SSL keys fetching procedure and install them to the server:
+```
+user@home$ sudo ls -l /etc/letsencrypt/live/my-stamps.ru/{fullchain,privkey}.pem
+user@home$ sudo cp /etc/letsencrypt/live/my-stamps.ru/privkey.pem vagrant/provisioning/roles/mystamps-nginx/files/prod/my-stamps.ru.key
+user@home$ sudo cp /etc/letsencrypt/live/my-stamps.ru/fullchain.pem vagrant/provisioning/roles/mystamps-nginx/files/prod/my-stamps.ru.crt
+user@home$ cd vagrant
+user@home$ vim provisioning/prod.yml
+# add ssl tag to mystamps-nginx role
+user@home$ ansible-playbook provisioning/prod.yml -i provisioning/prod.inventory --tags ssl
+```
+
+Cleanup on the server:
+```
+coder@my-server$ rm -rfv /tmp/.well-known
+coder@my-server$ sudoedit /etc/nginx/conf.d/mystamps-http.conf
+coder@my-server$ sudo systemctl reload nginx
+```
+
+Detail at information:
+- https://certbot.eff.org/#osx-nginx
+- https://certbot.eff.org/docs/using.html#manual
+
 ### Configuring nginx
 
 **OUTDATED:** use `mystamps-nginx` Ansible role instead.
