@@ -25,5 +25,6 @@
 
 ## Working on their first commit
 
+* [bodom91](https://github.com/bodom91) (Maxim Shestakov)
 * [TMTQuant](https://github.com/TMTQuant) (Filipp)
 * [serg-m](https://github.com/serg-m) (Sergei)
