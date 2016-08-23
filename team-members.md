@@ -18,9 +18,9 @@
 
 * [aarexer](https://github.com/aarexer) (Aleksandr Kuchuk, 4 tickets)
 * [AleksSPb](https://github.com/AleksSPb) (Alexander Parkhomenko, 4 tickets)
+* [bodom91](https://github.com/bodom91) (Maxim Shestakov, 2 tickets)
 * [flexjoy](https://github.com/flexjoy) (Sergey Cherepanov, 1 ticket)
 * [azorinmsu](https://github.com/azorinmsu) (Aleksandr Zorin, 1 ticket)
-* [bodom91](https://github.com/bodom91) (Maxim Shestakov, 1 ticket)
 * [ivanosipov95](https://github.com/ivanosipov95) (Ivan Osipov, 1 ticket)
 * [518coder](https://github.com/518coder) (Ruslan, 1 ticket)
 
