@@ -29,5 +29,6 @@ Follow the recommendations:
 $ git checkout master
 $ git push origin --delete <branchName> # remove remote branch
 $ git branch -D <branchName>            # remove local branch
-$ git remote prune origin               # remove local copy of remote branch
+$ git remote prune origin               # remove local copy of remote origin branch
+$ git remote prune upstream             # remove local copy of remote upstream branch
 ```
