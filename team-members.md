@@ -10,7 +10,7 @@
 
 ## Closed at least 10 tickets
 
-* [cssru](https://github.com/cssru) (Sergey Chechenev, 14 tickets)
+* [cssru](https://github.com/cssru) (Sergey Chechenev, 15 tickets)
 
 ## Closed at least 5 tickets
 
