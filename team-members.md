@@ -14,7 +14,7 @@
 
 ## Closed at least 5 tickets
 
-* [bodom91](https://github.com/bodom91) (Maxim Shestakov, 5 tickets)
+* [bodom91](https://github.com/bodom91) (Maxim Shestakov, 6 tickets)
 
 ## Closed at least one ticket
 
