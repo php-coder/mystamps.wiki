@@ -11,7 +11,7 @@
 ## Closed at least 10 tickets
 
 * [cssru](https://github.com/cssru) (Sergey Chechenev, 16 tickets)
-* [bodom91](https://github.com/bodom91) (Maxim Shestakov, 6 tickets)
+* [bodom91](https://github.com/bodom91) (Maxim Shestakov, 7 tickets)
 
 ## Closed at least 5 tickets
 
