@@ -1,4 +1,4 @@
-# How to generate JavaDoc
+# How to check by CodeNarc
 
 ## How to run
 
