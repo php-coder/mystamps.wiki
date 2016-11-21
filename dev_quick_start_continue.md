@@ -1,4 +1,4 @@
-# How to start working on the issue?
+# How to start working on an issue?
 
 * create a separate branch where you will be working on the issue. This branch should be based on the `master` branch:
 
