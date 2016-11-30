@@ -26,5 +26,8 @@
 
 ## Working on their first commit
 
+* [Shkarin](https://github.com/Shkarin)
+* [Tachkin](https://github.com/Tachkin)
+* [Goblic](https://github.com/Goblic)
 * [TMTQuant](https://github.com/TMTQuant) (Filipp)
 * [serg-m](https://github.com/serg-m) (Sergei)
