@@ -24,10 +24,10 @@
 * [azorinmsu](https://github.com/azorinmsu) (Aleksandr Zorin, 1 ticket)
 * [ivanosipov95](https://github.com/ivanosipov95) (Ivan Osipov, 1 ticket)
 * [518coder](https://github.com/518coder) (Ruslan, 1 ticket)
+* [Shkarin](https://github.com/Shkarin) (John Shkarin, 1 ticket)
 
 ## Working on their first commit
 
-* [Shkarin](https://github.com/Shkarin)
 * [Tachkin](https://github.com/Tachkin)
 * [Goblic](https://github.com/Goblic)
 * [TMTQuant](https://github.com/TMTQuant)
