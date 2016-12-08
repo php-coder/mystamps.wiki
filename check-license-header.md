@@ -18,4 +18,4 @@ Header template: `src/main/config/license_header.txt`
 
 ## Links
 
-* [Maven License Plugin](http://code.mycila.com/license-maven-plugin/)
+* [License Maven Plugin](http://code.mycila.com/license-maven-plugin/)
