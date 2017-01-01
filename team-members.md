@@ -15,10 +15,10 @@
 ## Closed at least 5 tickets
 
 * [bodom91](https://github.com/bodom91) (Maxim Shestakov, 7 tickets)
+* [aarexer](https://github.com/aarexer) (Aleksandr Kuchuk, 5 tickets)
 
 ## Closed at least one ticket
 
-* [aarexer](https://github.com/aarexer) (Aleksandr Kuchuk, 4 tickets)
 * [AleksSPb](https://github.com/AleksSPb) (Alexander Parkhomenko, 4 tickets)
 * [azorinmsu](https://github.com/azorinmsu) (Aleksandr Zorin, 2 tickets)
 * [flexjoy](https://github.com/flexjoy) (Sergey Cherepanov, 1 ticket)
