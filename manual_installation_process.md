@@ -387,6 +387,7 @@ TODO: add more details
 ```
 coder@my-server$ sudoedit /etc/fstab
 +/swap1	none	swap	sw	0	0
++/swap2	none	swap	sw	0	0
 $ grep swap /etc/sysctl.conf
 vm.swappiness = 30
 ```
