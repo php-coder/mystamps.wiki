@@ -261,8 +261,8 @@ coder@my-server$ curl -v 'https://my-stamps.ru/.well-known/acme-challenge/mli87l
 Finishing SSL keys fetching procedure and install them to the server:
 ```
 user@home$ sudo ls -l /etc/letsencrypt/live/my-stamps.ru/{fullchain,privkey}.pem
-user@home$ sudo cp /etc/letsencrypt/live/my-stamps.ru/privkey.pem vagrant/provisioning/roles/mystamps-nginx/files/prod/my-stamps.ru.key
-user@home$ sudo cp /etc/letsencrypt/live/my-stamps.ru/fullchain.pem vagrant/provisioning/roles/mystamps-nginx/files/prod/my-stamps.ru.crt
+user@home$ sudo cp -v /etc/letsencrypt/live/my-stamps.ru/privkey.pem vagrant/provisioning/roles/mystamps-nginx/files/prod/my-stamps.ru.key
+user@home$ sudo cp -v /etc/letsencrypt/live/my-stamps.ru/fullchain.pem vagrant/provisioning/roles/mystamps-nginx/files/prod/my-stamps.ru.crt
 user@home$ cd vagrant
 user@home$ vim provisioning/prod.yml
 # add ssl tag to mystamps-nginx role
