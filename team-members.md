@@ -21,10 +21,10 @@
 
 * [AleksSPb](https://github.com/AleksSPb) (Alexander Parkhomenko, 4 tickets)
 * [azorinmsu](https://github.com/azorinmsu) (Aleksandr Zorin, 2 tickets)
+* [Shkarin](https://github.com/Shkarin) (John Shkarin, 2 tickets)
 * [flexjoy](https://github.com/flexjoy) (Sergey Cherepanov, 1 ticket)
 * [ivanosipov95](https://github.com/ivanosipov95) (Ivan Osipov, 1 ticket)
 * [518coder](https://github.com/518coder) (Ruslan, 1 ticket)
-* [Shkarin](https://github.com/Shkarin) (John Shkarin, 1 ticket)
 
 ## Working on their first commit
 
