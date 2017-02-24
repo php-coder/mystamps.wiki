@@ -30,5 +30,3 @@
 
 * [Tachkin](https://github.com/Tachkin)
 * [Goblic](https://github.com/Goblic)
-* [TMTQuant](https://github.com/TMTQuant)
-* [serg-m](https://github.com/serg-m)
