@@ -24,7 +24,7 @@
 * [Shkarin](https://github.com/Shkarin) (John Shkarin, [2 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3AShkarin), [list of commits](https://github.com/php-coder/mystamps/commits?author=Shkarin))
 * [flexjoy](https://github.com/flexjoy) (Sergey Cherepanov, [1 ticket](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3Aflexjoy), [list of commits](https://github.com/php-coder/mystamps/commits?author=flexjoy))
 * [ivanosipov95](https://github.com/ivanosipov95) (Ivan Osipov, [1 ticket](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3Aivanosipov95), [list of commits](https://github.com/php-coder/mystamps/commits?author=ivanosipov95))
-* [518coder](https://github.com/518coder) (Ruslan, [1 ticket](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3A518coder), [list of commits](https://github.com/php-coder/mystamps/commits?author=518coder))
+* [518coder](https://github.com/518coder) (Ruslan, 1 ticket)
 
 ## Working on their first commit
 
