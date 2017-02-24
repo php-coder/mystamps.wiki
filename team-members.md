@@ -16,10 +16,10 @@
 
 * [bodom91](https://github.com/bodom91) (Maxim Shestakov, [7 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3Abodom91), [list of commits](https://github.com/php-coder/mystamps/commits?author=bodom91))
 * [aarexer](https://github.com/aarexer) (Aleksandr Kuchuk, [5 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3Aaarexer), [list of commits](https://github.com/php-coder/mystamps/commits?author=aarexer))
+* [AleksSPb](https://github.com/AleksSPb) (Alexander Parkhomenko, [5 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3AAleksSPb), [list of commits](https://github.com/php-coder/mystamps/commits?author=AleksSPb))
 
 ## Closed at least one ticket
 
-* [AleksSPb](https://github.com/AleksSPb) (Alexander Parkhomenko, [4 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3AAleksSPb), [list of commits](https://github.com/php-coder/mystamps/commits?author=AleksSPb))
 * [azorinmsu](https://github.com/azorinmsu) (Aleksandr Zorin, [2 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3Aazorinmsu), [list of commits](https://github.com/php-coder/mystamps/commits?author=azorinmsu))
 * [Shkarin](https://github.com/Shkarin) (John Shkarin, [2 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3AShkarin), [list of commits](https://github.com/php-coder/mystamps/commits?author=Shkarin))
 * [flexjoy](https://github.com/flexjoy) (Sergey Cherepanov, [1 ticket](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3Aflexjoy), [list of commits](https://github.com/php-coder/mystamps/commits?author=flexjoy))
