@@ -10,7 +10,7 @@ where `XXX` is the issue number and `meaningful_name` is a very short descriptio
 
 * modify files that needed to add a feature/fix the issue, create commit(s)
 
-* when you are fix issue, [run integration tests](https://github.com/php-coder/mystamps/wiki/integration-tests) to be sure that you didn't break anything else
+* after fixing an issue, [run integration tests](https://github.com/php-coder/mystamps/wiki/integration-tests) to be sure that you didn't break anything else
 
 * push branch to the GitHub
 
