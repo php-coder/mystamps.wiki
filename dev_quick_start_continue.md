@@ -18,7 +18,7 @@ where `XXX` is the issue number and `meaningful_name` is a very short descriptio
 
 * check the report from TravisCI and fix possible errors from different tools for static analysis
 
-* wait for code review
+* wait for a code review
 
 * (optional) create more commits to fix comments after code review
 
