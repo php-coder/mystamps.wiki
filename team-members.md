@@ -25,7 +25,7 @@
 * [flexjoy](https://github.com/flexjoy) (Sergey Cherepanov, [1 ticket](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3Aflexjoy), [list of commits](https://github.com/php-coder/mystamps/commits?author=flexjoy))
 * [ivanosipov95](https://github.com/ivanosipov95) (Ivan Osipov, [1 ticket](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3Aivanosipov95), [list of commits](https://github.com/php-coder/mystamps/commits?author=ivanosipov95))
 * [518coder](https://github.com/518coder) (Ruslan, 1 ticket)
-* [benjiyue](https://github.com/benjiyue) (Benjamin Yue, 1 ticket)
+* [benjiyue](https://github.com/benjiyue) (Benjamin Yue, [1 ticket](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3Abenjiyue), [list of commits](https://github.com/php-coder/mystamps/commits?author=benjiyue))
 
 ## Working on their first commit
 
