@@ -2,7 +2,7 @@
 
 These materials will be useful for developers who want to get started or just to understand what's going on. So, welcome!
 
-## General themes
+## General topics
 * [[Our team|team-members]]
 * [Our mailing list](https://groups.google.com/forum/#!forum/mystamps-devel)
 * [[Description of project's dependencies|project-dependencies]] (outdated)
