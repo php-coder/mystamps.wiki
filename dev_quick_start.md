@@ -17,7 +17,7 @@
 
 * [Install IntelliJ IDEA Community Edition](https://www.jetbrains.com/idea/download/)
 * Install required plugins:
-  - [Lombok Plugin](https://plugins.jetbrains.com/plugin/6317)
+  - [Lombok Plugin](https://plugins.jetbrains.com/plugin/6317-lombok-plugin)
   - [Robot Framework Support](https://plugins.jetbrains.com/plugin/7415-robot-framework-support)
 * [Import MyStamps project into IDEA](https://www.jetbrains.com/idea/help/importing-project-from-maven-model.html#2)
 * **TODO**: Configure IDEA
