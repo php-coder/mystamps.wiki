@@ -21,7 +21,7 @@
   - [Robot Framework Support](https://plugins.jetbrains.com/plugin/7415-robot-framework-support)
 * [Import MyStamps project into IDEA](https://www.jetbrains.com/idea/help/importing-project-from-maven-model.html#2)
 * **TODO**: Configure IDEA
-  * [Configure Java SDK](https://www.jetbrains.com/help/idea/configuring-global-project-and-module-sdks.html#platform_sdk)
+  * [Configure Java SDK](https://www.jetbrains.com/help/idea/working-with-sdks.html#manage_sdks)
   * [Enable `Transparent native-to-ascii conversion` for properties files](https://www.jetbrains.com/help/idea/configuring-encoding-for-properties-files.html)
 
 ## Other
