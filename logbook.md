@@ -1,3 +1,12 @@
+06.04.2017
+
+Thymeleaf Tooglz dialect doesn't have an easy way to set an attribute value depends on the feature state. I had to use 2 tags with different `togglz:active`/`togglz:inactive` attributes.
+
+Issue: https://github.com/php-coder/mystamps/issues/387
+Issue: https://github.com/heneke/thymeleaf-extras-togglz/issues/9
+
+***
+
 05.04.2017
 
 `danger` has started to fail with `'find_merge_base': Cannot find a merge base between danger_base and danger_head` on pull requests. To workaround this error I rolled back to last working version 4.3.1
@@ -43,5 +52,3 @@ TODO: robotframework and messages without element selector
 TODO: robotframework and flaking tests that I don't know how to disable
 
 TODO: thymeleaf and grouping in the view
-
-TODO: thymeleaf togglz and attributes
