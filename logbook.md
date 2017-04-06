@@ -27,12 +27,21 @@ Issue: https://github.com/ansible/ansible-modules-core/issues/5115
 ***
 
 TODO: codenarc and exclusions
+
 TODO: checkstyle and overrides on Windows
+
 TODO: mysql and travisci
+
 TODO: set -e and travis ci
+
 TODO: docker builds and travis ci
+
 TODO: robotframework and htmlunit logs
+
 TODO: robotframework and messages without element selector
+
 TODO: robotframework and flaking tests that I don't know how to disable
+
 TODO: thymeleaf and grouping in the view
+
 TODO: thymeleaf togglz and attributes
