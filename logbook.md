@@ -23,3 +23,16 @@ Deploy to prod with ansible has started to fail with `{"assertion": "war_file.st
 Commit: [fc72d3b93](https://github.com/php-coder/mystamps/commit/fc72d3b931903033c004cf0fad8dd849ab3816a5)
 
 Issue: https://github.com/ansible/ansible-modules-core/issues/5115
+
+***
+
+TODO: codenarc and exclusions
+TODO: checkstyle and overrides on Windows
+TODO: mysql and travisci
+TODO: set -e and travis ci
+TODO: docker builds and travis ci
+TODO: robotframework and htmlunit logs
+TODO: robotframework and messages without element selector
+TODO: robotframework and flaking tests that I don't know how to disable
+TODO: thymeleaf and grouping in the view
+TODO: thymeleaf togglz and attributes
