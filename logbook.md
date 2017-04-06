@@ -3,6 +3,7 @@
 Thymeleaf Tooglz dialect doesn't have an easy way to set an attribute value depends on the feature state. I had to use 2 tags with different `togglz:active`/`togglz:inactive` attributes.
 
 Issue: https://github.com/php-coder/mystamps/issues/387
+
 Issue: https://github.com/heneke/thymeleaf-extras-togglz/issues/9
 
 ***
