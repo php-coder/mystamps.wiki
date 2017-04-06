@@ -28,5 +28,6 @@ These materials will be useful for developers who want to get started or just to
 
 ## Documentation/API
 * [[How to generate JavaDoc|javadoc]]
+* [[Projects log|logbook]]
 
 P.S. Documentation process is in progress, so stay tuned!
