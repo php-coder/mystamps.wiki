@@ -8,7 +8,11 @@ Issue: https://github.com/danger/danger/issues/768
 
 ***
 
-TODO: sed & TravisCI issue
+24.02.2017
+
+`sed` that is installed in Travis CI doesn't support `-z` option. I have to rewrite script on Perl as a workaround.
+
+Commits: [feea131a3](https://github.com/php-coder/mystamps/commit/feea131a36f0cbae5c31a3826c4d061c878fe114), [aab6c7d97](https://github.com/php-coder/mystamps/commit/aab6c7d9735e7ae30d3434d27cda75832963a564), [54152eb22](https://github.com/php-coder/mystamps/commit/54152eb22bbfff1875afdadb9aac5b527a77bbeb)
 
 ***
 
