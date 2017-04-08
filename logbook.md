@@ -1,3 +1,9 @@
+08.04.2017
+
+At present we have 4 tests that fail time to time. Until we fix them completely, they might fail builds and show PRs as having errors. Because flaky tests don't relate to code from PRs, this fact could frustrate contributors. To improve this situation I added a special tag `unstable` that can be added to flaky tests to ignore their failures.
+
+***
+
 06.04.2017
 
 **Thymeleaf Tooglz dialect** doesn't have an easy way to set an attribute value depends on the feature state. I had to use 2 tags with different `togglz:active`/`togglz:inactive` attributes.
@@ -49,7 +55,5 @@ TODO: docker builds and travis ci
 TODO: robotframework and htmlunit logs
 
 TODO: robotframework and messages without element selector
-
-TODO: robotframework and flaking tests that I don't know how to disable
 
 TODO: thymeleaf and grouping in the view
