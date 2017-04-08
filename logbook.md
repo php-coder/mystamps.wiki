@@ -50,8 +50,6 @@ TODO: checkstyle and overrides on Windows
 
 TODO: mysql and travisci
 
-TODO: set -e and travis ci
-
 TODO: docker builds and travis ci
 
 TODO: robotframework and htmlunit logs
