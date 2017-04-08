@@ -1,6 +1,6 @@
 06.04.2017
 
-Thymeleaf Tooglz dialect doesn't have an easy way to set an attribute value depends on the feature state. I had to use 2 tags with different `togglz:active`/`togglz:inactive` attributes.
+**Thymeleaf Tooglz dialect** doesn't have an easy way to set an attribute value depends on the feature state. I had to use 2 tags with different `togglz:active`/`togglz:inactive` attributes.
 
 Issue: https://github.com/php-coder/mystamps/issues/387
 
@@ -10,7 +10,7 @@ Issue: https://github.com/heneke/thymeleaf-extras-togglz/issues/9
 
 05.04.2017
 
-`danger` has started to fail with `'find_merge_base': Cannot find a merge base between danger_base and danger_head` on pull requests. To workaround this error I rolled back to last working version 4.3.1
+**danger** has started to fail with `'find_merge_base': Cannot find a merge base between danger_base and danger_head` on pull requests. To workaround this error I rolled back to last working version 4.3.1
 
 Commits: [f0db7759d](https://github.com/php-coder/mystamps/commit/f0db7759d092331d104c832f2a8f56c001b48feb), [ad3a23e31](https://github.com/php-coder/mystamps/commit/ad3a23e312d8450dc80ff3b3ee0221eddfe42f43)
 
@@ -20,7 +20,7 @@ Issue: https://github.com/danger/danger/issues/768
 
 24.02.2017
 
-`sed` that is installed in Travis CI doesn't support `-z` option. I had to rewrite script on Perl as a workaround.
+`sed` that is installed in **Travis CI** doesn't support `-z` option. I had to rewrite script on Perl as a workaround.
 
 Commits: [feea131a3](https://github.com/php-coder/mystamps/commit/feea131a36f0cbae5c31a3826c4d061c878fe114), [aab6c7d97](https://github.com/php-coder/mystamps/commit/aab6c7d9735e7ae30d3434d27cda75832963a564), [54152eb22](https://github.com/php-coder/mystamps/commit/54152eb22bbfff1875afdadb9aac5b527a77bbeb)
 
@@ -28,7 +28,7 @@ Commits: [feea131a3](https://github.com/php-coder/mystamps/commit/feea131a36f0cb
 
 30.09.2016
 
-Deploy to prod with ansible has started to fail with `{"assertion": "war_file.stat.exists", "changed": false, "evaluated_to": false, "failed": true}` To workaround this error I rolled back to last working version 2.1.1.0
+Deploy to prod with **ansible** has started to fail with `{"assertion": "war_file.stat.exists", "changed": false, "evaluated_to": false, "failed": true}` To workaround this error I rolled back to last working version 2.1.1.0
 
 Commit: [fc72d3b93](https://github.com/php-coder/mystamps/commit/fc72d3b931903033c004cf0fad8dd849ab3816a5)
 
