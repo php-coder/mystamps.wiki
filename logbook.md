@@ -65,3 +65,5 @@ TODO: robotframework and htmlunit logs
 TODO: robotframework and messages without element selector
 
 TODO: thymeleaf and grouping in the view
+
+TODO: html5validator: remove ignoring of error about alt attribute after resolving #314
