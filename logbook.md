@@ -1,3 +1,11 @@
+15.04.2017
+
+**html5validator** has started to fail with `This document appears to be written in Danish but the "html" start tag has "lang="en"` error since 0.27 version.
+
+Issue: https://github.com/svenkreiss/html5validator/issues/32
+
+***
+
 08.04.2017
 
 At present we have 4 tests that fail time to time. Until we fix them completely, they might fail builds and show PRs as having errors. Because **flaky tests** don't relate to code from PRs, this fact could frustrate contributors. To improve this situation I added **a special tag `unstable`** that can be added to flaky tests to ignore their failures.
