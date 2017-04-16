@@ -1,6 +1,10 @@
 15.04.2017
 
-**html5validator** has started to fail with `This document appears to be written in Danish but the "html" start tag has "lang="en"` error since 0.27 version.
+**html5validator** has started to fail with `This document appears to be written in Danish but the "html" start tag has "lang="en"` error since 0.27 version. Workaround has been added by ignoring such warnings.
+
+TODO: remove this workaround when false positive will be fixed in the upstream
+
+Commits: [a09a3f523](https://github.com/php-coder/mystamps/commit/a09a3f52398b0c68cc242040fe7f8302eac302ed)
 
 Issue: https://github.com/svenkreiss/html5validator/issues/32
 
