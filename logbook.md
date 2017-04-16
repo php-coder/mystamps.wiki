@@ -4,7 +4,8 @@
 
 TODO: remove this workaround when false positive will be fixed in the upstream
 
-Commits: [a09a3f523](https://github.com/php-coder/mystamps/commit/a09a3f52398b0c68cc242040fe7f8302eac302ed)
+Commits: [a09a3f523](https://github.com/php-coder/mystamps/commit/a09a3f52398b0c68cc242040fe7f8302eac302ed), [0abdb8103](https://github.com/php-coder/mystamps/commit/0abdb8103d3b3569ef99835f91644f580343e4e2)
+
 
 Issue: https://github.com/svenkreiss/html5validator/issues/32
 
