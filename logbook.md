@@ -65,6 +65,8 @@ TODO: revert this commit when #314 will be fixed
 
 Commit: [ec40a6ad43](https://github.com/php-coder/mystamps/commit/ec40a6ad431b77c922195bd3225a4963416cea43)
 
+Issue: https://github.com/php-coder/mystamps/issues/314
+
 ***
 
 TODO: codenarc and exclusions
