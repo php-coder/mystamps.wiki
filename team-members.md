@@ -30,6 +30,9 @@
 
 ## Working on their first commit
 
+* [devlat](https://github.com/devlat)
+* [Smetanin](https://github.com/Smetanin)
+* [AlinaBabenko](https://github.com/AlinaBabenko)
 * [Tachkin](https://github.com/Tachkin)
 * [Goblic](https://github.com/Goblic)
 * [n583wxdh0j](https://github.com/n583wxdh0j)
