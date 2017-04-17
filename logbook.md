@@ -57,6 +57,16 @@ Issue: https://github.com/ansible/ansible-modules-core/issues/5115
 
 ***
 
+30.01.2016
+
+**html5validator** complained about `An "img" element must have an "alt" attribute`. I've suppressed this error until #314 will be fixed.
+
+TODO: revert this commit when #314 will be fixed
+
+Commit: [ec40a6ad43](https://github.com/php-coder/mystamps/commit/ec40a6ad431b77c922195bd3225a4963416cea43)
+
+***
+
 TODO: codenarc and exclusions
 
 TODO: checkstyle and overrides on Windows
@@ -70,5 +80,3 @@ TODO: robotframework and htmlunit logs
 TODO: robotframework and messages without element selector
 
 TODO: thymeleaf and grouping in the view
-
-TODO: html5validator: remove ignoring of error about alt attribute after resolving #314
