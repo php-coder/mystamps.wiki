@@ -81,4 +81,4 @@ TODO: robotframework and htmlunit logs
 
 TODO: robotframework and messages without element selector
 
-TODO: thymeleaf and grouping in the view
+TODO: thymeleaf and grouping in the view (findFirstLevelCategories)
