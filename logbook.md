@@ -55,6 +55,32 @@ Commits: [feea131a3](https://github.com/php-coder/mystamps/commit/feea131a36f0cb
 
 ***
 
+05.10.2016
+
+Because **codenarc-maven-plugin** doesn't pick up `codenarc.properties` file, I had to use `@SuppressWarnings` for ignoring some rules.
+
+TODO: these workarounds should be removed when we'll find a way of using `codenarc.properties`
+
+Commits: [24c47c2d6](https://github.com/php-coder/mystamps/commit/24c47c2d60ad92504cac10182910970b7fc7e907)
+
+Issue: https://github.com/gleclaire/codenarc-maven-plugin/issues/14
+
+Issue: https://github.com/php-coder/mystamps/issues/539
+
+***
+
+05.10.2016
+
+**CodeNarc** produces false positive on Spock tests that uses `||` as a delimiter for test data. I've reported about it to the upstream.
+
+TODO: remove these workarounds when the issue will be fixed in the upstream
+
+Commits: [24c47c2d6](https://github.com/php-coder/mystamps/commit/24c47c2d60ad92504cac10182910970b7fc7e907)
+
+Issue: https://github.com/CodeNarc/CodeNarc/issues/176
+
+***
+
 30.09.2016
 
 Deploy to prod with **ansible** has started to fail with `{"assertion": "war_file.stat.exists", "changed": false, "evaluated_to": false, "failed": true}` To workaround this error I rolled back to last working version 2.1.1.0
@@ -76,8 +102,6 @@ Commit: [ec40a6ad43](https://github.com/php-coder/mystamps/commit/ec40a6ad431b77
 Issue: https://github.com/php-coder/mystamps/issues/314
 
 ***
-
-TODO: codenarc and exclusions
 
 TODO: mysql and travisci
 
