@@ -39,6 +39,14 @@ Issue: https://github.com/danger/danger/issues/768
 
 ***
 
+14.03.2017
+
+John Shkarin has reported that **checkstyle** on Windows complains about a lot of errors. We suspect that this happens because `src/main/config/checkstyle-suppressions.xml` file isn't taking into account at all or some of the suppressions are ignored (probably because of `/` vs `\`). We tried to follow the [instructions from this blog](http://rolf-engelhard.de/2012/11/using-checkstyles-suppression-filters-on-windows-and-linux/) but it didn't help.
+
+Report: https://github.com/php-coder/mystamps/pull/547#issuecomment-286550307
+
+***
+
 24.02.2017
 
 `sed` that is installed in **Travis CI** doesn't support `-z` option. I had to rewrite script on Perl as a workaround.
