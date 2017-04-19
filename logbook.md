@@ -23,6 +23,8 @@ Commits: [56e848f73](https://github.com/php-coder/mystamps/commit/56e848f73b7a06
 
 **Thymeleaf Tooglz dialect** doesn't have an easy way to set an attribute value depends on the feature state. I had to use 2 tags with different `togglz:active`/`togglz:inactive` attributes.
 
+UPDATE(19.04.2017): I decided to not use Togglz for an attribute but move it to the controller. Approach with 2 tags didn't work because integration tests were failing (they were expecting a new URL but server was returning an old one).
+
 Issue: https://github.com/php-coder/mystamps/issues/387
 
 Issue: https://github.com/heneke/thymeleaf-extras-togglz/issues/9
