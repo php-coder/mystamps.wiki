@@ -79,8 +79,6 @@ Issue: https://github.com/php-coder/mystamps/issues/314
 
 TODO: codenarc and exclusions
 
-TODO: checkstyle and overrides on Windows
-
 TODO: mysql and travisci
 
 TODO: docker builds and travis ci
