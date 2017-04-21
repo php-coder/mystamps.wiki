@@ -51,7 +51,7 @@ Report: https://github.com/php-coder/mystamps/pull/547#issuecomment-286550307
 
 24.02.2017
 
-`sed` that is installed in **Travis CI** doesn't support `-z` option. I had to rewrite script on Perl as a workaround.
+`sed` (from Ubuntu 12.04) that is installed in **Travis CI** doesn't support `-z` option. I had to rewrite script on Perl as a workaround.
 
 Commits: [feea131a3](https://github.com/php-coder/mystamps/commit/feea131a36f0cbae5c31a3826c4d061c878fe114), [aab6c7d97](https://github.com/php-coder/mystamps/commit/aab6c7d9735e7ae30d3434d27cda75832963a564), [54152eb22](https://github.com/php-coder/mystamps/commit/54152eb22bbfff1875afdadb9aac5b527a77bbeb)
 
@@ -95,7 +95,7 @@ Issue: https://github.com/ansible/ansible-modules-core/issues/5115
 
 28.09.2016
 
-Because **Travis CI** has **MySQL** version less than 5.6.5, we couldn't create a column with a NOW() as a default value. We did the same in 3 steps to support this old version.
+Because **Travis CI** has **MySQL** version 5.5.53 (that is less than 5.6.5 but the latest for Ubuntu 12.04), we couldn't create a column with a NOW() as a default value. We did the same in 3 steps to support this old version.
 
 Commits: [d55cd6cc0](https://github.com/php-coder/mystamps/commit/d55cd6cc0842bc938c5c30f9aaaf78697ba84f45), [566d72f05](https://github.com/php-coder/mystamps/commit/566d72f053d785afb58234a6c7d69510a35bb7c4)
 
