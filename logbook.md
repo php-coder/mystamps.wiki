@@ -93,6 +93,14 @@ Issue: https://github.com/ansible/ansible-modules-core/issues/5115
 
 ***
 
+28.09.2016
+
+Because **Travis CI** has **MySQL** version less than 5.6.5, we couldn't create a column with a NOW() as a default value. We did the same in 3 steps to support this old version.
+
+Commits: [d55cd6cc0](https://github.com/php-coder/mystamps/commit/d55cd6cc0842bc938c5c30f9aaaf78697ba84f45), [566d72f05](https://github.com/php-coder/mystamps/commit/566d72f053d785afb58234a6c7d69510a35bb7c4)
+
+***
+
 30.01.2016
 
 **html5validator** complained about `An "img" element must have an "alt" attribute`. I've suppressed this error until #314 will be fixed.
@@ -104,8 +112,6 @@ Commit: [ec40a6ad43](https://github.com/php-coder/mystamps/commit/ec40a6ad431b77
 Issue: https://github.com/php-coder/mystamps/issues/314
 
 ***
-
-TODO: mysql and travisci
 
 TODO: docker builds and travis ci
 
