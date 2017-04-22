@@ -49,6 +49,15 @@ Report: https://github.com/php-coder/mystamps/pull/547#issuecomment-286550307
 
 ***
 
+01.03.2017
+
+`Input Text` keyword from **Selenium2Library** doesn't support Russian characters in the report. I created a bug report.
+
+
+Issue: https://github.com/MarkusBernhardt/robotframework-selenium2library-java/issues/90
+
+***
+
 24.02.2017
 
 `sed` (from Ubuntu 12.04) that is installed in **Travis CI** doesn't support `-z` option. I had to rewrite script on Perl as a workaround.
