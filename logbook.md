@@ -68,6 +68,16 @@ Commits: [feea131a3](https://github.com/php-coder/mystamps/commit/feea131a36f0cb
 
 ***
 
+26.01.2017
+
+When **Selenium2Library** and **htmlunit** are used together, the latter prints a lot of messages to the console. I asked upstream but didn't get an answer. To workaround this, I created a script that is filtering out these noise messages from the output.
+
+Issue: https://github.com/MarkusBernhardt/robotframework-selenium2library-java/issues/85
+
+Issue: https://github.com/php-coder/mystamps/issues/538
+
+***
+
 05.10.2016
 
 Because **codenarc-maven-plugin** doesn't pick up `codenarc.properties` file, I had to use `@SuppressWarnings` for ignoring some rules.
@@ -125,8 +135,6 @@ Issue: https://github.com/php-coder/mystamps/issues/314
 ***
 
 TODO: docker builds and travis ci
-
-TODO: robotframework and htmlunit logs
 
 TODO: robotframework and messages without element selector
 
