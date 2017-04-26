@@ -270,11 +270,11 @@ user@home$ vim provisioning/prod.yml
 user@home$ ansible-playbook provisioning/prod.yml -i provisioning/prod.inventory --tags ssl
 ```
 
+Ansible will upload certificates and also reset the state of `/etc/nginx/conf.d/mystamps-http.conf` file (so you don't need to roll back your modifications manually).
+
 Cleanup on the server:
 ```
 coder@my-server$ rm -rfv /tmp/.well-known
-coder@my-server$ sudoedit /etc/nginx/conf.d/mystamps-http.conf
-coder@my-server$ sudo systemctl reload nginx
 ```
 
 Detail at information:
