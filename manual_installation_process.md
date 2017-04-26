@@ -252,9 +252,10 @@ coder@my-server$ sudoedit /etc/nginx/conf.d/mystamps-http.conf
 +   return 301 https://$host$request_uri;
 + } 
 coder@my-server$ mkdir -p /tmp/.well-known/acme-challenge
-# create files for each domain
-coder@my-server$ printf "%s" mli87lFDUgUeAPRW1lJ6RxuGx0UfBJrs674vgJQ6194.alBg2nvuo5oIztKkLw1FzktggLSaYt33skyUrw2dv4g > /tmp/.well-known/acme-challenge/mli87lFDUgUeAPRW1lJ6RxuGx0UfBJrs674vgJQ6194
 coder@my-server$ sudo systemctl reload nginx
+coder@my-server$ cd /tmp/.well-known/acme-challenge
+# create files for each domain
+coder@my-server$ echo -n 'mli87lFDUgUeAPRW1lJ6RxuGx0UfBJrs674vgJQ6194.alBg2nvuo5oIztKkLw1FzktggLSaYt33skyUrw2dv4g' > mli87lFDUgUeAPRW1lJ6RxuGx0UfBJrs674vgJQ6194
 coder@my-server$ curl -v 'https://my-stamps.ru/.well-known/acme-challenge/mli87lFDUgUeAPRW1lJ6RxuGx0UfBJrs674vgJQ6194'
 ```
 
