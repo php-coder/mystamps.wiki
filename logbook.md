@@ -45,14 +45,14 @@ Issue: https://github.com/danger/danger/issues/768
 
 John Shkarin has reported that **checkstyle** on Windows complains about a lot of errors. We suspect that this happens because `src/main/config/checkstyle-suppressions.xml` file isn't taking into account at all or some of the suppressions are ignored (probably because of `/` vs `\`). We tried to follow the [instructions from this blog](http://rolf-engelhard.de/2012/11/using-checkstyles-suppression-filters-on-windows-and-linux/) but it didn't help.
 
+TODO: fix it later
 Report: https://github.com/php-coder/mystamps/pull/547#issuecomment-286550307
 
 ***
 
 01.03.2017
 
-`Input Text` keyword from **Selenium2Library** doesn't support Russian characters in the report. I created a bug report.
-
+`Input Text` keyword from **Selenium2Library** doesn't support Russian characters in the report. I've created a bug report.
 
 Issue: https://github.com/MarkusBernhardt/robotframework-selenium2library-java/issues/90
 
@@ -63,6 +63,8 @@ Issue: https://github.com/MarkusBernhardt/robotframework-selenium2library-java/i
 **Selenium2Library** shows poor error message when we'are trying to interact with invisible element: `You may only interact with visible elements`. It doesn't contain locator of this element, for example. I've created an issue for that in upstream but author said that it should be implemented in the Selenium itself.
 
 Issue: https://github.com/robotframework/Selenium2Library/issues/769
+
+UPDATED(26.04.2017): I've created this in the Selenium: https://github.com/SeleniumHQ/selenium/issues/3917
 
 ***
 
