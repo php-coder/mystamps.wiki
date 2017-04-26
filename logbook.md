@@ -58,6 +58,14 @@ Issue: https://github.com/MarkusBernhardt/robotframework-selenium2library-java/i
 
 ***
 
+27.02.2017
+
+**Selenium2Library** shows poor error message when we'are trying to interact with invisible element: `You may only interact with visible elements`. It doesn't contain locator of this element, for example. I've created an issue for that in upstream but author said that it should be implemented in the Selenium itself.
+
+Issue: https://github.com/robotframework/Selenium2Library/issues/769
+
+***
+
 24.02.2017
 
 `sed` (from Ubuntu 12.04) that is installed in **Travis CI** doesn't support `-z` option. I had to rewrite script on Perl as a workaround.
@@ -135,7 +143,5 @@ Issue: https://github.com/php-coder/mystamps/issues/314
 ***
 
 TODO: docker builds and travis ci
-
-TODO: robotframework and messages without element selector
 
 TODO: thymeleaf and grouping in the view (findFirstLevelCategories)
