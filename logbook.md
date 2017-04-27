@@ -1,3 +1,5 @@
+TODO: docker builds and travis ci
+
 15.04.2017
 
 **html5validator** has started to fail with `This document appears to be written in Danish but the "html" start tag has "lang="en"` error since 0.27 version. Workaround has been added by ignoring such warnings.
@@ -88,6 +90,14 @@ Issue: https://github.com/php-coder/mystamps/issues/538
 
 ***
 
+06.01.2017
+
+I was needed to render categories with its subcategories. Database is returning data in the form (sub category name + category name or null). It turns out that it's impossible to render this data with **Thymeleaf** as a `<select>` with `<optgroup>` elements. I had to do a data transformation inside of a service method.
+
+Commit: https://github.com/php-coder/mystamps/commit/b7fe1dac7a7f0bc09e9e153a8408687fd899c79f
+
+***
+
 05.10.2016
 
 Because **codenarc-maven-plugin** doesn't pick up `codenarc.properties` file, I had to use `@SuppressWarnings` for ignoring some rules.
@@ -141,9 +151,3 @@ TODO: revert this commit when #314 will be fixed
 Commit: [ec40a6ad43](https://github.com/php-coder/mystamps/commit/ec40a6ad431b77c922195bd3225a4963416cea43)
 
 Issue: https://github.com/php-coder/mystamps/issues/314
-
-***
-
-TODO: docker builds and travis ci
-
-TODO: thymeleaf and grouping in the view (findFirstLevelCategories)
