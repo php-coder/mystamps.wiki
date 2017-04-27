@@ -94,7 +94,7 @@ Issue: https://github.com/php-coder/mystamps/issues/538
 
 I was needed to render categories with its subcategories. Database is returning data in the form (sub category name + category name or null). It turns out that it's impossible to render this data with **Thymeleaf** as a `<select>` with `<optgroup>` elements. I had to do a data transformation inside of a service method.
 
-Commit: https://github.com/php-coder/mystamps/commit/b7fe1dac7a7f0bc09e9e153a8408687fd899c79f
+Commit: [b7fe1dac7](https://github.com/php-coder/mystamps/commit/b7fe1dac7a7f0bc09e9e153a8408687fd899c79f)
 
 ***
 
