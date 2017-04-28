@@ -1,5 +1,3 @@
-TODO: docker builds and travis ci
-
 15.04.2017
 
 **html5validator** has started to fail with `This document appears to be written in Danish but the "html" start tag has "lang="en"` error since 0.27 version. Workaround has been added by ignoring such warnings.
@@ -151,3 +149,13 @@ TODO: revert this commit when #314 will be fixed
 Commit: [ec40a6ad43](https://github.com/php-coder/mystamps/commit/ec40a6ad431b77c922195bd3225a4963416cea43)
 
 Issue: https://github.com/php-coder/mystamps/issues/314
+
+***
+
+19.01.2016
+
+When I tried to switch to using docker based infrastructure in **Travis CI**, integration tests has started to fail because `Spring application did not start before the configured timeout (30000ms)`. Increasing a log levels didn't help to reveal root cause. I've asked Spring Boot developers on chat and they said that they also tried to use docker infrastructure in Travis and gave up at the end. So I decided to stay with the non-docker based version too.
+
+Build log: https://travis-ci.org/php-coder/mystamps/jobs/103406690
+
+Build log with enabled debug messages: https://travis-ci.org/php-coder/mystamps/jobs/103409336
