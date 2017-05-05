@@ -161,3 +161,15 @@ When I tried to switch to using docker based infrastructure in **Travis CI**, in
 Build log: https://travis-ci.org/php-coder/mystamps/jobs/103406690
 
 Build log with enabled debug messages: https://travis-ci.org/php-coder/mystamps/jobs/103409336
+
+***
+
+04.02.2014
+
+`MultipartFile.transferTo()` from Spring Framwork works incorrectly with Jetty: it saves a file relative to a directory from `multipart-config/location` (in `web.xml`). As a result instead of saving file to /data/uploads it tries to write it to /tmp/data/uploads. I added a workaround for this behavior by not using `transferTo()` method and writing a file manually.
+
+TODO: remove this workaround because it was fixed in Spring Framework 4.3.8 (see https://jira.spring.io/browse/SPR-15257)
+
+Commit: [a3bb652ff](https://github.com/php-coder/mystamps/commit/a3bb652ffb8b423656b0807382d6ab1e39d67e34)
+
+Issue: https://jira.spring.io/browse/SPR-12650
