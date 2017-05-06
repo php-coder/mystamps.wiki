@@ -1,3 +1,11 @@
+06.05.2017
+
+When we were implementing a suggestion link on the /series/add page, we had 2 options: return a suggestion together with a page or request it later, as AJAX call, when page will be loaded in a browser. We decided to stick with a second approach because **suggestion feature** is an optional. We don't want to make more queries on the server during page rendering.
+
+Commit: [9827abb91](https://github.com/php-coder/mystamps/commit/9827abb910f24432811017516d0a8f36d517752d)
+
+***
+
 15.04.2017
 
 **html5validator** has started to fail with `This document appears to be written in Danish but the "html" start tag has "lang="en"` error since 0.27 version. Workaround has been added by ignoring such warnings.
