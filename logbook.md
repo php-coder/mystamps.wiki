@@ -136,9 +136,7 @@ Issue: https://github.com/CodeNarc/CodeNarc/issues/176
 
 Deploy to prod with **ansible** has started to fail with `{"assertion": "war_file.stat.exists", "changed": false, "evaluated_to": false, "failed": true}` To workaround this error I rolled back to last working version 2.1.1.0
 
-UPDATED(16.05.2017): it turns out that I sed a `stat` module in a wrong way. Path to a file must be an absolute and not a relative one. I've correct it.
-
-Commits: [fc72d3b93](https://github.com/php-coder/mystamps/commit/fc72d3b931903033c004cf0fad8dd849ab3816a5), [a825305ba](https://github.com/php-coder/mystamps/commit/a825305ba4c525b8ae6936e18fcfa772394d512b)
+Commits: [fc72d3b93](https://github.com/php-coder/mystamps/commit/fc72d3b931903033c004cf0fad8dd849ab3816a5)
 
 Issue: https://github.com/ansible/ansible-modules-core/issues/5115
 
