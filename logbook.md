@@ -1,3 +1,15 @@
+27.05.2017
+
+During writing a test, it turned out that the keyword `Textfield Value Should Be` from **Selenium2Library** fails with NullPointerException, when it's used for getting a value from the `<input type=url>`. I've filled an issue to the upstream.
+
+TODO: remove this workaround when it will be fixed in the upstream
+
+Commit: [690505272](https://github.com/php-coder/mystamps/commit/690505272a11daa4ae7293e8cb82e3e7c0b845de#diff-41a31e3d76a8d79f1b3b7e123d8a0c59R12)
+
+Issue: https://github.com/MarkusBernhardt/robotframework-selenium2library-java/issues/92
+
+***
+
 06.05.2017
 
 When we were implementing a suggestion link on the /series/add page, we had 2 options: return a suggestion together with a page or request it later, as AJAX call, when page will be loaded in a browser. We decided to stick with a second approach because **suggestion feature** is an optional. We don't want to make more queries on the server during page rendering.
