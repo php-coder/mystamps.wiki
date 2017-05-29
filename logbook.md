@@ -2,7 +2,7 @@
 
 In order to import **test image** into the database I had to move an image file from the `src/test/resources` into the `src/main/resources` directory because **liquibase** is executing during the app startup and it doesn't distinguish between test and main resources (it just searches in a class path).
 
-Commit: [](https://github.com/php-coder/mystamps/commit/)
+Commit: [646bb1670](https://github.com/php-coder/mystamps/commit/646bb16706d3dc41fe8d613f101ac6679ac5cc92)
 
 ***
 
