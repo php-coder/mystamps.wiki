@@ -1,3 +1,11 @@
+29.05.2017
+
+In order to import **test image** into the database I had to move a file from the `src/test/resources` into the `src/main/resources` directory because **liquibase** is executing during the app startup and it doesn't distinguish between test and main resources (it just searches in a class path).
+
+Commit: [](https://github.com/php-coder/mystamps/commit/)
+
+***
+
 27.05.2017
 
 During writing a test, it turned out that the keyword `Textfield Value Should Be` from **Selenium2Library** fails with NullPointerException, when it's used for getting a value from the `<input type=url>`. I've filled an issue to the upstream.
