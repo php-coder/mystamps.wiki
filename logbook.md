@@ -1,6 +1,6 @@
 29.05.2017
 
-In order to import **test image** into the database I had to move a file from the `src/test/resources` into the `src/main/resources` directory because **liquibase** is executing during the app startup and it doesn't distinguish between test and main resources (it just searches in a class path).
+In order to import **test image** into the database I had to move an image file from the `src/test/resources` into the `src/main/resources` directory because **liquibase** is executing during the app startup and it doesn't distinguish between test and main resources (it just searches in a class path).
 
 Commit: [](https://github.com/php-coder/mystamps/commit/)
 
