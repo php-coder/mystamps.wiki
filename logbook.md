@@ -1,3 +1,13 @@
+30.05.2017
+
+When authenticated user is opening `//series/add` URL, an exception `org.thymeleaf.exceptions.TemplateInputException: Error resolving template "/series/add", template might not exist or might not be accessible by any of the configured Template Resolvers` occurs. Because this looks like a but in the **Spring Framework**, I've created an issue for that.
+
+Issue: https://github.com/php-coder/mystamps/issues/599
+
+Issue: https://jira.spring.io/browse/SPR-15596
+
+***
+
 29.05.2017
 
 In order to import **test image** into the database I had to move an image file from the `src/test/resources` into the `src/main/resources` directory because **liquibase** is executing during the app startup and it doesn't distinguish between test and main resources (it just searches in a class path).
