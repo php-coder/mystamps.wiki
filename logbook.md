@@ -1,3 +1,11 @@
+13.07.2017
+
+It turned out that **Thymeleaf Tooglz** dialect has a regression that prevents it from removing `xmlns:togglz` attribute from the document. It has been reported to the upstream.
+
+Issue: https://github.com/heneke/thymeleaf-extras-togglz/issues/10
+
+***
+
 30.05.2017
 
 When authenticated user is opening `//series/add` URL, an exception `org.thymeleaf.exceptions.TemplateInputException: Error resolving template "/series/add", template might not exist or might not be accessible by any of the configured Template Resolvers` occurs. Because this looks like a but in the **Spring Framework**, I've created an issue for that.
