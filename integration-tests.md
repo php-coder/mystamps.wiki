@@ -10,9 +10,16 @@ Tests' results will be printed on console. HTML report also available at `target
 
 ## Where to find tests' code
 
-Tests use TestNG framework and located under `src/test/java` directory.
+There are 2 types of the tests:
+
+- the old one that use TestNG framework. They are located under `src/test/java` directory.
+- the new one that use Robot framework. They are located under `src/test/robotframework` directory.
 
 ## Links
 
 * [Maven Failsafe Plugin](http://maven.apache.org/surefire/maven-failsafe-plugin/)
 * [TestNG](http://testng.org)
+* [Robot Framework official site](http://robotframework.org/)
+* [robotframework-maven-plugin](http://robotframework.org/MavenPlugin/examples/seleniumlibrary.html)
+* [Selenium library for Robot Framework](https://github.com/MarkusBernhardt/robotframework-selenium2library-java)
+* [The list of Selenium keywords](https://repo1.maven.org/maven2/com/github/markusbernhardt/robotframework-selenium2library-java/1.4.0.8/robotframework-selenium2library-java-1.4.0.8-libdoc.html)
