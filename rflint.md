@@ -6,7 +6,7 @@
 
 ## How to run
 
-    rflint --ignore TooFewKeywordSteps --configure LineTooLong:110 src/test/robotframework
+    rflint --ignore TooFewKeywordSteps --ignore TooManyTestSteps --configure LineTooLong:130 src/test/robotframework
 
 ## Where to find results
 
