@@ -1,3 +1,11 @@
+20.07.2017
+
+Most of our checks now are get executed only when files with a certain type were modified. This should provide a faster feedback loop.
+
+Commit: [7da91a53a](https://github.com/php-coder/mystamps/commit/7da91a53a1d7f43670d67adfce359814fa7ee27a)
+
+***
+
 13.07.2017
 
 It turned out that **Thymeleaf Tooglz** dialect has a regression that prevents it from removing `xmlns:togglz` attribute from the document. It has been reported to the upstream.
