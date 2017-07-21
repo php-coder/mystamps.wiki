@@ -1,6 +1,6 @@
 20.07.2017
 
-Most of our checks now are get executed only when files with a certain type were modified. This should provide a faster feedback loop.
+Most of our **checks on CI** now are get executed only when files with a certain type were modified. This should provide a faster feedback loop.
 
 Commit: [7da91a53a](https://github.com/php-coder/mystamps/commit/7da91a53a1d7f43670d67adfce359814fa7ee27a)
 
