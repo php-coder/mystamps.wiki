@@ -80,11 +80,11 @@ Issue: https://github.com/heneke/thymeleaf-extras-togglz/issues/9
 
 **danger** has started to fail with `'find_merge_base': Cannot find a merge base between danger_base and danger_head` on pull requests. To workaround this error I rolled back to last working version 4.3.1
 
-TODO: try to increase git clone depth in `.travis.yml`
-
 Commits: [f0db7759d](https://github.com/php-coder/mystamps/commit/f0db7759d092331d104c832f2a8f56c001b48feb), [ad3a23e31](https://github.com/php-coder/mystamps/commit/ad3a23e312d8450dc80ff3b3ee0221eddfe42f43)
 
 Issue: https://github.com/danger/danger/issues/768
+
+UPDATE(21.07.2017): I suspect that it caused by the [08bb9a48b](https://github.com/php-coder/mystamps/commit/08bb9a48b03f1a00cf31deb24ee7ac184a0a4d79) commit where I decreased the depth of git clone. In order to validate this theory I've reverted all 3 commits (see [a922225bc](https://github.com/php-coder/mystamps/commit/a922225bcb33da1cda238e0f55f274f4efbdad1c), [b7f42d326](https://github.com/php-coder/mystamps/commit/b7f42d32649c615b4f80351746d0eee865f7f636), [a502b7e17](https://github.com/php-coder/mystamps/commit/a502b7e17ec4b52a9150b44bf969d178f07f46d3)).
 
 ***
 
@@ -108,7 +108,7 @@ Issue: https://github.com/MarkusBernhardt/robotframework-selenium2library-java/i
 
 27.02.2017
 
-**Selenium2Library** shows poor error message when we'are trying to interact with invisible element: `You may only interact with visible elements`. It doesn't contain locator of this element, for example. I've created an issue for that in upstream but author said that it should be implemented in the Selenium itself.
+**Selenium2Library** shows poor error message when we're trying to interact with an invisible element: `You may only interact with visible elements`. It doesn't contain locator of this element, for example. I've created an issue for that in upstream but author said that it should be implemented in the Selenium itself.
 
 Issue: https://github.com/robotframework/Selenium2Library/issues/769
 
@@ -214,7 +214,7 @@ Build log with enabled debug messages: https://travis-ci.org/php-coder/mystamps/
 
 04.02.2014
 
-`MultipartFile.transferTo()` from Spring Framwork works incorrectly with Jetty: it saves a file relative to a directory from `multipart-config/location` (in `web.xml`). As a result instead of saving file to /data/uploads it tries to write it to /tmp/data/uploads. I added a workaround for this behavior by not using `transferTo()` method and writing a file manually.
+`MultipartFile.transferTo()` from Spring Framework works incorrectly with Jetty: it saves a file relative to a directory from `multipart-config/location` (in `web.xml`). As a result instead of saving file to /data/uploads it tries to write it to /tmp/data/uploads. I added a workaround for this behavior by not using `transferTo()` method and writing a file manually.
 
 TODO: remove this workaround because it was fixed in Spring Framework 4.3.8 (see https://jira.spring.io/browse/SPR-15257)
 
