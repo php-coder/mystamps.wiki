@@ -2,6 +2,10 @@
 
 Most of our **checks on CI** now get executed only when files with a certain type were modified. This should provide a faster feedback loop.
 
+Checks are also being run when their configuration has been changed. If check performed by a maven plugin, it will be always run when `pom.xml` is modified. The same logic applies to the tools that are being installed from the `.travis.yml` file. Unfortunately, we have to unconditionally run checks even if change in a file wasn't related to the plugin/tool configuration.
+
+Also there is no way to disable skipping logic and if you need to run a specific check there is no way to force its execution. I was thinking about introducing environment variable or using a special magic comment from a commit message but decided to leave it as-is for a now (although it can be added later).
+
 Commit: [7da91a53a](https://github.com/php-coder/mystamps/commit/7da91a53a1d7f43670d67adfce359814fa7ee27a)
 
 ***
