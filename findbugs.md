@@ -10,7 +10,7 @@ Results will be printed on console.
 
 ## Configuration
 
-Suppressions file: `src/main/config/findbugs-filter.xml`
+Filter file: `src/main/config/findbugs-filter.xml`
 
 ## Links
 
