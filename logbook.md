@@ -1,3 +1,13 @@
+01.08.2017
+
+Buggy **TravisCI** has started to trim the build logs. To be able to find out why Robot Framework tests fail, I tried to reduce output from the builds by gzipping the report. Later I also decided to use XML report that contains just a raw data. Unfortunately, it didn't help but the changes are good to having them permanently.
+
+Issue: https://github.com/travis-ci/travis-ci/issues/8189
+
+Commits: [921974d9f](https://github.com/php-coder/mystamps/commit/921974d9f9092fd4395479811f501b041c234d18), [a3090467a](https://github.com/php-coder/mystamps/commit/a3090467aee4843137459bad072df23d0e0b74c4)
+
+***
+
 20.07.2017
 
 Most of our **checks on CI** now get executed only when files with a certain type were modified. This should provide a faster feedback loop.
