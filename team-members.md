@@ -14,7 +14,7 @@
 
 ## Closed at least 5 tickets
 
-* [bodom91](https://github.com/bodom91) (Maxim Shestakov, [7 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3Abodom91), [list of commits](https://github.com/php-coder/mystamps/commits?author=bodom91))
+* [bodom91](https://github.com/bodom91) (Maxim Shestakov, [8 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3Abodom91), [list of commits](https://github.com/php-coder/mystamps/commits?author=bodom91))
 * [aarexer](https://github.com/aarexer) (Aleksandr Kuchuk, [5 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3Aaarexer), [list of commits](https://github.com/php-coder/mystamps/commits?author=aarexer))
 * [AleksSPb](https://github.com/AleksSPb) (Alexander Parkhomenko, [5 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3AAleksSPb), [list of commits](https://github.com/php-coder/mystamps/commits?author=AleksSPb))
 
