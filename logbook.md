@@ -26,6 +26,8 @@ It turned out that **Thymeleaf Tooglz** dialect has a regression that prevents i
 
 Issue: https://github.com/heneke/thymeleaf-extras-togglz/issues/10
 
+UPDATE(23.08.2017): submitted Pull Request: https://github.com/heneke/thymeleaf-extras-togglz/pull/11
+
 ***
 
 30.05.2017
