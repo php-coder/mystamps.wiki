@@ -1,3 +1,15 @@
+26.08.2017
+
+**CodeNarc** produces `SpaceAfterComma` false positive. I've reported about it to the upstream.
+
+TODO: remove these suppressions when the issue will be fixed in the upstream
+
+Commits: [3878ba2d9](https://github.com/php-coder/mystamps/commit/3878ba2d9303166b2c2c4b95ae9ba9e0854e6898)
+
+Issue: https://github.com/CodeNarc/CodeNarc/issues/225
+
+***
+
 01.08.2017
 
 Buggy **TravisCI** has started to trim the build logs. To be able to find out why Robot Framework tests fail, I tried to reduce output from the builds by gzipping the report. Later I also decided to use XML report that contains just a raw data. Unfortunately, it didn't help but the changes are good to having them permanently.
