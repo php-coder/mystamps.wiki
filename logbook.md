@@ -42,7 +42,7 @@ UPDATE(23.08.2017): PR has been submitted: https://github.com/heneke/thymeleaf-e
 
 UPDATE(23.08.2017): workaround has been added: [bbc3f66f5](https://github.com/php-coder/mystamps/commit/bbc3f66f592a78397b48a39136f2630b4c1026ae)
 
-TODO: remove this workaround when PR will be fixed by the upstream
+UPDATE(27.08.2017): a new version was released and workaround has been removed in commit [2d98048dd](https://github.com/php-coder/mystamps/commit/2d98048ddad04ad8f3790c54a8c41a2cbf7dde6d)
 
 ***
 
