@@ -8,6 +8,8 @@ TODO: mention truncated logs
 
 TODO: mention transition to trusty and broken MySQL
 
+***
+
 26.08.2017
 
 **CodeNarc** produces `SpaceAfterComma` false positive. I've reported about it to the upstream.
