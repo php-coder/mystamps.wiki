@@ -1,4 +1,5 @@
 TODO: add 8ec711fcf1fc2918262bbfa821d56ccaa9767b65 (emulating `<fmt:formatNumber>`)
+TODO: add 3708eac0c7f8554b0b26005567d22e5128cbc937 (non-minified selectize.js)
 
 26.08.2017
 
