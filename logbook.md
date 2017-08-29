@@ -1,3 +1,5 @@
+TODO: add 8ec711fcf1fc2918262bbfa821d56ccaa9767b65 (emulating `<fmt:formatNumber>`)
+
 26.08.2017
 
 **CodeNarc** produces `SpaceAfterComma` false positive. I've reported about it to the upstream.
