@@ -100,16 +100,21 @@ coder@my-server$ sudo apt-get install -y logwatch
 
 ```
 coder@my-server$ sudo apt-get install -y mysql-server-5.7
-coder@my-server$ sudo vim /etc/mysql/conf.d/utf8.cnf
-[mysqld]
-character_set_server=utf8
-coder@my-server$ sudo service mysql restart
 coder@my-server$ sudo mysql -u root -p
 mysql> CREATE DATABASE mystamps CHARACTER SET utf8;
 mysql> CREATE USER mystamps@localhost IDENTIFIED BY 'p@assword';
 mysql> GRANT ALL PRIVILEGES ON mystamps.* TO mystamps@localhost;
 mysql> FLUSH PRIVILEGES;
 ```
+
+The following steps is not needed anymore:
+```
+coder@my-server$ sudo vim /etc/mysql/conf.d/utf8.cnf
+[mysqld]
+character_set_server=utf8
+coder@my-server$ sudo service mysql restart
+```
+
 ## Restoring database backup (optional)
 
 ```
