@@ -10,6 +10,8 @@ TODO: mention transition to trusty and broken MySQL
 
 TODO: mention html5validator and _JAVA_OPTIONS
 
+TODO: CSP, and unsafe-inline
+
 ***
 
 26.08.2017
