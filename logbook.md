@@ -10,7 +10,9 @@ TODO: mention transition to trusty and broken MySQL
 
 TODO: mention html5validator and _JAVA_OPTIONS
 
-TODO: CSP, and unsafe-inline
+TODO: CSP and unsafe-inline
+
+TODO: CSP and unsafe-eval
 
 ***
 
@@ -235,6 +237,8 @@ Deploy to prod with **ansible** has started to fail with `{"assertion": "war_fil
 Commits: [fc72d3b93](https://github.com/php-coder/mystamps/commit/fc72d3b931903033c004cf0fad8dd849ab3816a5)
 
 Issue: https://github.com/ansible/ansible-modules-core/issues/5115
+
+UPDATE(21.09.2017): the new address of the issue is https://github.com/ansible/ansible/issues/29618
 
 ***
 
