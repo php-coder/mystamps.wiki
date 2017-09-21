@@ -18,7 +18,7 @@ TODO: CSP and unsafe-eval
 
 21.09.2017
 
-After enabling Content Security Policy, I've started to get errors from browser in the **Togglz** web console about using `style` attribute. I added workaround for them by using hash-sums and also submitted an issue to the upstream.
+After enabling Content Security Policy, I've started to get errors from a browser on the **Togglz** web console about using `style` attribute. I added workaround for them by using hash-sums and also submitted an issue to the upstream.
 
 Commits: [d9b322ecf](https://github.com/php-coder/mystamps/commit/d9b322ecf4e6003cf7a337969f39176bec9510b8)
 
