@@ -20,7 +20,7 @@ TODO: CSP and unsafe-eval
 
 After enabling Content Security Policy, I've started to get errors from a browser on the **H2** web console about using `style` attribute. I added workaround for them by using hash-sums and also submitted an issue to the upstream.
 
-Commits: TBD
+Commits: [bd7216d29](https://github.com/php-coder/mystamps/commit/bd7216d297eb71fe543fb8b454169bcbe98c46bd)
 
 Issue: https://github.com/h2database/h2database/issues/612
 
