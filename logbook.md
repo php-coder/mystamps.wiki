@@ -16,6 +16,16 @@ TODO: CSP and unsafe-eval
 
 ***
 
+22.09.2017
+
+After enabling Content Security Policy, I've started to get errors from a browser on the **H2** web console about using `style` attribute. I added workaround for them by using hash-sums and also submitted an issue to the upstream.
+
+Commits: TBD
+
+Issue: https://github.com/h2database/h2database/issues/612
+
+***
+
 21.09.2017
 
 After enabling Content Security Policy, I've started to get errors from a browser on the **Togglz** web console about using `style` attribute. I added workaround for them by using hash-sums and also submitted an issue to the upstream.
