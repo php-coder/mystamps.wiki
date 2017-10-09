@@ -188,7 +188,7 @@ Issue: https://github.com/MarkusBernhardt/robotframework-selenium2library-java/i
 
 **Selenium2Library** shows poor error message when we're trying to interact with an invisible element: `You may only interact with visible elements`. It doesn't contain locator of this element, for example. I've created an issue for that in upstream but author said that it should be implemented in the Selenium itself.
 
-Issue: https://github.com/robotframework/Selenium2Library/issues/769
+Issue: https://github.com/robotframework/SeleniumLibrary/issues/769
 
 UPDATED(26.04.2017): I've created this in the Selenium: https://github.com/SeleniumHQ/selenium/issues/3917
 
