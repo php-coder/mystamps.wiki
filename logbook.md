@@ -108,9 +108,11 @@ During writing a test, it turned out that the keyword `Textfield Value Should Be
 
 TODO: remove this workaround when it will be fixed in the upstream
 
-Commit: [690505272](https://github.com/php-coder/mystamps/commit/690505272a11daa4ae7293e8cb82e3e7c0b845de#diff-41a31e3d76a8d79f1b3b7e123d8a0c59R12)
+Commits: [690505272](https://github.com/php-coder/mystamps/commit/690505272a11daa4ae7293e8cb82e3e7c0b845de#diff-41a31e3d76a8d79f1b3b7e123d8a0c59R12), [e79793d89](https://github.com/php-coder/mystamps/commit/e79793d89b5718eaeb82f05c8b7e8f4102fbc8f4)
 
 Issue: https://github.com/MarkusBernhardt/robotframework-selenium2library-java/issues/92
+
+UPDATE(17.10.2017): workaround has been added.
 
 ***
 
