@@ -416,4 +416,6 @@ coder@my-server$ sudo systemctl disable apt-daily-upgrade.timer # I'm not sure t
 coder@my-server$ sudo apt-get remove -y unattended-upgrades
 ```
 
-See also: http://www.hiroom2.com/2016/05/18/ubuntu-16-04-auto-apt-update-and-apt-upgrade/
+See also:
+- http://www.hiroom2.com/2016/05/18/ubuntu-16-04-auto-apt-update-and-apt-upgrade/
+- https://habrahabr.ru/company/flant/blog/330406/
