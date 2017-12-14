@@ -16,6 +16,16 @@ TODO: CSP and unsafe-eval
 
 ***
 
+14.12.2017
+
+0pdd complained on `@todo` marker inside a comment in the `checkstyle.xml` file. I filled an issue and got an advice to replace it by `&#x40;todo`. I applied this workaround.
+
+Commit: [c6899e756](https://github.com/php-coder/mystamps/commit/c6899e756af5dcbf37472a78fa43d3a0ec88d4fc)
+
+Issue: https://github.com/yegor256/0pdd/issues/168
+
+***
+
 22.09.2017
 
 After enabling Content Security Policy, I've started to get errors from a browser on the **H2** web console about using `style` attribute. I added workaround for them by using hash-sums and also submitted an issue to the upstream.
