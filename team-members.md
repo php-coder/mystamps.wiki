@@ -33,7 +33,4 @@
 
 ## Working on their first commit
 
-* [devlat](https://github.com/devlat)
-* [Smetanin](https://github.com/Smetanin)
-* [AlinaBabenko](https://github.com/AlinaBabenko)
-* [Tachkin](https://github.com/Tachkin)
+None.
