@@ -18,7 +18,7 @@ TODO: CSP and unsafe-eval
 
 30.12.2017
 
-Because **Travis CI** has **MySQL** version 5.6.43, we couldn't have an unique index on the column that has a length that exceed 767 bytes. Our production server is running on 5.7.20 that doesn't have such limitation. In order to be able to run migrations on all the environments, I set the type of the `series_import_requests.url` column to `VARCHAR(767)` (instead of `VARCHAR(768)` or `VARCHAR(1024)` as I wanted before).
+Because **Travis CI** has **MySQL** version 5.6.43, we couldn't have an unique index on a column that has a length that exceeds 767 bytes. Our production server is running on 5.7.20 that doesn't have such limitation. In order to be able to run migrations on all the environments, I set type of the `series_import_requests.url` column to `VARCHAR(767)` (instead of `VARCHAR(768)` or `VARCHAR(1024)` as I wanted before).
 
 Commits: [33dd90250](https://github.com/php-coder/mystamps/commit/33dd902500501d3fdc3a744229ad921982adbc01)
 
