@@ -16,6 +16,14 @@ TODO: CSP and unsafe-eval
 
 ***
 
+30.12.2017
+
+Because **Travis CI** has **MySQL** version 5.6.43, we couldn't have an unique index on the column that has a length that exceed 767 bytes. Our production server is running on 5.7.20 that doesn't have such limitation. In order to be able to run migrations on all the environments, I set the type of the `series_import_requests.url` column to `VARCHAR(767)` (instead of `VARCHAR(768)` or `VARCHAR(1024)` as I wanted before).
+
+Commits: [33dd90250](https://github.com/php-coder/mystamps/commit/33dd902500501d3fdc3a744229ad921982adbc01)
+
+***
+
 14.12.2017
 
 0pdd complained on `@todo` marker inside a comment in the `checkstyle.xml` file. I filled an issue and got an advice to replace it by `&#x40;todo`. I applied this workaround.
@@ -143,6 +151,8 @@ TODO: remove this workaround when false positive will be fixed in the upstream
 Commits: [a09a3f523](https://github.com/php-coder/mystamps/commit/a09a3f52398b0c68cc242040fe7f8302eac302ed), [0abdb8103](https://github.com/php-coder/mystamps/commit/0abdb8103d3b3569ef99835f91644f580343e4e2)
 
 Issue: https://github.com/svenkreiss/html5validator/issues/32
+
+UPDATE(29.12.2017): it still there and I created an issue in our tracker: https://github.com/php-coder/mystamps/issues/783
 
 ***
 
