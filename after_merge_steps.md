@@ -11,7 +11,7 @@ Follow the recommendations:
 - Add labels: `techdebt`, `area/unit tests`
 - Fill comment by template: `Tech debt for: <commit> (#<issueNumber>)`
 
-Hint: for a very trivial methods you can generate unit test by using this Go code: https://play.golang.org/p/cRZE41eoL2
+Hint: for a very trivial methods you can generate unit test by using this Golang code: https://play.golang.org/p/0XwWR5K7w-V
 
 ### Integration tests
 
