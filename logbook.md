@@ -50,11 +50,13 @@ Commits: [d9b322ecf](https://github.com/php-coder/mystamps/commit/d9b322ecf4e600
 
 Issue: https://github.com/togglz/togglz/issues/248
 
+UPDATE(15.12.2017): one of the `style` attributes gone after I updated Togglz to 2.5.0 version in the commit [47a2dffd0](https://github.com/php-coder/mystamps/commit/47a2dffd0823b08dce85610c9f96aafa192ed694)
+
 ***
 
 07.09.2017
 
-**TravisCI** [environment has been changed](https://docs.travis-ci.com/user/build-environment-updates/2017-09-06/#Added) and now it contains `_JAVA_OPTIONS="-Xmx2048m -Xms512m"` variable. This innocent change breaks our build because **html5validator** show warnings about that variable. I added a workaround for that and reported to the upstream.
+**TravisCI** [environment has been changed](https://docs.travis-ci.com/user/build-environment-updates/2017-09-06/#Added) and now it contains `_JAVA_OPTIONS="-Xmx2048m -Xms512m"` variable. This innocent change breaks our build because **html5validator** shows warning about that variable. I added a workaround for that and reported to the upstream.
 
 Commits: [69cb4df5d](https://github.com/php-coder/mystamps/commit/69cb4df5db80291ee2680750864daebe501d4b5c)
 
