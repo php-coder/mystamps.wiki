@@ -153,6 +153,7 @@ Commits: [a09a3f523](https://github.com/php-coder/mystamps/commit/a09a3f52398b0c
 Issue: https://github.com/svenkreiss/html5validator/issues/32
 
 UPDATE(29.12.2017): it still there and I created an issue in our tracker: https://github.com/php-coder/mystamps/issues/783
+
 UPDATE(14.01.2018): in the commit [883918435](https://github.com/php-coder/mystamps/commit/883918435b15432ff01277a72c636ff74744bb25), I removed all workarounds and has started to use a new `--no-langdetect` option that was introduced in html5validator 0.2.10
 
 ***
