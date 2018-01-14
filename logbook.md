@@ -8,8 +8,6 @@ TODO: mention truncated logs
 
 TODO: mention transition to trusty and broken MySQL
 
-TODO: mention html5validator and _JAVA_OPTIONS
-
 TODO: CSP and unsafe-inline
 
 TODO: CSP and unsafe-eval
@@ -51,6 +49,20 @@ After enabling Content Security Policy, I've started to get errors from a browse
 Commits: [d9b322ecf](https://github.com/php-coder/mystamps/commit/d9b322ecf4e6003cf7a337969f39176bec9510b8)
 
 Issue: https://github.com/togglz/togglz/issues/248
+
+***
+
+07.09.2017
+
+**TravisCI** [environment has been changed](https://docs.travis-ci.com/user/build-environment-updates/2017-09-06/#Added) and now it contains `_JAVA_OPTIONS="-Xmx2048m -Xms512m"` variable. This innocent change breaks our build because **html5validator** show warnings about that variable. I added a workaround for that and reported to the upstream.
+
+Commits: [69cb4df5d](https://github.com/php-coder/mystamps/commit/69cb4df5db80291ee2680750864daebe501d4b5c)
+
+Issues: https://github.com/php-coder/mystamps/issues/634
+
+Issue: https://github.com/svenkreiss/html5validator/issues/34
+
+UPDATE(14.01.2018): workaround has been removed in the commit [242d5ed37](https://github.com/php-coder/mystamps/commit/242d5ed3790e33fffc4c715c1ff7d5aaf82f17b6) as this warning were fixed by upstream in the 0.2.8 version.
 
 ***
 
