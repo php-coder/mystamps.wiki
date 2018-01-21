@@ -13,7 +13,7 @@ Follow the recommendations:
 
 Hint: for a very trivial methods you can generate unit test by using this Golang code: https://play.golang.org/p/0XwWR5K7w-V
 
-Hint: you can add [special comments](https://github.com/yegor256/pdd#how-to-format) to a code that will create issue automatically.
+Hint: you can add [special comments](https://github.com/yegor256/pdd#how-to-format) to a code that will create issue(s) automatically after a commit with such a comment will be merged.
 
 ### Integration tests
 
@@ -25,7 +25,7 @@ Follow the recommendations:
 - Describe cases with steps that should be tested
 - Append to line to comment: `Tech debt for: <commit> (#<issueNumber>)`
 
-Hint: you can add [special comments](https://github.com/yegor256/pdd#how-to-format) to a code that will create issue automatically.
+Hint: you can add [special comments](https://github.com/yegor256/pdd#how-to-format) to a code that will create issue(s) automatically after a commit with such a comment will be merged.
 
 ## Remove merged branch
 
