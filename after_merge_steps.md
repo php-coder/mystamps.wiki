@@ -13,6 +13,8 @@ Follow the recommendations:
 
 Hint: for a very trivial methods you can generate unit test by using this Golang code: https://play.golang.org/p/0XwWR5K7w-V
 
+Hint: you can add [special comments](https://github.com/yegor256/pdd#how-to-format) to a code that will create issue automatically.
+
 ### Integration tests
 
 When you're adding/modifying application behavior (and especially when it's visible to user) you should also add/update integration tests for this. However, if you didn't provide integration tests then I'm asking you to [create an issue](https://github.com/php-coder/mystamps/issues/new) for adding them later.
@@ -22,6 +24,8 @@ Follow the recommendations:
 - Add labels: `techdebt`, `area/integration tests`
 - Describe cases with steps that should be tested
 - Append to line to comment: `Tech debt for: <commit> (#<issueNumber>)`
+
+Hint: you can add [special comments](https://github.com/yegor256/pdd#how-to-format) to a code that will create issue automatically.
 
 ## Remove merged branch
 
