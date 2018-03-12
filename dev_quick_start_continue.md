@@ -2,11 +2,11 @@
 
 * create a separate branch where you will be working on the issue. This branch should be based on the `master` branch:
 
-```console
-$ git checkout -b ghXXX_meaningful_name master
-```
+  ```console
+  $ git checkout -b ghXXX_meaningful_name master
+  ```
 
-where `XXX` is the issue number and `meaningful_name` is a very short description of the issue.
+  where `XXX` is the issue number and `meaningful_name` is a very short description of the issue.
 
 * modify files that needed to add a feature/fix the issue, create commit(s)
 
