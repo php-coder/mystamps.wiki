@@ -14,7 +14,11 @@ where `XXX` is the issue number and `meaningful_name` is a very short descriptio
 
 * push branch to the GitHub
 
-* [create Pull Request](https://help.github.com/articles/creating-a-pull-request/) and add `Addressed to #XXX` to its description
+* create Pull Request in php-coder/mystamps repository:
+  - open https://github.com/php-coder/mystamps/pulls
+  - click on button "Create pull request"
+  - fill the relevant fields
+  - append `Addressed to #XXX` to the description
 
 * check the report from TravisCI and fix possible errors from different tools for static analysis
 
