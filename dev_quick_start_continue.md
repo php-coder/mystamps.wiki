@@ -26,4 +26,4 @@
 
 * (optional) create more commits to fix comments after code review
 
-* (optional) [squash all the commits to one](http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html) (and do `git push -f`)
+* (optional) [squash all the commits to one](http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html) (and do `git push --force-with-lease`)
