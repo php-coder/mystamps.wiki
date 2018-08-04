@@ -19,7 +19,6 @@
 * Install required plugins:
   - [Lombok Plugin](https://plugins.jetbrains.com/plugin/6317-lombok-plugin)
   - [Robot Framework Support](https://plugins.jetbrains.com/plugin/7415-robot-framework-support)
-  - [Cucumber for Java](https://plugins.jetbrains.com/plugin/7212-cucumber-for-java)
 * [Import MyStamps project into IDEA](https://www.jetbrains.com/idea/help/importing-project-from-maven-model.html#2)
 * **TODO**: Configure IDEA
   * [Configure Java SDK](https://www.jetbrains.com/help/idea/working-with-sdks.html#manage_sdks)
