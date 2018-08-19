@@ -52,6 +52,8 @@ Issue: https://github.com/togglz/togglz/issues/248
 
 UPDATE(15.12.2017): one of the `style` attributes gone after I updated Togglz to 2.5.0 version in the commit [47a2dffd0](https://github.com/php-coder/mystamps/commit/47a2dffd0823b08dce85610c9f96aafa192ed694)
 
+UPDATE(19.08.2018): the last `style` attribute was removed in Togglz 2.6.0 version in the commit [9c896a6d1](https://github.com/php-coder/mystamps/commit/9c896a6d1aef6d679a8eeb8c8df8f8f1d7c54977)
+
 ***
 
 07.09.2017
