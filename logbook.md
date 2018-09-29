@@ -12,6 +12,8 @@ TODO: CSP and unsafe-inline
 
 TODO: CSP and unsafe-eval
 
+TODO: mention about dependency between mocks and /image/1
+
 ***
 
 29.09.2018
