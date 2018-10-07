@@ -23,11 +23,11 @@ During migration to Selenium3, I faced the following error:
 
 > java.lang.NoSuchMethodError: org.apache.commons.io.IOUtils.toString(Ljava/io/InputStream;Ljava/nio/charset/Charset;)Ljava/lang/String;
 
-It has happened because of a conflict between dependencies: a newer **htmlunit** uses a method from `commons-io` that was introduced in version 2.3. At the same time, `robotframework-maven-plugin` depends on `plexus-io:2.7` that pulls `commons-io:2.2` Because the old version of the library was in a classpath, the tests were failing with that error. In order to fix this, I made a fork of robotframework-maven-plugin, that has updated version of `plexus-io` (and `commons-io` as a consequence). Until my pull request isn't merged, we will use a forked version of the plugin.
+It has happened because of a conflict between dependencies: a newer `htmlunit` uses a method from `commons-io` that was introduced in version 2.3. At the same time, **`robotframework-maven-plugin`** depends on `plexus-io:2.7` that pulls `commons-io:2.2` Because the old version of the library was in a classpath, the tests were failing with that error. In order to fix this, I made a fork of robotframework-maven-plugin, that has updated version of `plexus-io` (and `commons-io` as a consequence). Until my pull request isn't merged, we will use a forked version of the plugin.
 
 Pull Request: https://github.com/robotframework/MavenPlugin/pull/47
 
-Commits: [XXX](https://github.com/php-coder/mystamps/commit/XXX)
+Commits: [TODO](https://github.com/php-coder/mystamps/commit/TODO)
 
 ***
 
