@@ -14,7 +14,6 @@ TODO: CSP and unsafe-eval
 
 TODO: mention about dependency between mocks and /image/1
 
-
 ***
 
 06.10.2018
@@ -23,11 +22,25 @@ During migration to Selenium3, I faced the following error:
 
 > java.lang.NoSuchMethodError: org.apache.commons.io.IOUtils.toString(Ljava/io/InputStream;Ljava/nio/charset/Charset;)Ljava/lang/String;
 
-It has happened because of a conflict between dependencies: a newer `htmlunit` uses a method from `commons-io` that was introduced in version 2.3. At the same time, **`robotframework-maven-plugin`** depends on `plexus-io:2.7` that pulls `commons-io:2.2` Because the old version of the library was in a classpath, the tests were failing with that error. In order to fix this, I made a fork of robotframework-maven-plugin, that has updated version of `plexus-io` (and `commons-io` as a consequence). Until my pull request isn't merged, we will use a forked version of the plugin.
+It has happened because of a conflict between dependencies: a newer `htmlunit` uses a method from `commons-io` that was introduced in version 2.3. At the same time, **robotframework-maven-plugin** depends on `plexus-io:2.7` that pulls `commons-io:2.2` Because the old version of the library was in a classpath, the tests were failing with that error. In order to fix this, I made a fork of robotframework-maven-plugin, that has updated version of `plexus-io` (and `commons-io` as a consequence). Until my pull request isn't merged, we will use a forked version of the plugin.
+
+TODO: switch back to original version of robotframework-maven-plugin
 
 Pull Request: https://github.com/robotframework/MavenPlugin/pull/47
 
 Commits: [TODO](https://github.com/php-coder/mystamps/commit/TODO)
+
+***
+
+06.10.2018
+
+During integration of the **dockerfile-maven-plugin**, I faced up a limitation that I can't have Dockerfile in a separate directory. I wanted to continue to use `docker` directory but the plugin wants to have it in the root directory or at least in the same directory as a WAR file. There is a related pull request that adds support for a separate directory but it's not merged yet. Until it's merged, we will use a workaround: `mvn package` now also copies `docker/Dockerfile` into `target` and that directory is being used as a docker context.
+
+TODO: remove this workaround
+
+Pull Request: https://github.com/spotify/dockerfile-maven/pull/89
+
+Commits: [c09aa64814](https://github.com/php-coder/mystamps/commit/c09aa648142e4582bca0b160cb80988b078679f9)
 
 ***
 
