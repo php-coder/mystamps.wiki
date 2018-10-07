@@ -48,6 +48,8 @@ Commits: [c09aa64814](https://github.com/php-coder/mystamps/commit/c09aa648142e4
 
 After upgrade of **mysql-connector-java** to 5.1.47, the bug that [causes NullPointerException](https://travis-ci.org/php-coder/mystamps/jobs/435000067) was revealed. I had to revert version upgrade back to 5.1.46 version.
 
+TODO: update mysql-connector-java when this bug will be fixed
+
 Issue: https://bugs.mysql.com/bug.php?id=92089
 
 Commits: [3cb0dac9f](https://github.com/php-coder/mystamps/commit/3cb0dac9fb62bbc12331b7ea1378f3b56746714d)
