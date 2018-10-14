@@ -28,7 +28,7 @@ Commits: [8c4e9db272](https://github.com/php-coder/mystamps/commit/8c4e9db272b10
 
 07.10.2018
 
-TBD
+**dockerfile-maven-plugin** lacks support of `Dockerfile` in a separate directory.There is open pull request for adding such support but it isn't merged at this moment. In order to workaround this issue, we copy `Dockerfile` into `target` directory and use it as a docker context directory.
 
 TODO: remove a workaround when upstream merge this pull request.
 
