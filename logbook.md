@@ -16,6 +16,16 @@ TODO: mention about dependency between mocks and /image/1
 
 ***
 
+14.10.2018
+
+Because our existing infrastructure lives in Moscow time and data is stored in this format, I've configured **Docker container** to use `Europe/Moscow` timezone instead of UTC that was used by default.
+
+TODO: use UTC timezone again once #76 will be resolved.
+
+Commits: [8c4e9db272](https://github.com/php-coder/mystamps/commit/8c4e9db272b103818d74c94a68ba95d1b082d3a4)
+
+***
+
 06.10.2018
 
 During migration to Selenium3, I faced the following error:
