@@ -26,18 +26,6 @@ Commits: [8c4e9db272](https://github.com/php-coder/mystamps/commit/8c4e9db272b10
 
 ***
 
-07.10.2018
-
-**dockerfile-maven-plugin** doesn't support `Dockerfile` in a separate directory. There is a pull request for adding such support but it isn't merged at this moment. In order to workaround this issue, we copy `Dockerfile` into `target` directory and use it as a docker context directory.
-
-TODO: remove a workaround when upstream merge this pull request.
-
-Pull Request: https://github.com/spotify/dockerfile-maven/pull/89
-
-Commits: [c09aa64814](https://github.com/php-coder/mystamps/commit/c09aa648142e4582bca0b160cb80988b078679f9)
-
-***
-
 06.10.2018
 
 During migration to Selenium3, I faced the following error:
