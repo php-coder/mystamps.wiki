@@ -26,6 +26,18 @@ Commits: [8c4e9db272](https://github.com/php-coder/mystamps/commit/8c4e9db272b10
 
 ***
 
+07.10.2018
+
+TBD
+
+TODO: remove a workaround when upstream merge this pull request.
+
+Pull Request: https://github.com/spotify/dockerfile-maven/pull/89
+
+Commits: [c09aa64814](https://github.com/php-coder/mystamps/commit/c09aa648142e4582bca0b160cb80988b078679f9)
+
+***
+
 06.10.2018
 
 During migration to Selenium3, I faced the following error:
