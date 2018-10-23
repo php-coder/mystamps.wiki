@@ -14,6 +14,8 @@ TODO: CSP and unsafe-eval
 
 TODO: mention about dependency between mocks and /image/1
 
+TODO: https://github.com/yegor256/0pdd/issues/206 and eaa432546975f44e23b09c21f9740161fb90092d
+
 ***
 
 14.10.2018
