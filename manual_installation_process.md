@@ -94,6 +94,10 @@ See also [How To Set Up Timezone](https://www.digitalocean.com/community/tutoria
 
 ```
 coder@my-server$ sudo apt-get install -y logwatch
+coder@my-server$ sudo touch /etc/logwatch/conf/logwatch.conf
+coder@my-server$ sudoedit /etc/logwatch/conf/logwatch.conf
+Detail = High
+Service = "-sshd"
 ```
 
 ## Installing MySQL server
