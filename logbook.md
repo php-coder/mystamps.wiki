@@ -20,9 +20,9 @@ TODO: https://github.com/yegor256/0pdd/issues/206 and eaa432546975f44e23b09c21f9
 
 23.12.2018
 
-"Show similar series" feature has been added. Here are 2 notes:
+"Show similar series" feature has been added with the following notes:
 - there is no limit for number of series that will be displayed. I thought about limiting of 3 but decided to leave it as-is for now
-- the order of series isn't defined. In my initial idea, I thought about showing just 3 series in a random order but it's hard to do in a database-agnostic way.
+- the order of series isn't defined. In my initial idea, I thought about showing just 3 series in a random order but it's hard to do in a database-agnostic way
 
 Commits: [054f826ef](https://github.com/php-coder/mystamps/commit/054f826ef6706f82b4a7c04d73715d161d0c1a28)
 
