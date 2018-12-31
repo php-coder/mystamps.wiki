@@ -325,7 +325,11 @@ coder@my-server$ sudoedit /etc/apticron/apticron.conf
 +EMAIL='slava.semushin@gmail.com'
 SYSTEM='my-stamps.ru'
 CUSTOM_FROM='apticron@my-stamps.ru'
+```
 
+## Installing/configuring Exim
+
+```
 coder@my-server$ sudo apt-get install -y exim4
 coder@my-server$ sudo dpkg-reconfigure exim4-config
 # choose type "internet"
@@ -333,6 +337,22 @@ coder@my-server$ echo "This is a test." | mail -s Testing slava.semushin@gmail.c
 ```
 
 See also [How To Install the Send-Only Mail Server "Exim"](https://www.digitalocean.com/community/tutorials/how-to-install-the-send-only-mail-server-exim-on-ubuntu-12-04)
+
+Now, in order to fix errors like `2018-12-30 05:00:01 H=gmail-smtp-in.l.google.com [2a00:1450:400c:c07::1b] Network is unreachable` do the following:
+
+```
+coder@my-server$ sudo netstat -nlp | grep :25
+tcp        0      0 127.0.0.1:25            0.0.0.0:*               LISTEN      1490/exim4
+tcp6       0      0 ::1:25                  :::*                    LISTEN      1490/exim4
+coder@my-server$ sudoedit /etc/exim4/update-exim4.conf.conf
+-dc_local_interfaces='127.0.0.1 ; ::1'
++dc_local_interfaces='127.0.0.1'
+coder@my-server$ sudo systemctl restart exim4
+coder@my-server$ sudo netstat -nlp | grep :25
+tcp        0      0 127.0.0.1:25            0.0.0.0:*               LISTEN      16502/exim4
+```
+
+See for details: https://askubuntu.com/questions/927056/disable-ipv6-in-exim4/944419#944419
 
 ## Installing NewRelic agent for application monitoring
 
