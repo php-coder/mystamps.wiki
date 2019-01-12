@@ -26,9 +26,9 @@ Issue: https://github.com/yegor256/0pdd/issues/260
 
 Issue: https://github.com/yegor256/pdd/issues/117
 
-TODO: revert ff2556312 (and probably ef7b41ee4)
+TODO: revert ff2556312, a9ebbc44d (and probably ef7b41ee4)
 
-Commits: [ef7b41ee4](https://github.com/php-coder/mystamps/commit/ef7b41ee44b225de0a5a0c610b7f693fb3650e41), [ff2556312](https://github.com/php-coder/mystamps/commit/ff255631214be2581b2cf1533bda2e68644e5e9c)
+Commits: [ef7b41ee4](https://github.com/php-coder/mystamps/commit/ef7b41ee44b225de0a5a0c610b7f693fb3650e41), [ff2556312](https://github.com/php-coder/mystamps/commit/ff255631214be2581b2cf1533bda2e68644e5e9c), [a9ebbc44d](https://github.com/php-coder/mystamps/commit/a9ebbc44d462f88f82815ab807eb5b6ce681fbb0)
 
 ***
 
