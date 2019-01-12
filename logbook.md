@@ -18,6 +18,20 @@ TODO: https://github.com/yegor256/0pdd/issues/206 and eaa432546975f44e23b09c21f9
 
 ***
 
+12.01.2019
+
+TODO: explain
+
+Issue: https://github.com/yegor256/0pdd/issues/260
+
+Issue: https://github.com/yegor256/pdd/issues/117
+
+TODO: revert ff2556312 (and probably ef7b41ee4)
+
+Commits: [ef7b41ee4](https://github.com/php-coder/mystamps/commit/ef7b41ee44b225de0a5a0c610b7f693fb3650e41), [ff2556312](https://github.com/php-coder/mystamps/commit/ff255631214be2581b2cf1533bda2e68644e5e9c)
+
+***
+
 23.12.2018
 
 "Show similar series" feature has been added with the following notes:
