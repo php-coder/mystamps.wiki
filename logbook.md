@@ -18,6 +18,14 @@ TODO: https://github.com/yegor256/0pdd/issues/206 and eaa432546975f44e23b09c21f9
 
 ***
 
+16.01.2019
+
+Added one more tool for static analysis -- **errorprone**.
+
+Commits: [6aeba7da9](https://github.com/php-coder/mystamps/commit/6aeba7da9aaf50298ec42b3259274048f452d4bf)
+
+***
+
 12.01.2019
 
 TODO: explain
