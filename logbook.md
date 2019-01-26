@@ -44,6 +44,8 @@ TODO: enable `ParameterName` check after updating to a new version
 
 A newer version of 0pdd brought a new version of **pdd** that has a backward incompatible change: it has started to treat simple TODO comments as pdd instructions. Because we have many of them across the project and none of them are intented to satisfy pdd requirements, the latter started to fail a build. I've replaced TODO work in comments by FIXME to make it work again.
 
+Yet another regression has been identified: pdd started to complain on XML attribute like `value="TODO|XXX|NOPMD"`. I've filled a bug about that.
+
 Issue: https://github.com/yegor256/0pdd/issues/260
 
 Issue: https://github.com/yegor256/pdd/issues/117
