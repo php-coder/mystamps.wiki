@@ -19,7 +19,7 @@
 * Install required plugins:
   - [Lombok Plugin](https://plugins.jetbrains.com/plugin/6317-lombok-plugin)
   - [Robot Framework Support](https://plugins.jetbrains.com/plugin/7415-robot-framework-support)
-* [Import MyStamps project into IDEA](https://www.jetbrains.com/idea/help/importing-project-from-maven-model.html#2)
+* [Import MyStamps project into IDEA](https://www.jetbrains.com/help/idea/maven-support.html#maven_import_project_start)
 * **TODO**: Configure IDEA
   * [Configure Java SDK](https://www.jetbrains.com/help/idea/working-with-sdks.html#manage_sdks)
   * [Enable `Transparent native-to-ascii conversion` for properties files](https://www.jetbrains.com/help/idea/configuring-encoding-for-properties-files.html)
