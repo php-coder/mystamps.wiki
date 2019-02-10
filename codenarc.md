@@ -8,6 +8,10 @@
 
 Results will be printed on console. HTML report will be available at `target/site/codenarc.html`.
 
+## Notes
+
+On TravisCI we use a strict configuration that treat warnings as violations and fail the build if they are found.
+
 ## Links
 
 * [CodeNarc Maven Plugin](https://gleclaire.github.io/codenarc-maven-plugin/)
