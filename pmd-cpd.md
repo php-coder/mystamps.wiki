@@ -13,6 +13,10 @@ Results will be printed on console.
 
 Configuration file: `src/main/config/pmd.xml`
 
+## Notes
+
+CPD isn't being run on TravisCI.
+
 ## Links
 
 * [Maven PMD Plugin](http://maven.apache.org/plugins/maven-pmd-plugin/)
