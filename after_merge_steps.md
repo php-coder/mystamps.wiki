@@ -7,7 +7,7 @@
 When you are modifying code in the `*ServiceImpl.java` files, you should also add/update unit tests. However, if you didn't provide unit tests then I'm asking you to [create an issue](https://github.com/php-coder/mystamps/issues/new) for adding them later.
 
 Follow the recommendations:
-- Add title by template: `<ClassName>.<methodName>(): add unit tests`
+- Add a title by a template: `<ClassName>.<methodName>(): add unit tests`
 - Add labels: `techdebt`, `area/unit tests`
 - Fill comment by template: `Tech debt for: <commit> (#<issueNumber>)`
 
