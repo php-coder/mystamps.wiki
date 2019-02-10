@@ -15,7 +15,7 @@ Configuration file: `src/main/config/pmd.xml`
 
 ## Notes
 
-CPD isn't being run on TravisCI.
+At this moment, CPD isn't being run on TravisCI (see https://github.com/php-coder/mystamps/issues/585).
 
 ## Links
 
