@@ -18,6 +18,10 @@ Configuration file: `src/main/config/checkstyle.xml`
 
 Suppressions file: `src/main/config/checkstyle-suppressions.xml`
 
+## Notes
+
+On TravisCI we use a strict configuration that treat warnings as violations and fail the build if they are found.
+
 ## Links
 
 * [Maven Checkstyle Plugin](http://maven.apache.org/plugins/maven-checkstyle-plugin/)
