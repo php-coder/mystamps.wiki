@@ -4,16 +4,16 @@
 
 ### Unit tests
 
-When you're adding/modifying methods in `ru.mystamps.web.service` classes you should also add/update unit tests for this code. However, if you didn't provide unit tests then I'm asking you to [create an issue](https://github.com/php-coder/mystamps/issues/new) for adding them later.
+When you are modifying code in the `*ServiceImpl.java` files, you should also add/update unit tests. However, if you didn't provide unit tests then I'm asking you to [create an issue](https://github.com/php-coder/mystamps/issues/new) for adding them later.
 
 Follow the recommendations:
 - Add title by template: `<ClassName>.<methodName>(): add unit tests`
 - Add labels: `techdebt`, `area/unit tests`
 - Fill comment by template: `Tech debt for: <commit> (#<issueNumber>)`
 
-**Hint**: for a very trivial methods you can generate unit test by using this Golang code: https://play.golang.org/p/0XwWR5K7w-V
+**Hint**: for a very trivial methods you can generate unit test by using the following Golang code: https://play.golang.org/p/0XwWR5K7w-V
 
-**Hint**: you can add [special comments](https://github.com/yegor256/pdd#how-to-format) to a code that will create issue(s) automatically after a commit with such a comment will be merged.
+**Hint**: you can add [special comments](https://github.com/yegor256/pdd#how-to-format) to a code that will create issue(s) automatically after a commit with such a comment will be merged. Example: `// @todo #123 CategoryServiceImpl.doSomething(): add unit tests`
 
 ### Integration tests
 
