@@ -19,7 +19,7 @@ Example: `// @todo #123 CategoryServiceImpl.doSomething(): add unit tests`
 
 ### Integration tests
 
-When you're adding/modifying application behavior (and especially when it's visible to user) you should also add/update integration tests for this. However, if you didn't provide integration tests then I'm asking you to [create an issue](https://github.com/php-coder/mystamps/issues/new) for adding them later.
+When you are modifying application behaviour (and especially when it is visible to user) you should also add/update integration tests. However, if you didn't provide integration tests then I'm asking you to [create an issue](https://github.com/php-coder/mystamps/issues/new) for adding them later.
 
 Follow the recommendations:
 - Add title by template: `Add integration tests for <short case description>`
@@ -28,6 +28,8 @@ Follow the recommendations:
 - Append to line to comment: `Tech debt for: <commit> (#<issueNumber>)`
 
 **Hint**: you can add [special comments](https://github.com/yegor256/pdd#how-to-format) to a code that will create issue(s) automatically after a commit with such a comment will be merged.
+
+Example: `// @todo #123 Add integration tests for searching the stamps by a catalog name`
 
 ## Remove merged branch
 
