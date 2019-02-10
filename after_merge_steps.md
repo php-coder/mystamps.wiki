@@ -13,7 +13,8 @@ Follow the recommendations:
 
 **Hint**: for a very trivial methods you can generate unit test by using the following Golang code: https://play.golang.org/p/0XwWR5K7w-V
 
-**Hint**: you can add [special comments](https://github.com/yegor256/pdd#how-to-format) to a code that will create issue(s) automatically after a commit with such a comment will be merged. Example: `// @todo #123 CategoryServiceImpl.doSomething(): add unit tests`
+**Hint**: you can add [special comments](https://github.com/yegor256/pdd#how-to-format) to a code that will create issue(s) automatically after a commit with such a comment will be merged.
+Example: `// @todo #123 CategoryServiceImpl.doSomething(): add unit tests`
 
 ### Integration tests
 
