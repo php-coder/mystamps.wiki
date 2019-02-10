@@ -10,7 +10,7 @@ Results will be printed on console. HTML report will be available at `target/sit
 
 ## Notes
 
-On TravisCI we use a strict configuration that treat warnings as violations and fail the build if they are found.
+On TravisCI we use a strict configuration that fail the build when violations were found.
 
 ## Links
 
