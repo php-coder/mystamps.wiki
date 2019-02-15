@@ -22,7 +22,7 @@
 ## Closed at least one ticket
 
 * [benjiyue](https://github.com/benjiyue) (Benjamin Yue, [4 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3Abenjiyue), [list of commits](https://github.com/php-coder/mystamps/commits?author=benjaminyue))
-* [Goblic](https://github.com/Qannajav) (Anna Osipova, [3 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3AQannajav), [list of commits](https://github.com/php-coder/mystamps/commits?author=Qannajav))
+* [Goblic](https://github.com/Qannajav) (Anna Osipova, [3 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3Aolithin), [list of commits](https://github.com/php-coder/mystamps/commits?author=Qannajav))
 * [azorinmsu](https://github.com/azorinmsu) (Aleksandr Zorin, [3 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3Aazorinmsu), [list of commits](https://github.com/php-coder/mystamps/commits?author=azorinmsu))
 * [KrivenkoAlexander](https://github.com/KrivenkoAlexander) (Alexander Krivenko, [1 ticket](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3AKrivenkoAlexander), [list of commits](https://github.com/php-coder/mystamps/commits?author=KrivenkoAlexander))
 * [GiBg1aN](https://github.com/GiBg1aN) (Gianluca Bigaglia, [1 ticket](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3AGiBg1aN), [list of commits](https://github.com/php-coder/mystamps/commits?author=GiBg1aN))
