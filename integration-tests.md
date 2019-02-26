@@ -6,14 +6,18 @@
 
 ## Where to find tests' results
 
-Tests' results will be printed on console. HTML report also available at `target/failsafe-reports/index.html`.
+Tests results will be printed on console.
+
+HTML report is also available at:
+- `target/failsafe-reports/index.html` (from TestNG framework)
+- `target/robotframework-reports/report.html` (from Robot framework)
 
 ## Where to find tests' code
 
 There are 2 types of the tests:
 
-- the old one that use TestNG framework. They are located under `src/test/java` directory.
-- the new one that use Robot framework. They are located under `src/test/robotframework` directory.
+- the old ones use TestNG framework. They are located under `src/test/java` directory.
+- the new ones use Robot framework. They are located under `src/test/robotframework` directory.
 
 ## Links
 
