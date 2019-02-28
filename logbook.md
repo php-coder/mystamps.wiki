@@ -18,6 +18,17 @@ TODO: https://github.com/yegor256/0pdd/issues/206 and eaa432546975f44e23b09c21f9
 
 ***
 
+28.02.2009
+
+During upgrade to a newer version of **htmlunit**, some tests have started to fail because uploaded image (`test.png`) now has an incorrect application/octet-stream content type. It happens because all emulated browsers don't support this image type. I've applied a workaround by renaming a file to `test.jpg` because JPEG format isn't affected by this bug.
+
+Bug: https://github.com/HtmlUnit/htmlunit/issues/18
+
+TODO: add commit with workaround (when it will be merged to master)
+TODO: revert workaround when bug will be fixed
+
+***
+
 16.01.2019
 
 I tried to use **errorprone-slf4j** plugin but it fails with an error and without any clue on what is wrong. I've reported a bug.
