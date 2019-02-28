@@ -25,6 +25,7 @@ During upgrade to a newer version of **htmlunit**, some tests have started to fa
 Bug: https://github.com/HtmlUnit/htmlunit/issues/18
 
 TODO: add commit with workaround (when it will be merged to master)
+
 TODO: revert workaround when bug will be fixed
 
 ***
