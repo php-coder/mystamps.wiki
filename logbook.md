@@ -20,13 +20,15 @@ TODO: https://github.com/yegor256/0pdd/issues/206 and eaa432546975f44e23b09c21f9
 
 19.04.2019
 
-During upgrade of **H2** to a newer version, one of the Liquibase migrations has started to fail because of precondition hasn't been met. It seems like a bug in H2 1.4.198 and 1.4.199 I've rolled back to the working version (1.4.197)
+During upgrade of **H2** to a newer version, one of the Liquibase migrations has started to fail because of precondition hasn't been met. It seems like a bug in H2 1.4.198 and 1.4.199 I've rolled back to the working version (1.4.197) and submitted the issue to upstream.
+
+Bug: https://github.com/h2database/h2database/issues/1874
 
 Commits: [f087be359](https://github.com/php-coder/mystamps/commit/f087be3596f32d06e1007f1a20d5e20aa4e09b99), [f6c7deca9](https://github.com/php-coder/mystamps/commit/f6c7deca90f12b491dcc20fdd50e8d9e0377b98a)
 
 Travis build: https://travis-ci.org/php-coder/mystamps/jobs/522277579
 
-TODO: find out a reason and fill an issue to upstream if necessary
+TODO: update to the latest version when this bug will be fixed
 
 ***
 
