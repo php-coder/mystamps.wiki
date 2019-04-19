@@ -18,9 +18,21 @@ TODO: https://github.com/yegor256/0pdd/issues/206 and eaa432546975f44e23b09c21f9
 
 ***
 
-28.02.2009
+19.04.2019
 
-During upgrade to a newer version of **htmlunit**, some tests have started to fail because uploaded image (`test.png`) now has an incorrect application/octet-stream content type. It happens because all emulated browsers don't support this image type. I've applied a workaround by renaming a file to `test.jpg` because JPEG format isn't affected by this bug.
+During upgrade of **H2** to a newer version, one of the Liquibase migrations has started to fail because of precondition hasn't been met. It seems like a bug in H2 1.4.198 and 1.4.199 I've rolled back to the working version (1.4.197)
+
+Commits: [f087be359](https://github.com/php-coder/mystamps/commit/f087be3596f32d06e1007f1a20d5e20aa4e09b99), [f6c7deca9](https://github.com/php-coder/mystamps/commit/f6c7deca90f12b491dcc20fdd50e8d9e0377b98a)
+
+Travis build: https://travis-ci.org/php-coder/mystamps/jobs/522277579
+
+TODO: find out a reason and fill an issue to upstream if necessary
+
+***
+
+28.02.2019
+
+During upgrade of **htmlunit** to a newer version, some tests have started to fail because uploaded image (`test.png`) now has an incorrect application/octet-stream content type. It happens because all emulated browsers don't support this image type. I've applied a workaround by renaming a file to `test.jpg` because JPEG format isn't affected by this bug.
 
 Bug: https://github.com/HtmlUnit/htmlunit/issues/18
 
