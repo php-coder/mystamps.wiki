@@ -345,9 +345,9 @@ UPDATE(21.07.2017): I suspect that it caused by the [08bb9a48b](https://github.c
 
 John Shkarin has reported that **checkstyle** on Windows complains about a lot of errors. We suspect that this happens because `src/main/config/checkstyle-suppressions.xml` file isn't taking into account at all or some of the suppressions are ignored (probably because of `/` vs `\`). We tried to follow the [instructions from this blog](http://rolf-engelhard.de/2012/11/using-checkstyles-suppression-filters-on-windows-and-linux/) but it didn't help.
 
-TODO: fix it later
-
 Report: https://github.com/php-coder/mystamps/pull/547#issuecomment-286550307
+
+UPDATE(04.08.2018): fixed in [e15abf3e8](https://github.com/php-coder/mystamps/commit/e15abf3e8434e5a7ccd9adcf0b305551f5d0a3d3)
 
 ***
 
