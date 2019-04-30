@@ -385,6 +385,8 @@ Issue: https://github.com/MarkusBernhardt/robotframework-selenium2library-java/i
 
 Issue: https://github.com/php-coder/mystamps/issues/538
 
+UPDATE(30.04.2019): the issues has been filled against RobotMaven plugin: https://github.com/robotframework/MavenPlugin/issues/65
+
 ***
 
 06.01.2017
