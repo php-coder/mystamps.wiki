@@ -4,7 +4,7 @@
 
     mvn verify
 
-## Where to find tests' results
+## Where to find tests results
 
 Tests results will be printed on console.
 
