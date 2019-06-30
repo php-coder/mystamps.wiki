@@ -2,8 +2,8 @@
 
 ## How to run
 
-    mvn pmd:check
-    mvn pmd:cpd-check
+    ./mvnw pmd:check
+    ./mvnw pmd:cpd-check
 
 ## Where to find results
 
