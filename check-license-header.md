@@ -2,11 +2,11 @@
 
 ## How to run
 
-    mvn license:check
+    ./mvnw license:check
 
 In case you want to add/update files' headers:
 
-    mvn license:format
+    ./mvnw license:format
 
 ## Where to find results
 
