@@ -2,7 +2,7 @@
 
 ## How to run
 
-    mvn codenarc:codenarc
+    ./mvnw codenarc:codenarc
 
 ## Where to find results
 
