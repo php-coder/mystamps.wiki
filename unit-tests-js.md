@@ -2,7 +2,7 @@
 
 ## How to run
 
-    mvn jasmine:test
+    ./mvnw jasmine:test
 
 ## Where to find tests' results
 
