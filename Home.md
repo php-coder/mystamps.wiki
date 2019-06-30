@@ -20,6 +20,7 @@ These materials will be useful for developers who want to get started or just to
 * [[How to check by CheckStyle|checkstyle]]
 * [[How to check by PMD/CPD|pmd-cpd]]
 * [[How to check by FindBugs|findbugs]]
+* [[How to check by SpotBugs|spotbugs]]
 * [[How to check by CodeNarc|codenarc]]
 * [[How to calculate code coverage|code-coverage]]
 * [[How to check presence of license headers|check-license-header]]
