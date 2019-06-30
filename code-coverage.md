@@ -2,7 +2,7 @@
 
 ## How to run
 
-    mvn jacoco:prepare-agent test jacoco:report
+    ./mvnw jacoco:prepare-agent test jacoco:report
 
 ## Where to find results
 
