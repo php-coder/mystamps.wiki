@@ -2,7 +2,7 @@
 
 ## How to run
 
-    mvn test
+    ./mvnw test
 
 ## Where to find tests' results
 
