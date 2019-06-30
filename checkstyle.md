@@ -2,11 +2,11 @@
 
 ## How to run
 
-    mvn checkstyle:check
+    ./mvnw checkstyle:check
 
 In case you want to have an HTML report:
 
-    mvn checkstyle:checkstyle
+    ./mvnw checkstyle:checkstyle
 
 ## Where to find results
 
