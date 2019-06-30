@@ -2,7 +2,7 @@
 
 ## How to run
 
-    mvn javadoc:javadoc
+    ./mvnw javadoc:javadoc
 
 ## Where to find results
 
