@@ -10,7 +10,7 @@ Tests' results will be printed on console.
 
 ## Where to find tests' code
 
-Tests are written on Groovy, uses Spock Framework and located under `src/test/groovy` directory.
+Tests are written on Groovy, use Spock Framework and located under `src/test/groovy` directory.
 
 ## Links
 
