@@ -2,11 +2,11 @@
 
 ## How to run
 
-    mvn sortpom:verify -Dsort.verifyFail=stop
+    ./mvnw sortpom:verify -Dsort.verifyFail=stop
 
 To sort and modify `pom.xml`:
 
-    mvn sortpom:sort
+    ./mvnw sortpom:sort
 
 ## Where to find results
 
