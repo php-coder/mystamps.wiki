@@ -15,13 +15,13 @@
 ## Closed at least 5 tickets
 
 * [bodom91](https://github.com/bodom91) (Maxim Shestakov, [9 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3Abodom91), [list of commits](https://github.com/php-coder/mystamps/commits?author=bodom91))
+* [mukeshk](https://github.com/mukeshk) (Mukesh Katariya, [5 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3Amukeshk), [list of commits](https://github.com/php-coder/mystamps/commits?author=mukeshk))
 * [Shkarin](https://github.com/Shkarin) (John Shkarin, [5 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3AShkarin), [list of commits](https://github.com/php-coder/mystamps/commits?author=Shkarin))
 * [aarexer](https://github.com/aarexer) (Aleksandr Kuchuk, [5 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3Aaarexer), [list of commits](https://github.com/php-coder/mystamps/commits?author=aarexer))
 * [AleksSPb](https://github.com/AleksSPb) (Alexander Parkhomenko, [5 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3AAleksSPb), [list of commits](https://github.com/php-coder/mystamps/commits?author=AleksSPb))
 
 ## Closed at least one ticket
 
-* [mukeshk](https://github.com/mukeshk) (Mukesh Katariya, [4 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3Amukeshk), [list of commits](https://github.com/php-coder/mystamps/commits?author=mukeshk))
 * [KrivenkoAlexander](https://github.com/KrivenkoAlexander) (Alexander Krivenko, [4 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3AKrivenkoAlexander), [list of commits](https://github.com/php-coder/mystamps/commits?author=KrivenkoAlexander))
 * [benjiyue](https://github.com/benjiyue) (Benjamin Yue, [4 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3Abenjiyue), [list of commits](https://github.com/php-coder/mystamps/commits?author=benjaminyue))
 * [Goblic](https://github.com/Qannajav) (Anna Osipova, [3 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3Aolithin), [list of commits](https://github.com/php-coder/mystamps/commits?author=Qannajav))
