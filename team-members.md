@@ -11,7 +11,7 @@
 ## Closed at least 10 tickets
 
 * [cssru](https://github.com/cssru) (Sergey Chechenev, [20 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3Acssru), [list of commits](https://github.com/php-coder/mystamps/commits?author=cssru))
-* [mukeshk](https://github.com/mukeshk) (Mukesh Katariya, [14 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3Amukeshk), [list of commits](https://github.com/php-coder/mystamps/commits?author=mukeshk))
+* [mukeshk](https://github.com/mukeshk) (Mukesh Katariya, [15 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3Amukeshk), [list of commits](https://github.com/php-coder/mystamps/commits?author=mukeshk))
 
 ## Closed at least 5 tickets
 
