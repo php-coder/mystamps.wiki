@@ -245,7 +245,7 @@ coder@my-server$ sudo systemctl enable mystamps
 
 Install and run `certbot`:
 ```
-user@home$ brew install certbot
+user@home$ brew install letsencrypt
 user@home$ sudo certbot certonly --manual -d my-stamps.ru -d www.my-stamps.ru -d stamps.filezz.ru
 ```
 
