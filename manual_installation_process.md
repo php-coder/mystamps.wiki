@@ -276,6 +276,7 @@ user@home$ sudo cp -v /etc/letsencrypt/live/my-stamps.ru/fullchain.pem vagrant/p
 user@home$ cd vagrant
 user@home$ vim provisioning/prod.yml
 # add ssl tag to mystamps-nginx role
+user@home$ ansible-galaxy install -r requirements.yml -p provisioning/roles # only if never run sensible before
 user@home$ ansible-playbook provisioning/prod.yml -i provisioning/prod.inventory --tags ssl
 ```
 
