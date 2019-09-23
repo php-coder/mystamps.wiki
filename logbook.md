@@ -277,7 +277,7 @@ Issue: https://github.com/Hi-Fi/robotframework-seleniumlibrary-java/issues/52
 
 UPDATE(17.10.2017): workaround has been added.
 
-UPDATE(13.08.2018): workaround has been extracted into separate keyword in commit [03d6175a3](https://github.com/php-coder/mystamps/commit/03d6175a335a1c7560ab4afc2002e2d5eb1c0381)
+UPDATE(13.08.2018): workaround has been extracted into separate keyword in the commit [03d6175a3](https://github.com/php-coder/mystamps/commit/03d6175a335a1c7560ab4afc2002e2d5eb1c0381)
 
 UPDATE(20.08.2018): after migrating to `Hi-Fi/robotframework-seleniumlibrary-java` library, the problem is still here. I have created an issue for that.
 
@@ -355,6 +355,7 @@ UPDATE(04.08.2018): fixed in [e15abf3e8](https://github.com/php-coder/mystamps/c
 
 Issue: https://github.com/MarkusBernhardt/robotframework-selenium2library-java/issues/90
 
+UPDATED(23.09.2019): I've re-submitted it to the new upstream: https://github.com/Hi-Fi/robotframework-seleniumlibrary-java/issues/92
 ***
 
 27.02.2017
