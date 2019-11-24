@@ -276,9 +276,7 @@ user@home$ sudo ls -l /etc/letsencrypt/live/my-stamps.ru/{fullchain,privkey}.pem
 user@home$ sudo cp -v /etc/letsencrypt/live/my-stamps.ru/privkey.pem provisioning/roles/mystamps-nginx/files/prod/my-stamps.ru.key
 user@home$ sudo cp -v /etc/letsencrypt/live/my-stamps.ru/fullchain.pem provisioning/roles/mystamps-nginx/files/prod/my-stamps.ru.crt
 user@home$ sudo chown coder provisioning/roles/mystamps-nginx/files/prod/my-stamps.ru.*
-user@home$ vim provisioning/prod.yml
-# add ssl tag to mystamps-nginx role
-user@home$ ansible-galaxy install -r requirements.yml -p provisioning/roles # only if never run sensible before
+user@home$ ansible-galaxy install -r requirements.yml -p provisioning/roles # only if never run ansible before
 user@home$ ansible-playbook provisioning/prod.yml -i provisioning/prod.inventory --tags ssl --check
 user@home$ ansible-playbook provisioning/prod.yml -i provisioning/prod.inventory --tags ssl
 user@home$ sudo chown root provisioning/roles/mystamps-nginx/files/prod/my-stamps.ru.*
