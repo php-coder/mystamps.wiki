@@ -436,6 +436,8 @@ Issue: https://github.com/ansible/ansible-modules-core/issues/5115
 
 UPDATE(21.09.2017): the new address of the issue is https://github.com/ansible/ansible/issues/29618
 
+UPDATE(10.11.2019): this problem has been resolved in the [1bf3966bf](https://github.com/php-coder/mystamps/commit/1bf3966bf77eb324bdffac8d8bfb2162adb35ab6) commit by using the paths that are relative to the playbook instead of relying on the current directory.
+
 ***
 
 28.09.2016
