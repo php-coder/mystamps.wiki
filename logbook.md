@@ -18,6 +18,20 @@ TODO: https://github.com/yegor256/0pdd/issues/206 and eaa432546975f44e23b09c21f9
 
 ***
 
+29.11.2019
+
+After update of **html5validator** to 0.3.2 the regression has been identified: the `--ignore-re` has stopped to work.
+
+Issue: https://github.com/php-coder/mystamps/issues/1156
+
+Issue: https://github.com/svenkreiss/html5validator/issues/64
+
+Commits: [9a0d695cc](https://github.com/php-coder/mystamps/commit/9a0d695ccac1deeba0c4280779bbac11ebf3ac4d)
+
+TODO: update to a newer version when this issue will be solved by the upstream.
+
+***
+
 19.04.2019
 
 During upgrade of **H2** to a newer version, one of the Liquibase migrations [has started to fail](https://travis-ci.org/php-coder/mystamps/jobs/522277579) because of precondition hasn't been met. It seems like a bug in H2 1.4.198 and 1.4.199 I've rolled back to the working version (1.4.197) and submitted the issue to upstream.
