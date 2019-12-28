@@ -16,7 +16,6 @@ Tests are written on Robot Framework. They are located under `src/test/robotfram
 
 ## Links
 
-* [Maven Failsafe Plugin](http://maven.apache.org/surefire/maven-failsafe-plugin/)
 * [Robot Framework official site](http://robotframework.org/)
 * [robotframework-maven-plugin](http://robotframework.org/MavenPlugin/examples/seleniumlibrary.html)
 * [Selenium library for Robot Framework](https://github.com/Hi-Fi/robotframework-seleniumlibrary-java) ([the list of keywords](http://central.maven.org/maven2/com/github/hi-fi/robotframework-seleniumlibrary/3.141.59.2653/robotframework-seleniumlibrary-3.141.59.2653.html))
