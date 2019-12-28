@@ -9,7 +9,7 @@
 
 ## Try the project
 
-* [Run project](https://github.com/php-coder/mystamps#how-i-can-try-it)
+* [Run project](https://github.com/php-coder/mystamps#how-can-i-try-it)
 * [Run integration tests](https://github.com/php-coder/mystamps/wiki/integration-tests)
 
 ## Install and configure IDEA
