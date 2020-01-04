@@ -3,7 +3,7 @@
 ## Get the sources
 
 * [Register on GitHub](https://github.com/join)
-* [Install and configure git](https://help.github.com/articles/set-up-git/)
+* [Install and configure git](https://help.github.com/articles/set-up-git/) (choose the command line version)
 * [Fork MyStamps repository](https://help.github.com/articles/fork-a-repo/)
 * [Install JDK8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
