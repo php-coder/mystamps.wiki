@@ -386,9 +386,9 @@ UPDATED(26.04.2017): I've created this in the Selenium: https://github.com/Selen
 
 `sed` (from Ubuntu 12.04) that is installed in **Travis CI** doesn't support `-z` option. I had to rewrite script on Perl as a workaround.
 
-TODO: revert this change back after updating to Ubuntu 16.04
+Commits: [feea131a3](https://github.com/php-coder/mystamps/commit/feea131a36f0cbae5c31a3826c4d061c878fe114), [aab6c7d97](https://github.com/php-coder/mystamps/commit/aab6c7d9735e7ae30d3434d27cda75832963a564), [54152eb22](https://github.com/php-coder/mystamps/commit/54152eb22bbfff1875afdadb9aac5b527a77bbeb), [e6ed0e855](https://github.com/php-coder/mystamps/commit/e6ed0e855f342abff2c5b1d3b3ac356d3dec2a47)
 
-Commits: [feea131a3](https://github.com/php-coder/mystamps/commit/feea131a36f0cbae5c31a3826c4d061c878fe114), [aab6c7d97](https://github.com/php-coder/mystamps/commit/aab6c7d9735e7ae30d3434d27cda75832963a564), [54152eb22](https://github.com/php-coder/mystamps/commit/54152eb22bbfff1875afdadb9aac5b527a77bbeb)
+UPDATE(21.01.2020): because a proper solution has been found this script that we used as a workaround has been removed completely.
 
 ***
 
@@ -401,6 +401,10 @@ Issue: https://github.com/MarkusBernhardt/robotframework-selenium2library-java/i
 Issue: https://github.com/php-coder/mystamps/issues/538
 
 UPDATE(30.04.2019): the issues has been filled against RobotMaven plugin: https://github.com/robotframework/MavenPlugin/issues/65
+
+UPDATE(21.01.2020): after debugging this deeper it has been turned out that the plugin uses logger configuration from Maven that in turn use slf4j and its SimpleLogger. It has been configured to not output these annoying messages and the workaround has been removed.
+
+Commits: [e6ed0e855](https://github.com/php-coder/mystamps/commit/e6ed0e855f342abff2c5b1d3b3ac356d3dec2a47)
 
 ***
 
