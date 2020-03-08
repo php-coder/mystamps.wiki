@@ -270,7 +270,7 @@ coder@my-server$ curl -v 'https://my-stamps.ru/.well-known/acme-challenge/mli87l
 
 Finishing SSL keys fetching procedure and install them to the server:
 ```
-user@home$ cd vagrant
+user@home$ cd infra/vagrant
 user@home$ mkdir provisioning/roles/mystamps-nginx/files/prod
 user@home$ sudo ls -l /etc/letsencrypt/live/my-stamps.ru/{fullchain,privkey}.pem
 user@home$ sudo cp -v /etc/letsencrypt/live/my-stamps.ru/privkey.pem provisioning/roles/mystamps-nginx/files/prod/my-stamps.ru.key
