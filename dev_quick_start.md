@@ -22,7 +22,3 @@
 * **TODO**: Configure IDEA
   * [Configure Java SDK](https://www.jetbrains.com/help/idea/working-with-sdks.html#manage_sdks)
   * [Disable `Transparent native-to-ascii conversion` for properties files](https://www.jetbrains.com/help/idea/properties-files.html#encoding)
-
-## Other
-
-* [Join our mailing list](https://groups.google.com/forum/#!forum/mystamps-devel)
