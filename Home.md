@@ -4,7 +4,6 @@ These materials will be useful for developers who want to get started or just to
 
 ## General topics
 * [[Our team|team-members]]
-* [Our mailing list](https://groups.google.com/forum/#!forum/mystamps-devel)
 * [[What's the difference between profiles|profiles]] (outdated)
 * [[Step by step installation guide on empty server|manual_installation_process]] (incomplete)
 * [[First steps for developers|dev_quick_start]]
@@ -29,5 +28,3 @@ These materials will be useful for developers who want to get started or just to
 ## Documentation/API
 * [[How to generate JavaDoc|javadoc]]
 * [[Project's log|logbook]]
-
-P.S. Documentation process is in progress, so stay tuned!
