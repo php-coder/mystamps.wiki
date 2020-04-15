@@ -18,7 +18,7 @@
   - open https://github.com/php-coder/mystamps/pulls
   - click on button "Create pull request"
   - fill the relevant fields
-  - append `Addressed to #XXX` to the description where `XXX` is the issue number. Note that the format of this message is important! If you miss it, a bot will remind you :)
+  - append `Address to #XXX` to the description where `XXX` is the issue number. Note that the format of this message is important! If you miss it, a bot will remind you :)
 
 * check the report from TravisCI and fix possible errors from different tools for static analysis
 
