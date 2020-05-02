@@ -15,9 +15,10 @@
 ## Install and configure IDEA
 
 * [Install IntelliJ IDEA Community Edition](https://www.jetbrains.com/idea/download/)
-* Install required plugins:
-  - [Lombok Plugin](https://plugins.jetbrains.com/plugin/6317-lombok-plugin)
-  - [Robot Framework Support](https://plugins.jetbrains.com/plugin/7415-robot-framework-support)
+* Install plugins:
+  - [Lombok Plugin](https://plugins.jetbrains.com/plugin/6317-lombok-plugin) (required for Java development)
+  - [Robot Framework Support](https://plugins.jetbrains.com/plugin/7415-robot-framework-support) (only for integration tests; optionally)
+  - [PlantUML integration](https://plugins.jetbrains.com/plugin/7017-plantuml-integration) (only for diagrams; optionally)
 * [Import MyStamps project into IDEA](https://www.jetbrains.com/help/idea/maven-support.html#maven_import_project_start)
 * **TODO**: Configure IDEA
   * [Configure Java SDK](https://www.jetbrains.com/help/idea/working-with-sdks.html#manage_sdks)
