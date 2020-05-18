@@ -24,7 +24,7 @@
 
 * [KrivenkoAlexander](https://github.com/KrivenkoAlexander) (Alexander Krivenko, [4 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3AKrivenkoAlexander), [list of commits](https://github.com/php-coder/mystamps/commits?author=KrivenkoAlexander))
 * [benjiyue](https://github.com/benjiyue) (Benjamin Yue, [4 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3Abenjiyue), [list of commits](https://github.com/php-coder/mystamps/commits?author=benjaminyue))
-* [bahoss](https://github.com/bahoss) (Bakhodyr Kadyrov, [3 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3Abahoss), [list of commits](https://github.com/php-coder/mystamps/commits?author=bahoss))
+* [bahoss](https://github.com/bahoss) (Bakhodyr Kadyrov, [4 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3Abahoss), [list of commits](https://github.com/php-coder/mystamps/commits?author=bahoss))
 * [olithin](https://github.com/olithin) (Anna Osipova, [3 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3Aolithin), [list of commits](https://github.com/php-coder/mystamps/commits?author=olithin))
 * [azorinmsu](https://github.com/azorinmsu) (Aleksandr Zorin, [3 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3Aazorinmsu), [list of commits](https://github.com/php-coder/mystamps/commits?author=azorinmsu))
 * [demianova](https://github.com/demianova) (Valentina Demianova, [2 tickets](https://github.com/php-coder/mystamps/issues?q=is%3Aissue+is%3Aclosed+assignee%3Ademianova), [list of commits](https://github.com/php-coder/mystamps/commits?author=demianova))
