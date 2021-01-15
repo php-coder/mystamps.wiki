@@ -452,18 +452,6 @@ Commits: [d55cd6cc0](https://github.com/php-coder/mystamps/commit/d55cd6cc0842bc
 
 ***
 
-30.01.2016
-
-**html5validator** complained about `An "img" element must have an "alt" attribute`. I've suppressed this error until #314 will be fixed.
-
-TODO: revert this commit when #314 will be fixed
-
-Commit: [ec40a6ad43](https://github.com/php-coder/mystamps/commit/ec40a6ad431b77c922195bd3225a4963416cea43)
-
-Issue: https://github.com/php-coder/mystamps/issues/314
-
-***
-
 19.01.2016
 
 When I tried to switch to using docker based infrastructure in **Travis CI**, integration tests has started to fail because `Spring application did not start before the configured timeout (30000ms)`. Increasing a log levels didn't help to reveal root cause. I've asked Spring Boot developers on chat and they said that they also tried to use docker infrastructure in Travis and gave up at the end. So I decided to stay with the non-docker based version too.
