@@ -444,14 +444,6 @@ UPDATE(10.11.2019): this problem has been resolved in the [1bf3966bf](https://gi
 
 ***
 
-28.09.2016
-
-Because **Travis CI** has **MySQL** version 5.5.53 (that is less than 5.6.5 but the latest for Ubuntu 12.04), we couldn't create a column with a NOW() as a default value. We did the same in 3 steps to support this old version.
-
-Commits: [d55cd6cc0](https://github.com/php-coder/mystamps/commit/d55cd6cc0842bc938c5c30f9aaaf78697ba84f45), [566d72f05](https://github.com/php-coder/mystamps/commit/566d72f053d785afb58234a6c7d69510a35bb7c4)
-
-***
-
 19.01.2016
 
 When I tried to switch to using docker based infrastructure in **Travis CI**, integration tests has started to fail because `Spring application did not start before the configured timeout (30000ms)`. Increasing a log levels didn't help to reveal root cause. I've asked Spring Boot developers on chat and they said that they also tried to use docker infrastructure in Travis and gave up at the end. So I decided to stay with the non-docker based version too.
