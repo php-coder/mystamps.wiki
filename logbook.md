@@ -353,16 +353,6 @@ Commits: [e6ed0e855](https://github.com/php-coder/mystamps/commit/e6ed0e855f342a
 
 ***
 
-06.01.2017
-
-I was needed to render categories with its subcategories. Database is returning data in the form (sub category name + category name or null). It turns out that it's impossible to render this data with **Thymeleaf** as a `<select>` with `<optgroup>` elements. I had to do a data transformation inside of a service method.
-
-Commit: [b7fe1dac7](https://github.com/php-coder/mystamps/commit/b7fe1dac7a7f0bc09e9e153a8408687fd899c79f)
-
-Example: https://gist.github.com/php-coder/d3020e4d8d00b8c5befe755c46f06f1b
-
-***
-
 05.10.2016
 
 Because **codenarc-maven-plugin** doesn't pick up `codenarc.properties` file, I had to use `@SuppressWarnings` for ignoring some rules.
