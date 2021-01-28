@@ -258,14 +258,6 @@ UPDATE(14.01.2018): in the commit [883918435](https://github.com/php-coder/mysta
 
 ***
 
-08.04.2017
-
-At present we have 4 tests that fail time to time. Until we fix them completely, they might fail builds and show PRs as having errors. Because **flaky tests** don't relate to code from PRs, this fact could frustrate contributors. To improve this situation I added **a special tag `unstable`** that can be added to flaky tests to ignore their failures.
-
-Commits: [56e848f73](https://github.com/php-coder/mystamps/commit/56e848f73b7a06691b886d4be156e3f95752afc0)
-
-***
-
 06.04.2017
 
 **Thymeleaf Tooglz dialect** doesn't have an easy way to set an attribute value depends on the feature state. I had to use 2 tags with different `togglz:active`/`togglz:inactive` attributes.
