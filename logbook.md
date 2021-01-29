@@ -311,16 +311,6 @@ UPDATED(26.04.2017): I've created this in the Selenium: https://github.com/Selen
 
 ***
 
-24.02.2017
-
-`sed` (from Ubuntu 12.04) that is installed in **Travis CI** doesn't support `-z` option. I had to rewrite script on Perl as a workaround.
-
-Commits: [feea131a3](https://github.com/php-coder/mystamps/commit/feea131a36f0cbae5c31a3826c4d061c878fe114), [aab6c7d97](https://github.com/php-coder/mystamps/commit/aab6c7d9735e7ae30d3434d27cda75832963a564), [54152eb22](https://github.com/php-coder/mystamps/commit/54152eb22bbfff1875afdadb9aac5b527a77bbeb), [e6ed0e855](https://github.com/php-coder/mystamps/commit/e6ed0e855f342abff2c5b1d3b3ac356d3dec2a47)
-
-UPDATE(21.01.2020): because a proper solution has been found this script that we used as a workaround has been removed completely.
-
-***
-
 26.01.2017
 
 When **Selenium2Library** and **htmlunit** are used together, the latter prints a lot of messages to the console. I asked upstream but didn't get an answer. To workaround this, I created a script that is filtering out these noise messages from the output.
