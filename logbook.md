@@ -1,3 +1,5 @@
+TODO: https://github.com/php-coder/mystamps/issues/1267#issuecomment-594005561
+
 TODO: add 8ec711fcf1fc2918262bbfa821d56ccaa9767b65 (emulating `<fmt:formatNumber>`)
 
 TODO: add https://github.com/php-coder/mystamps/issues/246 (bootstrap-languages)
