@@ -286,6 +286,7 @@ Ansible will upload certificates and also reset the state of `/etc/nginx/conf.d/
 
 Cleanup on the server:
 ```
+coder@my-server$ cd
 coder@my-server$ rm -rfv /tmp/.well-known
 ```
 
