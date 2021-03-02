@@ -52,18 +52,6 @@ TODO: start using this plugin when it will be possible to use it
 
 ***
 
-16.01.2019
-
-One more tool for static analysis has been added: **errorprone**. I've disabled `MissingOverride` check because we use `@Getter` from Lombok that doesn't add `@Override` annotation by default. I think that placing a more complex annotation on every required field doesn't worth the effort. I've also disabled `ParameterName` check to workaround an existing bug in the current version.
-
-Commits: [6aeba7da9](https://github.com/php-coder/mystamps/commit/6aeba7da9aaf50298ec42b3259274048f452d4bf), [8a5542eb4](https://github.com/php-coder/mystamps/commit/8a5542eb48e0da67837ccbf4d4d318bee4a7f4ff)
-
-Issue: https://github.com/google/error-prone/issues/780
-
-UPDATE(25.05.2019): `ParameterName` check has been enabled again after update to 2.3.3 version
-
-***
-
 12.01.2019
 
 A newer version of 0pdd brought a new version of **pdd** that has a backward incompatible change: it has started to treat simple TODO comments as pdd instructions. Because we have many of them across the project and none of them are intented to satisfy pdd requirements, the latter started to fail a build. I've replaced TODO work in comments by FIXME to make it work again.
