@@ -252,8 +252,11 @@ user@home$ sudo certbot certonly --manual -d my-stamps.ru -d www.my-stamps.ru -d
 Create special file on the server:
 ```
 coder@my-server$ sudoedit /etc/nginx/conf.d/mystamps-http.conf
+-  server_name my-stamps.ru www.my-stamps.ru;
++  server_name my-stamps.ru www.my-stamps.ru stamps.filezz.ru;
+...
 - return 301 https://$host$request_uri;
-+ location /.well-known {
++ location /.well-known/acme-challenge {
 +   default_type text/plain;
 +   root /tmp;
 + }
