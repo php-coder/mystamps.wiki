@@ -18,5 +18,5 @@ Tests are written on Robot Framework. They are located under `src/test/robotfram
 
 * [Robot Framework official site](http://robotframework.org/)
 * [robotframework-maven-plugin](http://robotframework.org/MavenPlugin/examples/seleniumlibrary.html)
-* [Selenium library for Robot Framework](https://github.com/Hi-Fi/robotframework-seleniumlibrary-java) ([the list of keywords](http://central.maven.org/maven2/com/github/hi-fi/robotframework-seleniumlibrary/3.141.59.2653/robotframework-seleniumlibrary-3.141.59.2653.html))
-* [HTTP Request library for Robot Framework](https://github.com/Hi-Fi/robotframework-httprequestlibrary) ([the list of keywords](http://central.maven.org/maven2/com/github/hi-fi/robotframework-httprequestlibrary/0.0.15/robotframework-httprequestlibrary-0.0.15.html))
+* [Selenium library for Robot Framework](https://github.com/Hi-Fi/robotframework-seleniumlibrary-java) ([the list of keywords](https://repo1.maven.org/maven2/com/github/hi-fi/robotframework-seleniumlibrary/3.141.59.2653/robotframework-seleniumlibrary-3.141.59.2653.html))
+* [HTTP Request library for Robot Framework](https://github.com/Hi-Fi/robotframework-httprequestlibrary) ([the list of keywords](https://repo1.maven.org/maven2/com/github/hi-fi/robotframework-httprequestlibrary/0.0.15/robotframework-httprequestlibrary-0.0.15.html))
