@@ -280,8 +280,8 @@ user@home$ sudo cp -v /etc/letsencrypt/live/my-stamps.ru/privkey.pem provisionin
 user@home$ sudo cp -v /etc/letsencrypt/live/my-stamps.ru/fullchain.pem provisioning/roles/mystamps-nginx/files/prod/my-stamps.ru.crt
 user@home$ sudo chown coder provisioning/roles/mystamps-nginx/files/prod/my-stamps.ru.*
 user@home$ ansible-galaxy role install -r requirements.yml -p provisioning/roles # only if never run ansible before
-user@home$ ansible-playbook provisioning/prod.yml -i provisioning/prod.inventory --tags ssl --check
-user@home$ ansible-playbook provisioning/prod.yml -i provisioning/prod.inventory --tags ssl
+user@home$ ansible-playbook provisioning/prod.yml -i provisioning/prod.inventory --private-key=$HOME/.ssh/mystamps_rsa --tags ssl --check
+user@home$ ansible-playbook provisioning/prod.yml -i provisioning/prod.inventory --private-key=$HOME/.ssh/mystamps_rsa --tags ssl
 user@home$ sudo chown root provisioning/roles/mystamps-nginx/files/prod/my-stamps.ru.*
 ```
 
