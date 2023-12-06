@@ -2,30 +2,79 @@
 
 | Name                | Version | Upstream Version | Up-to-date? | Comment |
 | ------------------- | ------- | -----------------| ----------- | ------- |
-| Spring Boot         | | | | | 
-| Spring Framework    | | | | |
-| Spring Security     | | | | |
-| Hibernate Validator | | | |
+| Spring Boot         | 2.3.12.RELEASE | | X | #1244 #1458 #1507 #1538 #1552 #1553 #1608 #1626 | 
+| Spring Framework    | 5.2.25.RELEASE | | X | |
+| Spring Security     | 5.3.13.RELEASE | | X | |
+| Thymeleaf           | 3.0.11.RELEASE | | X | #1480 #1554 |
+| Hibernate Validator | 6.1.7.Final    | | X | #1528 #1569 |
+| Liquibase           | 4.11.0         | | X | #1565 |
+| H2                  | 1.4.200        | | X | #1555 |
+| Togglz              | 2.0.1.RELEASE  | | X | #1460 #1644 |
+| HikariCP            | 4.0.3          | | X | #1509 |
+| mysql-connector-java| 5.1.49         | | X | #1473 |
+| postgresql          | 9.4.1212.jre7  | | X | #1173 |
+
 
 ## Testing Dependencies
 
-| Name             | Version | Upstream Version | Up-to-date? | Comment |
-| ---------------- | ------- | -----------------| ----------- | ------- |
-| RobotFramework   | | | | |
-| Wiremock         | | | | | 
-| HtmlUnit         | | | |
-| | | | |
+| Name             | Version        | Upstream Version | Up-to-date? | Comment |
+| ---------------- | -------------- | -----------------| ----------- | ------- |
+| RobotFramework   | 3.2.2          | | X | #1535 #1571 #1597 #1642 |
+| httprequestlibrary | 0.0.15       | | X | #1267 |
+| Selenium         | 3.141.59.26535 | | X | |
+| Wiremock         | 2.27.2         | | X | #1568 #1643 |
+| HtmlUnit         | 2.46.0         | | X | #1519 #1558 #1598 |
+
+## Maven Plugins
+
+| Name           | Version | Upstream Version | Up-to-date? | Comment |
+| -------------- | ------- | -----------------| ----------- | ------- |
+| Maven          | 3.6.3   | | X | #1542 |
+| JaCoCo         | 0.8.8   | | X | #1645 |
+| Javadoc        | 3.4.0   | | X | #1591 |
+| Resources      | 3.2.0   | | X | #1592 |
+| Compiler       | 3.8.1   | | X | #1560 |
+| RobotFramework | 1.7.2   | | ? | #1524 |
+| Wiremock       | 7.0.0   | | X | #1568 |
+| PMD            | 3.12.0  | | X | #1250 |
+| Enforcer       | 3.0.0-M3| | X | #1539 |
+| Dockerfile     | 1.4.6   | | X | #1191 |
+| CheckStyle     | 2.17    | | X | #1015 |
+| SortPOM        | 2.5.0   | | X | #1174 |
+| Surefire       | 2.22.0  | | X | #1176 |
+| Frontend       | 1.7.6   | | X | #1179 |
+| SpotBugs       | 3.1.11  | | X | #1190 |
+
+
+## Frontend Dependencies
+
+| Name         | Version | Upstream Version | Up-to-date? | Comment |
+| ------------ | ------- | -----------------| ----------- | ------- |
+| selectize.js | 0.13.3  | | X | #1587 |
+| Bootstrap    | 3.4.1   | | X | #1209 |
+| React        | 16.8.6  | | X | #1188 |
+| axios        | 0.19.2  | | X | #1497 |
+| jQuery       | 1.9.1   | | X | #1211 |
+| NodeJS       | 10.16.0 | | X | #1442 |
 
 
 ## CI Dependencies
 
-| Name             | Version | Upstream Version | Up-to-date? | Comment |
-| ---------------- | ------- | -----------------| ----------- | ------- |
-| | | | |
+| Name         | Version | Upstream Version | Up-to-date? | Comment |
+| ------------ | ------- | -----------------| ----------- | ------- |
+| PMD          | 3.12.0  | 7.0.0-rc4        | X           | #1250 #1646 |
+| SpotBugs     | | | X | #1258 |
+| CheckStyle   | | | X | #1015 |
+| CodeNarc     | | | X | #1187 |
+| ansible-lint | | | X | #1515 #1570 |
+| Terraform    | 0.13.7 | | X | #1613 |
+| ErrorProne   | 2.3.4  | | X | #1440 |
+| Ansible      |        | | X | #1531 |
 
 ## Server Dependencies
 
-| Name             | Version | Upstream Version | Up-to-date? | Comment |
-| ---------------- | ------- | -----------------| ----------- | ------- |
-| JDK              | | | | |
-| | | | |
+| Name      | Version | Upstream Version | Up-to-date? | Comment |
+| --------- | ------- | -----------------| ----------- | ------- |
+| Ubuntu    |   | | | |
+| JDK       | 8 | | X | #1158 #1556 |
+| MySQL     |   | | X | #1017 |
