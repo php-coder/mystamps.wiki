@@ -66,10 +66,14 @@
 | SpotBugs     | | | X | #1258 |
 | CheckStyle   | | | X | #1015 |
 | CodeNarc     | | | X | #1187 |
-| ansible-lint | | | X | #1515 #1570 |
-| Terraform    | 0.13.7 | | X | #1613 |
-| ErrorProne   | 2.3.4  | | X | #1440 |
-| Ansible      |        | | X | #1531 |
+| ansible-lint | 4.3.7   | | X | #1515 #1570 |
+| bootlint     | 1.1.0   | [1.1.0](https://github.com/twbs/bootlint) | V | |
+| rflint       | 1.1     | [1.1](https://pypi.org/project/robotframework-lint/) | V | |
+| shellcheck   |         | | ? | |
+| html5validator | 0.4.2 | [0.4.2](https://github.com/svenkreiss/html5validator) | V | |
+| Terraform    | 0.13.7  | [1.6.5](https://developer.hashicorp.com/terraform/install?product_intent=terraform) | X | #1613 |
+| ErrorProne   | 2.3.4   | [2.23.0](https://github.com/google/error-prone) | X | #1440 |
+| Ansible      | 2.10.17 | [9.1.0](https://pypi.org/project/ansible/) []() | X | #1531 |
 
 ## Server Dependencies
 
