@@ -50,12 +50,12 @@
 
 | Name         | Version | Upstream Version | Up-to-date? | Comment |
 | ------------ | ------- | -----------------| ----------- | ------- |
-| selectize.js | 0.13.3  | | X | #1587 |
-| Bootstrap    | 3.4.1   | | X | #1209 |
-| React        | 16.8.6  | | X | #1188 |
-| axios        | 0.19.2  | | X | #1497 |
-| jQuery       | 1.9.1   | | X | #1211 |
-| NodeJS       | 10.16.0 | | X | #1442 |
+| selectize.js | 0.13.3  | [0.15.2](https://github.com/selectize/selectize.js) | X | #1587 |
+| Bootstrap    | 3.4.1   | [5.3.2](https://github.com/twbs/bootstrap) | X | #1209 |
+| React        | 16.8.6  | [18.2.0](https://github.com/facebook/react) | X | #1188 |
+| axios        | 0.19.2  | [1.6.2](https://github.com/axios/axios) | X | #1497 |
+| jQuery       | 1.9.1   | [3.7.1](https://jquery.com/download/) | X | #1211 |
+| NodeJS       | 10.16.0 | [20.10.0 LTS / 21.4.0](https://nodejs.org/en) | X | #1442 |
 
 
 ## CI Dependencies
