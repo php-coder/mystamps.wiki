@@ -6,13 +6,24 @@
 | Spring Framework    | 5.2.25.RELEASE | [6.1.1.RELEASE](https://spring.io/projects/spring-framework#support) | X           |         |
 | Spring Security     | 5.3.13.RELEASE | [6.2.0.RELEASE](https://spring.io/projects/spring-security#support)  | X           |         |
 | Thymeleaf           | 3.0.11.RELEASE | [3.1.2.RELEASE](https://www.thymeleaf.org/download.html)             | X           | #1480 #1554 |
-| Hibernate Validator | 6.1.7.Final    | [8.0.1.Final](https://hibernate.org/validator/releases/)             | X           | #1528 #1569 |
+| Hibernate Validator | 6.1.7.Final    | [8.0.1.Final](https://hibernate.org/validator/releases/)             | X           | #1528 #1569 dependabot: only patch releases |
 | Liquibase           | 4.11.0         | [4.25.0](https://www.liquibase.com/download)                         | X           | #1565   |
 | H2                  | 1.4.200        | [2.2.224](https://www.h2database.com/html/download.html)             | X           | #1555   |
 | Togglz              | 2.0.1.RELEASE  | [4.4.0](https://github.com/togglz/togglz)                            | X           | #1460 #1644 |
+| thymeleaf-extras-togglz|2.0.1.RELEASE| | | |
+| thymeleaf-extras-springsecurity5| 3.0.4.RELEASE | | |
 | HikariCP            | 4.0.3          | [5.1.0](https://github.com/brettwooldridge/HikariCP)                 | X           | #1509   |
 | mysql-connector-java| 5.1.49         | [8.2.0](https://dev.mysql.com/downloads/connector/j/)                | X           | #1473   |
 | postgresql          | 9.4.1212.jre7  | [42.7.0](https://jdbc.postgresql.org/download/)                      | X           | #1173   |
+| jakarta.mail        | 1.6.7          | | | |
+| jakarta.validation-api| 2.0.2        | | | used indirectly |
+| thumbnailator       | 0.4.20         | [0.4.20](https://github.com/coobird/thumbnailator) | | dependabot |
+| commons-lang3       | 3.14.0         | | | dependabot |
+| commons-text        | 1.11.0         | | | dependabot |
+| jsoup               | 1.17.1         | [1.17.1](https://jsoup.org/news/) | V | dependabot |
+| slf4j               | 1.7.36         | [2.0.9](https://www.slf4j.org/download.html) | X | |
+| javax.servlet-api   | 4.0.1          | | | used indirectly |
+| Lombok              | 1.18.30        | [1.18.30](https://projectlombok.org/download) | V | dependabot |
 
 
 ## Testing Dependencies
@@ -20,10 +31,20 @@
 | Name               | Version        | Upstream Version                                                           | Up-to-date? | Comment |
 | ------------------ | -------------- | -------------------------------------------------------------------------- | ----------- | ------- |
 | RobotFramework     | 3.2.2          | [7.0 alpha 2](https://github.com/robotframework/robotframework)            | X           | #1535 #1571 #1597 #1642 |
-| httprequestlibrary | 0.0.15         | [0.0.19](https://github.com/MarketSquare/robotframework-httprequestlibrary)| X           | #1267   |
-| Selenium           | 3.141.59.26535 | [4.16.1](https://www.selenium.dev/downloads/)                              | X           |         |
+| robotframework-httprequestlibrary | 0.0.15 | [0.0.19](https://github.com/MarketSquare/robotframework-httprequestlibrary)| X           | #1267   |
+| robotframework-seleniumlibrary | 3.141.59.26535 | | | |
+| Selenium           | 3.141.59       | [4.16.1](https://www.selenium.dev/downloads/)                              | X           | used indirectly |
 | Wiremock           | 2.27.2         | [3.3.1](https://github.com/wiremock/wiremock)                              | X       | #1568 #1643 |
 | HtmlUnit           | 2.46.0         | [3.9.0](https://htmlunit.sourceforge.io/)                                  | X | #1519 #1558 #1598 |
+| cglib-nodep        | 2.2.2          | | | used indirectly |
+| spring-test-context-cache-limiter | boot2-v1.2 | [boot2-v1.2](https://mvnrepository.com/artifact/com.teketik/spring-test-context-cache-limiter) | V | might be a problem for Spring Boot 3 update |
+| datagen            | 2.5.1          | | | |
+| assertJ            | 3.14.0         | | | |
+| jUnit Jupiter      | 5.3.2          | | | |
+| jUnit              | 4.13.2         | | | planned for removal |
+| Groovy             | 2.0.8          | | | planned for removal |
+| Spock              | 1.0-groovy-2.0 | | | planned for removal |
+
 
 ## Maven Plugins
 
@@ -65,9 +86,9 @@
 | PMD          | 3.12.0  | 7.0.0-rc4        | X           | #1250 #1646 |
 | SpotBugs     | | | X | #1258 |
 | CheckStyle   | | | X | #1015 |
-| CodeNarc     | | | X | #1187 |
+| CodeNarc     | | | X | #1187 planned for removal |
 | ansible-lint | 4.3.7   | | X | #1515 #1570 |
-| bootlint     | 1.1.0   | [1.1.0](https://github.com/twbs/bootlint) | V | |
+| bootlint     | 1.1.0   | [1.1.0](https://github.com/twbs/bootlint) | V | will be removed with Bootstrap update |
 | rflint       | 1.1     | [1.1](https://pypi.org/project/robotframework-lint/) | V | |
 | shellcheck   |         | | ? | |
 | html5validator | 0.4.2 | [0.4.2](https://github.com/svenkreiss/html5validator) | V | |
