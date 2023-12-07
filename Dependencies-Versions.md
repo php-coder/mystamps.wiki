@@ -14,7 +14,7 @@
 | thymeleaf-extras-springsecurity5| 3.0.4.RELEASE | | |
 | HikariCP            | 4.0.3          | [5.1.0](https://github.com/brettwooldridge/HikariCP)                 | X           | #1509   |
 | mysql-connector-java| 5.1.49         | [8.2.0](https://dev.mysql.com/downloads/connector/j/)                | X           | #1473   |
-| postgresql          | 9.4.1212.jre7  | [42.7.0](https://jdbc.postgresql.org/download/)                      | X           | #1173   |
+| postgresql          | 9.4.1212.jre7  | [42.7.0](https://jdbc.postgresql.org/download/)                      | X           | #1173 why it's `jre7`?  |
 | jakarta.mail        | 1.6.7          | | | |
 | jakarta.validation-api| 2.0.2        | | | used indirectly |
 | thumbnailator       | 0.4.20         | [0.4.20](https://github.com/coobird/thumbnailator) | | dependabot |
@@ -24,6 +24,7 @@
 | slf4j               | 1.7.36         | [2.0.9](https://www.slf4j.org/download.html) | X | |
 | javax.servlet-api   | 4.0.1          | | | used indirectly |
 | Lombok              | 1.18.30        | [1.18.30](https://projectlombok.org/download) | V | dependabot |
+| Jetty               | 9.4.19.v20190610 | | | consider using provided version |
 
 
 ## Testing Dependencies
@@ -37,7 +38,7 @@
 | Wiremock           | 2.27.2         | [3.3.1](https://github.com/wiremock/wiremock)                              | X       | #1568 #1643 |
 | HtmlUnit           | 2.46.0         | [3.9.0](https://htmlunit.sourceforge.io/)                                  | X | #1519 #1558 #1598 |
 | cglib-nodep        | 2.2.2          | | | used indirectly |
-| spring-test-context-cache-limiter | boot2-v1.2 | [boot2-v1.2](https://mvnrepository.com/artifact/com.teketik/spring-test-context-cache-limiter) | V | might be a problem for Spring Boot 3 update |
+| spring-test-context-cache-limiter | boot2-v1.2 | [boot2-v1.2](https://mvnrepository.com/artifact/com.teketik/spring-test-context-cache-limiter) | V | no version for Spring Boot 3 |
 | datagen            | 2.5.1          | | | |
 | assertJ            | 3.14.0         | | | |
 | jUnit Jupiter      | 5.3.2          | | | |
@@ -53,10 +54,11 @@
 | Maven          | 3.6.3   | | X | #1542 |
 | JaCoCo         | 0.8.8   | | X | #1645 |
 | Javadoc        | 3.4.0   | | X | #1591 |
-| Resources      | 3.2.0   | | X | #1592 |
-| Compiler       | 3.8.1   | | X | #1560 |
+| Resources      | 3.2.0   | | X | #1592 used indirectly |
+| Compiler       | 3.8.1   | | X | #1560 used indirectly |
+| Clean          | 3.0.0   | | ? | used indirectly |
 | RobotFramework | 1.7.2   | | ? | #1524 |
-| Wiremock       | 7.0.0   | | X | #1568 |
+| Wiremock       | 7.0.0   | | X | #1568 has dependency on `wiremock-jre8` |
 | PMD            | 3.12.0  | | X | #1250 |
 | Enforcer       | 3.0.0-M3| | X | #1539 |
 | Dockerfile     | 1.4.6   | | X | #1191 |
@@ -65,6 +67,15 @@
 | Surefire       | 2.22.0  | | X | #1176 |
 | Frontend       | 1.7.6   | | X | #1179 |
 | SpotBugs       | 3.1.11  | | X | #1190 |
+| native2ascii   | 2.0.1   | | ? |       |
+| License        | 3.0     | | ? |       |
+| Minify         | 1.7.6   | | ? |       |
+| War            | 3.3.1   | | ? | used indirectly |
+| gmavenplus     | 1.5     | | ? | planned for removal |
+| CodeNarc       | 0.22-1  | | ? | planned for removal |
+| Liquibase      | 4.11.0  | [4.25.0](https://www.liquibase.com/download) | X | #1565 seems like unused and can be removed |
+| Owasp          | 3.0.2   | | ? | consider removal |
+| javassist (for RF)| 3.21.0-GA | | ? | consider removal |
 
 
 ## Frontend Dependencies
@@ -86,7 +97,7 @@
 | PMD          | 3.12.0  | 7.0.0-rc4        | X           | #1250 #1646 |
 | SpotBugs     | | | X | #1258 |
 | CheckStyle   | | | X | #1015 |
-| CodeNarc     | | | X | #1187 planned for removal |
+| CodeNarc     | 0.27.0  | | X | #1187 planned for removal |
 | ansible-lint | 4.3.7   | | X | #1515 #1570 |
 | bootlint     | 1.1.0   | [1.1.0](https://github.com/twbs/bootlint) | V | will be removed with Bootstrap update |
 | rflint       | 1.1     | [1.1](https://pypi.org/project/robotframework-lint/) | V | |
