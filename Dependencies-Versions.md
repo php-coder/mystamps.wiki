@@ -10,21 +10,21 @@
 | Liquibase           | 4.11.0         | [4.25.0](https://www.liquibase.com/download)                         | X           | #1565   |
 | H2                  | 1.4.200        | [2.2.224](https://www.h2database.com/html/download.html)             | X           | #1555   |
 | Togglz              | 2.0.1.RELEASE  | [4.4.0](https://github.com/togglz/togglz)                            | X           | #1460 #1644 |
-| thymeleaf-extras-togglz|2.0.1.RELEASE| | | |
-| thymeleaf-extras-springsecurity5| 3.0.4.RELEASE | | |
+| thymeleaf-extras-togglz|2.0.1.RELEASE| [2.0.1.RELEASE](https://github.com/heneke/thymeleaf-extras-togglz)   | V           |         |
+| thymeleaf-extras-springsecurity5| 3.0.4.RELEASE | [3.0.5.RELEASE](https://github.com/thymeleaf/thymeleaf-extras-springsecurity) | X |
 | HikariCP            | 4.0.3          | [5.1.0](https://github.com/brettwooldridge/HikariCP)                 | X           | #1509   |
 | mysql-connector-java| 5.1.49         | [8.2.0](https://dev.mysql.com/downloads/connector/j/)                | X           | #1473   |
 | postgresql          | 9.4.1212.jre7  | [42.7.0](https://jdbc.postgresql.org/download/)                      | X           | #1173 why it's `jre7`?  |
 | jakarta.mail        | 1.6.7          | | | |
 | jakarta.validation-api| 2.0.2        | | | used indirectly |
 | thumbnailator       | 0.4.20         | [0.4.20](https://github.com/coobird/thumbnailator) | | dependabot |
-| commons-lang3       | 3.14.0         | | | dependabot |
-| commons-text        | 1.11.0         | | | dependabot |
-| jsoup               | 1.17.1         | [1.17.1](https://jsoup.org/news/) | V | dependabot |
-| slf4j               | 1.7.36         | [2.0.9](https://www.slf4j.org/download.html) | X | |
+| commons-lang3       | 3.14.0         | [3.14.0](https://commons.apache.org/proper/commons-lang/)           | V | dependabot |
+| commons-text        | 1.11.0         | [1.11.0](https://commons.apache.org/proper/commons-text/)           | V | dependabot |
+| jsoup               | 1.17.1         | [1.17.1](https://jsoup.org/news/)                                   | V | dependabot |
+| slf4j               | 1.7.36         | [2.0.9](https://www.slf4j.org/download.html)                        | X | |
 | javax.servlet-api   | 4.0.1          | | | used indirectly |
-| Lombok              | 1.18.30        | [1.18.30](https://projectlombok.org/download) | V | dependabot |
-| Jetty               | 9.4.19.v20190610 | | | consider using provided version |
+| Lombok              | 1.18.30        | [1.18.30](https://projectlombok.org/download)                       | V | dependabot |
+| Jetty               | 9.4.19.v20190610| [12.0.4](https://eclipse.dev/jetty/download.php)                   | X | consider using provided version |
 
 
 ## Testing Dependencies
@@ -39,9 +39,9 @@
 | HtmlUnit           | 2.46.0         | [3.9.0](https://htmlunit.sourceforge.io/)                                  | X | #1519 #1558 #1598 |
 | cglib-nodep        | 2.2.2          | | | used indirectly |
 | spring-test-context-cache-limiter | boot2-v1.2 | [boot2-v1.2](https://mvnrepository.com/artifact/com.teketik/spring-test-context-cache-limiter) | V | no version for Spring Boot 3 |
-| datagen            | 2.5.1          | | | |
-| assertJ            | 3.14.0         | | | |
-| jUnit Jupiter      | 5.3.2          | | | |
+| datagen            | 2.5.1          | [2.5.1](https://github.com/qala-io/datagen)                                | V | |
+| assertJ            | 3.14.0         | [3.24.2](https://github.com/assertj/assertj)                               | X | |
+| jUnit Jupiter      | 5.3.2          | [5.10.1](https://github.com/junit-team/junit5)                             | X | |
 | jUnit              | 4.13.2         | | | planned for removal |
 | Groovy             | 2.0.8          | | | planned for removal |
 | Spock              | 1.0-groovy-2.0 | | | planned for removal |
@@ -98,14 +98,14 @@
 | SpotBugs     | | | X | #1258 |
 | CheckStyle   | | | X | #1015 |
 | CodeNarc     | 0.27.0  | | X | #1187 planned for removal |
-| ansible-lint | 4.3.7   | | X | #1515 #1570 |
-| bootlint     | 1.1.0   | [1.1.0](https://github.com/twbs/bootlint) | V | will be removed with Bootstrap update |
+| ansible-lint | 4.3.7   | [6.22.1](https://github.com/ansible/ansible-lint)    | X | #1515 #1570 |
+| bootlint     | 1.1.0   | [1.1.0](https://github.com/twbs/bootlint)            | V | will be removed with Bootstrap update |
 | rflint       | 1.1     | [1.1](https://pypi.org/project/robotframework-lint/) | V | |
-| shellcheck   |         | | ? | |
-| html5validator | 0.4.2 | [0.4.2](https://github.com/svenkreiss/html5validator) | V | |
+| shellcheck   |         | [0.9.0](https://github.com/koalaman/shellcheck)      | ? | |
+| html5validator | 0.4.2 | [0.4.2](https://github.com/svenkreiss/html5validator)| V | |
 | Terraform    | 0.13.7  | [1.6.5](https://developer.hashicorp.com/terraform/install?product_intent=terraform) | X | #1613 |
-| ErrorProne   | 2.3.4   | [2.23.0](https://github.com/google/error-prone) | X | #1440 |
-| Ansible      | 2.10.17 | [9.1.0](https://pypi.org/project/ansible/) []() | X | #1531 |
+| ErrorProne   | 2.3.4   | [2.23.0](https://github.com/google/error-prone)      | X | #1440 |
+| Ansible      | 2.10.17 | [9.1.0](https://pypi.org/project/ansible/)           | X | #1531 |
 
 ## Server Dependencies
 
