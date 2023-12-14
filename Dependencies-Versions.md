@@ -65,7 +65,7 @@
 | CheckStyle     | 2.17    | | X | #1015 |
 | SortPOM        | 2.5.0   | | X | #1174 |
 | Surefire       | 2.22.0  | | X | #1176 |
-| Frontend       | 1.7.6   | | X | #1179 |
+| Frontend       | 1.7.6   | [1.15.0](https://github.com/eirslett/frontend-maven-plugin) | X | #1179 |
 | SpotBugs       | 3.1.11  | | X | #1190 |
 | native2ascii   | 2.0.1   | | ? |       |
 | License        | 3.0     | | ? |       |
