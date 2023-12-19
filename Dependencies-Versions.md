@@ -33,7 +33,7 @@
 | ------------------ | -------------- | -------------------------------------------------------------------------- | ----------- | ------- |
 | RobotFramework     | 3.2.2          | [7.0 alpha 2](https://github.com/robotframework/robotframework)            | X           | #1535 #1571 #1597 #1642 |
 | robotframework-httprequestlibrary | 0.0.15 | [0.0.19](https://github.com/MarketSquare/robotframework-httprequestlibrary)| X           | #1267   |
-| robotframework-seleniumlibrary | 3.141.59.26535 | | | |
+| robotframework-seleniumlibrary | 3.141.59.26535 | [4.0.0](https://github.com/MarketSquare/robotframework-seleniumlibrary-java) | X | |
 | Selenium           | 3.141.59       | [4.16.1](https://www.selenium.dev/downloads/)                              | X           | used indirectly |
 | Wiremock           | 2.27.2         | [3.3.1](https://github.com/wiremock/wiremock)                              | X       | #1568 #1643 |
 | HtmlUnit           | 2.46.0         | [3.9.0](https://htmlunit.sourceforge.io/)                                  | X | #1519 #1558 #1598 |
@@ -43,8 +43,8 @@
 | assertJ            | 3.14.0         | [3.24.2](https://github.com/assertj/assertj)                               | X | |
 | jUnit Jupiter      | 5.3.2          | [5.10.1](https://github.com/junit-team/junit5)                             | X | |
 | jUnit              | 4.13.2         | | | planned for removal |
-| Groovy             | 2.0.8          | | | planned for removal |
-| Spock              | 1.0-groovy-2.0 | | | planned for removal |
+| Groovy             | 2.0.8          | [4.0.16](https://groovy.apache.org/download.html)                          | X | planned for removal |
+| Spock              | 1.0-groovy-2.0 | [2.4-M1](https://github.com/spockframework/spock)                          | X | planned for removal |
 
 
 ## Maven Plugins
