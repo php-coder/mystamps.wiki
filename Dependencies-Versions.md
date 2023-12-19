@@ -94,6 +94,9 @@
 
 | Name         | Version | Upstream Version | Up-to-date? | Comment |
 | ------------ | ------- | -----------------| ----------- | ------- |
+| actions/checkout        | | | V | dependabot |
+| actions/setup-java      | | | V | dependabot |
+| actions/upload-artifact | | | V | dependabot |
 | PMD          | 3.12.0  | 7.0.0-rc4        | X           | #1250 #1646 |
 | SpotBugs     | | | X | #1258 |
 | CheckStyle   | | | X | #1015 |
