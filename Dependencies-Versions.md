@@ -94,21 +94,21 @@
 
 | Name         | Version | Upstream Version | Up-to-date? | Comment |
 | ------------ | ------- | -----------------| ----------- | ------- |
-| actions/checkout        | | | V | dependabot |
-| actions/setup-java      | | | V | dependabot |
-| actions/upload-artifact | | | V | dependabot |
-| PMD          | 3.12.0  | 7.0.0-rc4        | X           | #1250 #1646 |
-| SpotBugs     | | | X | #1258 |
-| CheckStyle   | | | X | #1015 |
-| CodeNarc     | 0.27.0  | | X | #1187 planned for removal |
-| ansible-lint | 4.3.7   | [6.22.1](https://github.com/ansible/ansible-lint)    | X | #1515 #1570 |
-| bootlint     | 1.1.0   | [1.1.0](https://github.com/twbs/bootlint)            | V | will be removed with Bootstrap update |
-| rflint       | 1.1     | [1.1](https://pypi.org/project/robotframework-lint/) | V | |
-| shellcheck   |         | [0.9.0](https://github.com/koalaman/shellcheck)      | ? | |
-| html5validator | 0.4.2 | [0.4.2](https://github.com/svenkreiss/html5validator)| V | |
-| Terraform    | 0.13.7  | [1.6.5](https://developer.hashicorp.com/terraform/install?product_intent=terraform) | X | #1613 |
-| ErrorProne   | 2.3.4   | [2.23.0](https://github.com/google/error-prone)      | X | #1440 |
-| Ansible      | 2.10.17 | [9.1.0](https://pypi.org/project/ansible/)           | X | #1531 |
+| actions/checkout        | 4.1.1 | [4.1.1](https://github.com/actions/checkout)         | V | dependabot |
+| actions/setup-java      | 4.0.0 | [4.0.0](https://github.com/actions/setup-java/)      | V | dependabot |
+| actions/upload-artifact | 4.0.0 | [4.0.0](https://github.com/actions/upload-artifact/) | V | dependabot |
+| PMD          | 3.12.0           | [7.0.0-rc4](https://pmd.github.io/)                  | X | #1250 #1646 |
+| SpotBugs     |                  | [4.8.3](https://github.com/spotbugs/spotbugs)        | X | #1258 |
+| CheckStyle   |                  | [10.12.6](https://checkstyle.sourceforge.io/)        | X | #1015 |
+| CodeNarc     | 0.27.0           | [3.3.0](https://github.com/CodeNarc/CodeNarc)        | X | #1187 planned for removal |
+| ansible-lint | 4.3.7            | [6.22.1](https://github.com/ansible/ansible-lint)    | X | #1515 #1570 |
+| bootlint     | 1.1.0            | [1.1.0](https://github.com/twbs/bootlint)            | V | will be removed with Bootstrap update |
+| rflint       | 1.1              | [1.1](https://pypi.org/project/robotframework-lint/) | V | |
+| shellcheck   |                  | [0.9.0](https://github.com/koalaman/shellcheck)      | ? | |
+| html5validator | 0.4.2          | [0.4.2](https://github.com/svenkreiss/html5validator)| V | |
+| Terraform    | 0.13.7           | [1.6.5](https://developer.hashicorp.com/terraform/install?product_intent=terraform) | X | #1613 |
+| ErrorProne   | 2.3.4            | [2.23.0](https://github.com/google/error-prone)      | X | #1440 |
+| Ansible      | 2.10.17          | [9.1.0](https://pypi.org/project/ansible/)           | X | #1531 |
 
 ## Server Dependencies
 
