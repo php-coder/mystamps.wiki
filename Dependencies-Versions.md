@@ -7,7 +7,7 @@
 | Spring Security     | 5.3.13.RELEASE | [6.2.0.RELEASE](https://spring.io/projects/spring-security#support)  | X           |         |
 | Thymeleaf           | 3.0.11.RELEASE | [3.1.2.RELEASE](https://www.thymeleaf.org/download.html)             | X           | #1480 #1554 |
 | Hibernate Validator | 6.1.7.Final    | [8.0.1.Final](https://hibernate.org/validator/releases/)             | X           | #1528 #1569 dependabot: only patch releases |
-| Liquibase           | 4.11.0         | [4.25.1](https://www.liquibase.com/download)                         | X           | #1565   |
+| Liquibase           | 4.11.0         | [4.25.1](https://www.liquibase.com/download)                         | X           | #1565 dependabot  |
 | H2                  | 1.4.200        | [2.2.224](https://www.h2database.com/html/download.html)             | X           | #1555   |
 | Togglz              | 2.0.1.RELEASE  | [4.4.0](https://github.com/togglz/togglz)                            | X           | #1460 #1644 |
 | thymeleaf-extras-togglz|2.0.1.RELEASE| [2.0.1.RELEASE](https://github.com/heneke/thymeleaf-extras-togglz)   | V           |         |
