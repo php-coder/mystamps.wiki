@@ -51,30 +51,28 @@
 
 | Name           | Version | Upstream Version | Up-to-date? | Comment |
 | -------------- | ------- | -----------------| ----------- | ------- |
-| Maven          | 3.6.3   | | X | #1542 |
-| JaCoCo         | 0.8.8   | | X | #1645 |
-| Javadoc        | 3.4.0   | | X | #1591 |
-| Resources      | 3.2.0   | | X | #1592 used indirectly |
-| Compiler       | 3.8.1   | | X | #1560 used indirectly |
-| Clean          | 3.0.0   | | ? | used indirectly |
+| Maven          | 3.6.3   | [3.9.6](https://maven.apache.org/download.cgi)                    | X | #1542 |
+| JaCoCo         | 0.8.8   | [0.8.11](https://www.eclemma.org/jacoco/index.html)               | X | #1645 |
+| Javadoc        | 3.4.0   | [3.6.3](https://maven.apache.org/plugins/maven-javadoc-plugin/)   | X | #1591 |
+| Resources      | 3.2.0   | [3.3.1](https://maven.apache.org/plugins/maven-resources-plugin/) | X | #1592 used indirectly |
+| Compiler       | 3.8.1   | [3.12.0](https://maven.apache.org/plugins/maven-compiler-plugin/) | X | #1560 used indirectly |
+| Clean          | 3.0.0   | [3.3.2](https://maven.apache.org/plugins/maven-clean-plugin/)     | X | used indirectly |
 | RobotFramework | 1.7.2   | | ? | #1524 |
 | Wiremock       | 8.0.0   | | X | #1568 has dependency on `wiremock-jre8` |
-| PMD            | 3.12.0  | | X | #1250 |
-| Enforcer       | 3.0.0-M3| | X | #1539 |
+| PMD            | 3.12.0  | [3.21.2](https://maven.apache.org/plugins/maven-pmd-plugin/)       | X | #1250 |
+| Enforcer       | 3.0.0-M3| [3.4.1](https://maven.apache.org/enforcer/maven-enforcer-plugin/)  | X | #1539 |
 | Dockerfile     | 1.4.6   | | X | #1191 |
-| CheckStyle     | 2.17    | | X | #1015 |
+| CheckStyle     | 2.17    | [3.3.1](https://maven.apache.org/plugins/maven-checkstyle-plugin/) | X | #1015 |
 | SortPOM        | 2.5.0   | | X | #1174 |
-| Surefire       | 2.22.0  | | X | #1176 |
-| Frontend       | 1.7.6   | [1.15.0](https://github.com/eirslett/frontend-maven-plugin) | X | #1179 |
-| SpotBugs       | 3.1.11  | | X | #1190 |
-| native2ascii   | 2.0.1   | | ? |       |
-| License        | 3.0     | | ? |       |
-| Minify         | 1.7.6   | | ? |       |
-| War            | 3.3.1   | | ? | used indirectly |
+| Surefire       | 2.22.0  | [3.2.3](https://maven.apache.org/surefire/maven-surefire-plugin/)  | X | #1176 |
+| Frontend       | 1.7.6   | [1.15.0](https://github.com/eirslett/frontend-maven-plugin)        | X | #1179 |
+| SpotBugs       | 3.1.11  | [4.8.2.0](https://spotbugs.github.io/spotbugs-maven-plugin/)       | X | #1190 |
+| native2ascii   | 2.0.1   | [2.1.0](https://github.com/mojohaus/native2ascii-maven-plugin)     | X |       |
+| License        | 3.0     | [4.3](https://github.com/mathieucarbou/license-maven-plugin)       | X |       |
+| Minify         | 1.7.6   | [1.7.6](https://github.com/samaxes/minify-maven-plugin)            | V |       |
+| War            | 3.3.1   | [3.4.0](https://maven.apache.org/plugins/maven-war-plugin/)        | X | used indirectly |
 | gmavenplus     | 1.5     | | ? | planned for removal |
 | CodeNarc       | 0.22-1  | | ? | planned for removal |
-| Liquibase      | 4.11.0  | [4.25.0](https://www.liquibase.com/download) | X | #1565 seems like unused and can be removed |
-| Owasp          | 3.0.2   | | ? | consider removal |
 | javassist (for RF)| 3.21.0-GA | | ? | consider removal |
 
 
