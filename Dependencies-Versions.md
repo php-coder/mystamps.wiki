@@ -42,7 +42,7 @@
 | datagen            | 2.5.1          | [2.5.1](https://github.com/qala-io/datagen)                                | V | |
 | assertJ            | 3.14.0         | [3.24.2](https://github.com/assertj/assertj)                               | X | |
 | jUnit Jupiter      | 5.3.2          | [5.10.1](https://github.com/junit-team/junit5)                             | X | |
-| jUnit              | 4.13.2         | | | planned for removal |
+| jUnit              | 4.13.2         | [4.13.2](https://mvnrepository.com/artifact/junit/junit)                   | V | planned for removal |
 | Groovy             | 2.0.8          | [4.0.16](https://groovy.apache.org/download.html)                          | X | planned for removal |
 | Spock              | 1.0-groovy-2.0 | [2.4-M1](https://github.com/spockframework/spock)                          | X | planned for removal |
 
