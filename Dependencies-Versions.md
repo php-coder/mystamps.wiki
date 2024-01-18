@@ -92,9 +92,10 @@
 
 | Name         | Version | Upstream Version | Up-to-date? | Comment |
 | ------------ | ------- | -----------------| ----------- | ------- |
+| actions/cache           | 4.0.0 | [4.0.0](https://github.com/actions/cache)            | V | dependabot |
 | actions/checkout        | 4.1.1 | [4.1.1](https://github.com/actions/checkout)         | V | dependabot |
 | actions/setup-java      | 4.0.0 | [4.0.0](https://github.com/actions/setup-java/)      | V | dependabot |
-| actions/upload-artifact | 4.0.0 | [4.0.0](https://github.com/actions/upload-artifact/) | V | dependabot |
+| actions/upload-artifact | 4.1.0 | [4.1.0](https://github.com/actions/upload-artifact/) | V | dependabot |
 | PMD          | 3.12.0           | [7.0.0-rc4](https://pmd.github.io/)                  | X | #1250 #1646 |
 | SpotBugs     |                  | [4.8.3](https://github.com/spotbugs/spotbugs)        | X | #1258 |
 | CheckStyle   |                  | [10.12.6](https://checkstyle.sourceforge.io/)        | X | #1015 |
