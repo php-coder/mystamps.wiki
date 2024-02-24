@@ -62,8 +62,6 @@
 | PMD            | 3.12.0  | [3.21.2](https://maven.apache.org/plugins/maven-pmd-plugin/)       | X | #1250 |
 | Enforcer       | 3.0.0-M3| [3.4.1](https://maven.apache.org/enforcer/maven-enforcer-plugin/)  | X | #1539 |
 | Dockerfile     | 1.4.6   | | X | #1191 |
-| CheckStyle     | 2.17    | [3.3.1](https://maven.apache.org/plugins/maven-checkstyle-plugin/) | X | #1015 |
-| SortPOM        | 2.5.0   | | X | #1174 |
 | Surefire       | 2.22.0  | [3.2.3](https://maven.apache.org/surefire/maven-surefire-plugin/)  | X | #1176 |
 | Frontend       | 1.7.6   | [1.15.0](https://github.com/eirslett/frontend-maven-plugin)        | X | #1179 |
 | SpotBugs       | 3.1.11  | [4.8.2.0](https://spotbugs.github.io/spotbugs-maven-plugin/)       | X | #1190 |
@@ -72,7 +70,6 @@
 | Minify         | 1.7.6   | [1.7.6](https://github.com/samaxes/minify-maven-plugin)            | V |       |
 | War            | 3.3.1   | [3.4.0](https://maven.apache.org/plugins/maven-war-plugin/)        | X | used indirectly |
 | gmavenplus     | 1.5     | | ? | planned for removal |
-| CodeNarc       | 0.22-1  | | ? | planned for removal |
 | javassist (for RF)| 3.21.0-GA | | ? | consider removal |
 
 
@@ -98,15 +95,7 @@
 | actions/upload-artifact | 4.1.0 | [4.1.0](https://github.com/actions/upload-artifact/) | V | dependabot |
 | PMD          | 3.12.0           | [7.0.0-rc4](https://pmd.github.io/)                  | X | #1250 #1646 |
 | SpotBugs     |                  | [4.8.3](https://github.com/spotbugs/spotbugs)        | X | #1258 |
-| CheckStyle   |                  | [10.12.6](https://checkstyle.sourceforge.io/)        | X | #1015 |
-| CodeNarc     | 0.27.0           | [3.3.0](https://github.com/CodeNarc/CodeNarc)        | X | #1187 planned for removal |
-| ansible-lint | 4.3.7            | [6.22.1](https://github.com/ansible/ansible-lint)    | X | #1515 #1570 |
-| bootlint     | 1.1.0            | [1.1.0](https://github.com/twbs/bootlint)            | V | will be removed with Bootstrap update |
-| rflint       | 1.1              | [1.1](https://pypi.org/project/robotframework-lint/) | V | |
-| shellcheck   |                  | [0.9.0](https://github.com/koalaman/shellcheck)      | ? | |
-| html5validator | 0.4.2          | [0.4.2](https://github.com/svenkreiss/html5validator)| V | |
 | Terraform    | 0.13.7           | [1.6.5](https://developer.hashicorp.com/terraform/install?product_intent=terraform) | X | #1613 |
-| ErrorProne   | 2.3.4            | [2.23.0](https://github.com/google/error-prone)      | X | #1440 |
 | Ansible      | 2.10.17          | [9.1.0](https://pypi.org/project/ansible/)           | X | #1531 |
 
 ## Server Dependencies
