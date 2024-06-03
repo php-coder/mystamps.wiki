@@ -17,13 +17,7 @@ These materials will be useful for developers who want to get started or just to
 * [[How to run integration tests|integration-tests]]
 
 ## Quality
-* [[How to check by CheckStyle|checkstyle]]
-* [[How to check by PMD/CPD|pmd-cpd]]
-* [[How to check by SpotBugs|spotbugs]]
-* [[How to check by CodeNarc|codenarc]]
 * [[How to check presence of license headers|check-license-header]]
-* [[How to check ordering of pom.xml|sortpom]]
-* [[How to check Robot Framework test cases|rflint]]
 
 ## Documentation/API
 * [[How to generate JavaDoc|javadoc]]
