@@ -19,6 +19,5 @@ These materials will be useful for developers who want to get started or just to
 ## Quality
 * [[How to check presence of license headers|check-license-header]]
 
-## Documentation/API
-* [[How to generate JavaDoc|javadoc]]
+## Documentation
 * [[Project's log|logbook]]
