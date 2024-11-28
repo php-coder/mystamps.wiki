@@ -89,14 +89,14 @@
 
 | Name                    | Version | Upstream Version | Up-to-date? | Comment |
 | ----------------------- | ------- | -----------------| ----------- | ------- |
-| actions/cache           | 4.0.0   | [4.0.0](https://github.com/actions/cache)            | V | dependabot |
-| actions/checkout        | 4.1.1   | [4.1.1](https://github.com/actions/checkout)         | V | dependabot |
-| actions/setup-java      | 4.0.0   | [4.0.0](https://github.com/actions/setup-java/)      | V | dependabot |
-| actions/upload-artifact | 4.1.0   | [4.1.0](https://github.com/actions/upload-artifact/) | V | dependabot |
+| actions/cache           | 4.1.2   | [4.1.2](https://github.com/actions/cache)            | V | dependabot |
+| actions/checkout        | 4.2.2   | [4.2.2](https://github.com/actions/checkout)         | V | dependabot |
+| actions/setup-java      | 4.5.0   | [4.5.0](https://github.com/actions/setup-java/)      | V | dependabot |
+| actions/upload-artifact | 4.4.3   | [4.4.3](https://github.com/actions/upload-artifact/) | V | dependabot |
 | PMD                     | 3.12.0  | [7.0.0-rc4](https://pmd.github.io/)                  | X | #1250 #1646 |
 | SpotBugs                |         | [4.8.3](https://github.com/spotbugs/spotbugs)        | X | #1258 |
-| Terraform               | 0.13.7  | [1.6.5](https://developer.hashicorp.com/terraform/install?product_intent=terraform) | X | #1613 |
-| Ansible                 | 2.10.17 | [9.1.0](https://pypi.org/project/ansible/)           | X | #1531 |
+| Terraform               | 0.13.7  | [1.10.0](https://developer.hashicorp.com/terraform/install?product_intent=terraform) | X | #1613 |
+| Ansible                 | 2.10.17 | [11.0.0](https://pypi.org/project/ansible/)           | X | #1531 |
 | community.general       | 1.3.6   | [10.0.1](https://galaxy.ansible.com/ui/repo/published/community/general/) | X | require Ansible >= 2.15.0 |
 | ansible.posix           | 1.1.1   | [1.6.2](https://galaxy.ansible.com/ui/repo/published/ansible/posix/) | X | require Ansible >= 2.15.0 |
 
