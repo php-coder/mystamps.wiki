@@ -96,6 +96,8 @@
 | PMD                     | 3.12.0  | [7.0.0-rc4](https://pmd.github.io/)                  | X | #1250 #1646 |
 | SpotBugs                |         | [4.8.3](https://github.com/spotbugs/spotbugs)        | X | #1258 |
 | Terraform               | 0.13.7  | [1.10.0](https://developer.hashicorp.com/terraform/install?product_intent=terraform) | X | #1613 |
+| digitalocean/digitalocean |2.28.1 | [2.44.1](https://github.com/digitalocean/terraform-provider-digitalocean) | X |  |
+| vexxhost/uptimerobot    | 0.8.2   | [0.8.2](https://github.com/vexxhost/terraform-provider-uptimerobot) | V |  |
 | Ansible                 | 2.10.17 | [11.0.0](https://pypi.org/project/ansible/)           | X | #1531 |
 | community.general       | 1.3.6   | [10.0.1](https://galaxy.ansible.com/ui/repo/published/community/general/) | X | require Ansible >= 2.15.0 |
 | ansible.posix           | 1.1.1   | [1.6.2](https://galaxy.ansible.com/ui/repo/published/ansible/posix/) | X | require Ansible >= 2.15.0 |
