@@ -12,7 +12,7 @@
 | Togglz              | 2.0.1.RELEASE  | [4.4.0](https://github.com/togglz/togglz)                            | X           | #1460 #1644 |
 | thymeleaf-extras-togglz|2.0.1.RELEASE| [2.0.1.RELEASE](https://github.com/heneke/thymeleaf-extras-togglz)   | V           |         |
 | thymeleaf-extras-springsecurity5| 3.0.4.RELEASE | [3.0.5.RELEASE](https://github.com/thymeleaf/thymeleaf-extras-springsecurity) | X |
-| HikariCP            | 4.0.3          | [5.1.0](https://github.com/brettwooldridge/HikariCP)                 | X           | #1509   |
+| HikariCP            | 4.0.3          | [6.2.1](https://github.com/brettwooldridge/HikariCP)                 | X           | #1509 require JDK11 |
 | mysql-connector-java| 5.1.49         | [8.2.0](https://dev.mysql.com/downloads/connector/j/)                | X           | #1473   |
 | postgresql          | 9.4.1212.jre7  | [42.7.0](https://jdbc.postgresql.org/download/)                      | X           | #1173 why it's `jre7`?  |
 | jakarta.mail        | 1.6.7          | | | |
