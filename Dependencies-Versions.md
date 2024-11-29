@@ -56,8 +56,8 @@
 | Compiler       | 3.12.1  | [3.12.1](https://maven.apache.org/plugins/maven-compiler-plugin/) | X | dependabot |
 | Clean          | 3.0.0   | [3.3.2](https://maven.apache.org/plugins/maven-clean-plugin/)     | X | used indirectly |
 | RobotFramework | 1.7.2   | | X | #1524 #1535 #1571 #1597 #1642 |
-| Wiremock       | 8.0.0   | | X | #1568 has dependency on `wiremock-jre8` |
-| Enforcer       | 3.0.0-M3| [3.4.1](https://maven.apache.org/enforcer/maven-enforcer-plugin/)  | X | #1539 |
+| Wiremock       | 8.0.0   | | X | #1568 #1643 has dependency on `wiremock-jre8` |
+| Enforcer       | 3.0.0-M3| [3.5.0](https://maven.apache.org/enforcer/maven-enforcer-plugin/)  | X | #1539 |
 | Dockerfile     | 1.4.6   | | X | #1191 |
 | Surefire       | 2.22.0  | [3.2.3](https://maven.apache.org/surefire/maven-surefire-plugin/)  | X | #1176 |
 | Frontend       | 1.7.6   | [1.15.0](https://github.com/eirslett/frontend-maven-plugin)        | X | #1179 |
