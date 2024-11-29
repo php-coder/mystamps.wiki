@@ -2,7 +2,7 @@
 
 | Name                | Version        | Upstream Version                                                     | Up-to-date? | Comment |
 | ------------------- | -------------- | ---------------------------------------------------------------------| ----------- | ------- |
-| Spring Boot         | 2.3.12.RELEASE | [3.2.0.RELEASE](https://spring.io/projects/spring-boot#support)      | X           | #1244 #1458 #1507 #1538 #1552 #1553 #1608 #1626 #1665 #1697 | 
+| Spring Boot         | 2.3.12.RELEASE | [3.4.0.RELEASE](https://spring.io/projects/spring-boot#support)      | X           | #1244 #1458 #1507 #1538 #1552 #1553 #1608 #1626 #1665 #1697 | 
 | Spring Framework    | 5.2.25.RELEASE | [6.1.1.RELEASE](https://spring.io/projects/spring-framework#support) | X           |         |
 | Spring Security     | 5.3.13.RELEASE | [6.2.0.RELEASE](https://spring.io/projects/spring-security#support)  | X           |         |
 | Thymeleaf           | 3.0.11.RELEASE | [3.1.2.RELEASE](https://www.thymeleaf.org/download.html)             | X           | #1480 #1554 |
@@ -55,13 +55,13 @@
 | Resources      | 3.2.0   | [3.3.1](https://maven.apache.org/plugins/maven-resources-plugin/) | X | #1592 used indirectly |
 | Compiler       | 3.12.1  | [3.12.1](https://maven.apache.org/plugins/maven-compiler-plugin/) | X | dependabot |
 | Clean          | 3.0.0   | [3.3.2](https://maven.apache.org/plugins/maven-clean-plugin/)     | X | used indirectly |
-| RobotFramework | 1.7.2   | | ? | #1524 |
+| RobotFramework | 1.7.2   | | X | #1524 #1535 #1571 #1597 #1642 |
 | Wiremock       | 8.0.0   | | X | #1568 has dependency on `wiremock-jre8` |
 | Enforcer       | 3.0.0-M3| [3.4.1](https://maven.apache.org/enforcer/maven-enforcer-plugin/)  | X | #1539 |
 | Dockerfile     | 1.4.6   | | X | #1191 |
 | Surefire       | 2.22.0  | [3.2.3](https://maven.apache.org/surefire/maven-surefire-plugin/)  | X | #1176 |
 | Frontend       | 1.7.6   | [1.15.0](https://github.com/eirslett/frontend-maven-plugin)        | X | #1179 |
-| native2ascii   | 2.0.1   | [2.1.0](https://github.com/mojohaus/native2ascii-maven-plugin)     | X |       |
+| native2ascii   | 2.0.1   | [2.1.0](https://github.com/mojohaus/native2ascii-maven-plugin)     | X | planned for removal afterm JDK9 update |
 | License        | 3.0     | [4.3](https://github.com/mathieucarbou/license-maven-plugin)       | X |       |
 | Minify         | 1.7.6   | [1.7.6](https://github.com/samaxes/minify-maven-plugin)            | V |       |
 | War            | 3.3.1   | [3.4.0](https://maven.apache.org/plugins/maven-war-plugin/)        | X | used indirectly |
@@ -98,8 +98,8 @@
 
 ## Server Dependencies
 
-| Name      | Version | Upstream Version | Up-to-date? | Comment |
-| --------- | ------- | -----------------| ----------- | ------- |
-| Ubuntu    |   | | | |
-| JDK       | 8 | | X | #1158 #1556 |
-| MySQL     |   | | X | #1017 |
+| Name      | Version | Upstream Version | Up-to-date? | Comment     |
+| --------- | ------- | -----------------| ----------- | ----------- |
+| Ubuntu    |         |                  |             | #1657       |
+| JDK       | 8       |                  | X           | #1158 #1556 |
+| MySQL     |         |                  | X           | #1017       |
