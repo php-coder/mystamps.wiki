@@ -210,7 +210,7 @@ coder@my-server$ sudo chown -R mystamps:mystamps /data/uploads
 
 Create `/data/mystamps/mystamps.conf`:
 ```
-user@home$ scp /path/to/mystamps/repo/vagrant/provisioning/roles/mystamps-app/templates/mystamps.conf coder@my-server:/tmp
+user@home$ scp /path/to/mystamps/repo/infra/ansible/roles/mystamps-app/templates/mystamps.conf coder@my-server:/tmp
 coder@my-server$ sed 's|{{ profile }}|prod|' mystamps.conf | sudo tee /data/mystamps/mystamps.conf
 coder@my-server$ sudo rm mystamps.conf
 coder@my-server$ sudo chown mystamps:mystamps /data/mystamps/mystamps.conf
@@ -218,7 +218,7 @@ coder@my-server$ sudo chown mystamps:mystamps /data/mystamps/mystamps.conf
 
 Create `/data/mystamps/config/application-prod.properties`
 ```
-user@home$ scp /path/to/mystamps/repo/vagrant/provisioning/roles/mystamps-app/templates/application-prod.properties coder@my-server:/tmp
+user@home$ scp /path/to/mystamps/repo/infra/ansible/roles/mystamps-app/templates/application-prod.properties coder@my-server:/tmp
 coder@my-server$ sed 's|{{ user_db_password }}|p@ss1|;s|{{ user_mail_password }}|p@ss2|' application-prod.properties | sudo tee /data/mystamps/config/application-prod.properties
 coder@my-server$ sudo rm application-prod.properties 
 coder@my-server$ sudo chown mystamps:mystamps /data/mystamps/config/application-prod.properties
@@ -227,7 +227,7 @@ coder@my-server$ sudo chmod 600 mystamps:mystamps /data/mystamps/config/applicat
 
 Create `/etc/systemd/system/mystamps.service`
 ```
-user@home$ scp /path/to/mystamps/repo/vagrant/provisioning/roles/mystamps-app/files/mystamps.service coder@my-server:/tmp
+user@home$ scp /path/to/mystamps/repo/infra/ansible/roles/mystamps-app/files/mystamps.service coder@my-server:/tmp
 coder@my-server$ sudo mv mystamps.service /etc/systemd/system/mystamps.service
 coder@my-server$ sudo chown root:root /etc/cron.d/mystamps
 ```
@@ -273,16 +273,16 @@ coder@my-server$ curl -v 'https://my-stamps.ru/.well-known/acme-challenge/mli87l
 
 Finishing SSL keys fetching procedure and install them to the server:
 ```
-user@home$ cd infra/vagrant
-user@home$ mkdir provisioning/roles/mystamps-nginx/files/prod
+user@home$ cd infra/ansible
+user@home$ mkdir roles/mystamps-nginx/files/prod
 user@home$ sudo ls -l /etc/letsencrypt/live/my-stamps.ru/{fullchain,privkey}.pem
-user@home$ sudo cp -v /etc/letsencrypt/live/my-stamps.ru/privkey.pem provisioning/roles/mystamps-nginx/files/prod/my-stamps.ru.key
-user@home$ sudo cp -v /etc/letsencrypt/live/my-stamps.ru/fullchain.pem provisioning/roles/mystamps-nginx/files/prod/my-stamps.ru.crt
-user@home$ sudo chown coder provisioning/roles/mystamps-nginx/files/prod/my-stamps.ru.*
-user@home$ ansible-galaxy role install -r requirements.yml -p provisioning/roles # only if never run ansible before
-user@home$ ansible-playbook provisioning/prod.yml -i provisioning/prod.inventory --private-key=$HOME/.ssh/mystamps_rsa --tags ssl --check
-user@home$ ansible-playbook provisioning/prod.yml -i provisioning/prod.inventory --private-key=$HOME/.ssh/mystamps_rsa --tags ssl
-user@home$ sudo chown root provisioning/roles/mystamps-nginx/files/prod/my-stamps.ru.*
+user@home$ sudo cp -v /etc/letsencrypt/live/my-stamps.ru/privkey.pem roles/mystamps-nginx/files/prod/my-stamps.ru.key
+user@home$ sudo cp -v /etc/letsencrypt/live/my-stamps.ru/fullchain.pem roles/mystamps-nginx/files/prod/my-stamps.ru.crt
+user@home$ sudo chown coder roles/mystamps-nginx/files/prod/my-stamps.ru.*
+user@home$ ansible-galaxy role install -r requirements.galaxy.yml -p roles # only if never run ansible before
+user@home$ ansible-playbook prod.yml -i prod.inventory --private-key=$HOME/.ssh/mystamps_rsa --tags ssl --check
+user@home$ ansible-playbook prod.yml -i prod.inventory --private-key=$HOME/.ssh/mystamps_rsa --tags ssl
+user@home$ sudo chown root roles/mystamps-nginx/files/prod/my-stamps.ru.*
 ```
 
 Ansible will upload certificates and also reset the state of `/etc/nginx/conf.d/mystamps-http.conf` file (so you don't need to roll back your modifications manually).
