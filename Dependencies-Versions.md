@@ -20,7 +20,7 @@
 | thumbnailator       | 0.4.20         | [0.4.20](https://github.com/coobird/thumbnailator) | | dependabot |
 | commons-lang3       | 3.17.0         | [3.17.0](https://commons.apache.org/proper/commons-lang/)           | V | dependabot |
 | commons-text        | 1.12.0         | [1.12.0](https://commons.apache.org/proper/commons-text/)           | V | dependabot |
-| jsoup               | 1.18.2         | [1.18.2](https://jsoup.org/news/)                                   | V | dependabot |
+| jsoup               | 1.18.3         | [1.18.3](https://jsoup.org/news/)                                   | V | dependabot |
 | slf4j               | 1.7.36         | [2.0.16](https://www.slf4j.org/download.html)                        | X | |
 | javax.servlet-api   | 4.0.1          | | | used indirectly |
 | Lombok              | 1.18.36        | [1.18.36](https://projectlombok.org/download)                       | V | dependabot |
