@@ -90,7 +90,7 @@
 | actions/setup-java      | 4.5.0   | [4.5.0](https://github.com/actions/setup-java/)      | V | dependabot |
 | actions/upload-artifact | 4.4.3   | [4.4.3](https://github.com/actions/upload-artifact/) | V | dependabot |
 | tfenv                   | 3.0.0   | [3.0.0](https://github.com/tfutils/tfenv/releases)   | V | |
-| Terraform               | 0.14.11  | [1.10.0](https://developer.hashicorp.com/terraform/install?product_intent=terraform) | X | #1613  #1720 |
+| Terraform               | 0.15.5  | [1.10.0](https://developer.hashicorp.com/terraform/install?product_intent=terraform) | X | #1720 |
 | digitalocean/digitalocean |2.28.1 | [2.44.1](https://github.com/digitalocean/terraform-provider-digitalocean) | X |  |
 | vexxhost/uptimerobot    | 0.8.2   | [0.8.2](https://github.com/vexxhost/terraform-provider-uptimerobot) | V |  |
 | Ansible                 | 2.10.17 | [11.0.0](https://pypi.org/project/ansible/)           | X | #1531 |
