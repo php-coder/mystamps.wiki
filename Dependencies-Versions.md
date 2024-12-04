@@ -104,3 +104,4 @@
 | Ubuntu    | 16.04.7 LTS             | [24.04.1 LTS](https://wiki.ubuntu.com/Releases) | X | #1657 |
 | JDK       | 8u151-1~webupd8~0       | [21 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html)                 | X | #1158 #1556 |
 | MySQL     | 5.7.27-0ubuntu0.16.04.1 | [8.4 LTS](https://endoflife.date/mysql) | X | #1017 |
+| nginx     | | | X | |
