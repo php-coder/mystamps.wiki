@@ -8,11 +8,11 @@
 | Thymeleaf           | 3.0.11.RELEASE | [3.1.2.RELEASE](https://www.thymeleaf.org/download.html)             | X | #1480 #1554 |
 | Hibernate Validator | 6.1.7.Final    | [8.0.1.Final](https://hibernate.org/validator/releases/)             | X | #1528 #1569 dependabot: only patch releases |
 | Liquibase           | 4.26.0         | [4.30.0](https://www.liquibase.com/download)                         | X | dependabot #1716 |
-| H2                  | 2.2.224        | [2.2.232](https://www.h2database.com/html/download.html)             | X | dependabot #1710 require JDK 11 |
+| H2                  | 2.2.224        | [2.2.232](https://www.h2database.com/html/download.html)             | X | dependabot #1710 requires JDK 11 |
 | Togglz              | 2.0.1.RELEASE  | [4.4.0](https://github.com/togglz/togglz/releases)                   | X | #1460 #1644 |
 | thymeleaf-extras-togglz|2.0.1.RELEASE| [2.0.1.RELEASE](https://github.com/heneke/thymeleaf-extras-togglz)   | V |         |
 | thymeleaf-extras-springsecurity5| 3.0.4.RELEASE | [3.0.5.RELEASE](https://github.com/thymeleaf/thymeleaf-extras-springsecurity) | X |
-| HikariCP            | 4.0.3          | [6.2.1](https://github.com/brettwooldridge/HikariCP/releases)        | X | #1509 require JDK11 |
+| HikariCP            | 4.0.3          | [6.2.1](https://github.com/brettwooldridge/HikariCP/releases)        | X | #1509 requires JDK11 |
 | mysql-connector-java| 5.1.49         | [8.2.0](https://dev.mysql.com/downloads/connector/j/)                | X | #1473   |
 | postgresql          | 9.4.1212.jre7  | [42.7.0](https://jdbc.postgresql.org/download/)                      | X | #1173 why it's `jre7`?  |
 | jakarta.mail        | 1.6.7          | | | |
@@ -56,7 +56,7 @@
 | Compiler       | 3.12.1  | [3.12.1](https://maven.apache.org/plugins/maven-compiler-plugin/) | X | dependabot |
 | Clean          | 3.0.0   | [3.3.2](https://maven.apache.org/plugins/maven-clean-plugin/)     | X | used indirectly |
 | RobotFramework | 1.7.2   | | X | #1524 #1535 #1571 #1597 #1642 |
-| Wiremock       | 8.0.0   | | X | #1568 #1643 has dependency on `wiremock-jre8` |
+| Wiremock       | 8.0.0   | | X | #1568 #1643 has dependency on `wiremock-jre8`; 8.0.0 requires JDK11 |
 | Enforcer       | 3.0.0-M3| [3.5.0](https://maven.apache.org/enforcer/maven-enforcer-plugin/) | X | #1539 |
 | Dockerfile     | 1.4.6   | | X | #1191 |
 | Surefire       | 2.22.0  | [3.2.3](https://maven.apache.org/surefire/maven-surefire-plugin/) | X | #1176 |
@@ -91,9 +91,9 @@
 | actions/upload-artifact | 4.4.3   | [4.4.3](https://github.com/actions/upload-artifact/releases) | V | dependabot |
 | tfenv                   | 3.0.0   | [3.0.0](https://github.com/tfutils/tfenv/releases)           | V | |
 | Terraform               | 1.1.9   | [1.10.0](https://developer.hashicorp.com/terraform/install?product_intent=terraform) | X | #1720 |
-| digitalocean/digitalocean |2.28.1 | [2.44.1](https://github.com/digitalocean/terraform-provider-digitalocean/releases) | X | #1723 |
-| vexxhost/uptimerobot    | 0.8.2   | [0.8.2](https://github.com/vexxhost/terraform-provider-uptimerobot/releases) | V |  |
-| wgebis/mailgun          | 0.7.7   | [0.7.7](https://github.com/wgebis/terraform-provider-mailgun/releases) | V | |
+| digitalocean/digitalocean |2.47.0 | [2.47.0](https://github.com/digitalocean/terraform-provider-digitalocean/releases) | V | dependabot |
+| vexxhost/uptimerobot    | 0.8.2   | [0.8.2](https://github.com/vexxhost/terraform-provider-uptimerobot/releases) | V | dependabot |
+| wgebis/mailgun          | 0.7.7   | [0.7.7](https://github.com/wgebis/terraform-provider-mailgun/releases) | V | dependabot |
 | Ansible                 | 2.10.17 | [11.0.0](https://pypi.org/project/ansible/)           | X | #1531 |
 | community.general       | 1.3.6   | [10.0.1](https://galaxy.ansible.com/ui/repo/published/community/general/) | X | require Ansible >= 2.15.0 |
 | ansible.posix           | 1.1.1   | [1.6.2](https://galaxy.ansible.com/ui/repo/published/ansible/posix/) | X | require Ansible >= 2.15.0 |
