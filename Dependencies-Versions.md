@@ -59,7 +59,7 @@
 | Wiremock       | 8.0.0   | [8.0.0](https://github.com/ipastusi/wiremock-maven-plugin/releases) | X | #1643 has dependency on `wiremock-jre8`; 8.0.0 requires JDK11 |
 | Enforcer       | 3.0.0-M3| [3.5.0](https://github.com/apache/maven-enforcer/releases) | X | #1539 |
 | Dockerfile     | 1.4.6   | | X | #1191 |
-| Surefire       | 2.22.0  | [3.2.3](https://maven.apache.org/surefire/maven-surefire-plugin/) | X | #1176 |
+| Surefire       | 2.22.0  | [3.5.2](https://github.com/apache/maven-surefire/releases) | X | #1176 |
 | Frontend       | 1.7.6   | [1.15.0](https://github.com/eirslett/frontend-maven-plugin/releases) | X | #1179 |
 | native2ascii   | 2.0.1   | [2.1.0](https://github.com/mojohaus/native2ascii-maven-plugin/releases) | X | planned for removal afterm JDK9 update |
 | License        | 3.0     | [4.3](https://github.com/mathieucarbou/license-maven-plugin/releases) | X |       |
