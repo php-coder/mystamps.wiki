@@ -36,7 +36,7 @@
 | robotframework-seleniumlibrary | 3.141.59.26535 | [4.0.0](https://github.com/MarketSquare/robotframework-seleniumlibrary-java/releases) | X | |
 | Selenium           | 3.141.59       | [4.16.1](https://www.selenium.dev/downloads/)                              | X | used indirectly |
 | Wiremock           | 2.35.1         | [3.3.1](https://github.com/wiremock/wiremock/releases)                     | X | #1643 |
-| HtmlUnit           | 2.46.0         | [3.9.0](https://htmlunit.sourceforge.io/)                                  | X | #1519 #1558 #1598 |
+| HtmlUnit           | 2.70.0         | [3.9.0](https://htmlunit.sourceforge.io/)                                  | X | #1558 #1598 |
 | cglib-nodep        | 2.2.2          | [3.3.0](https://github.com/cglib/cglib/releases)                           | X | used indirectly |
 | spring-test-context-cache-limiter | boot2-v1.2 | [boot2-v1.2](https://mvnrepository.com/artifact/com.teketik/spring-test-context-cache-limiter) | V | no version for Spring Boot 3 |
 | datagen            | 2.5.1          | [2.5.1](https://github.com/qala-io/datagen/releases)                       | V | planned for removal |
