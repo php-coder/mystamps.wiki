@@ -92,7 +92,7 @@
 | actions/upload-artifact | 4.4.3   | [4.4.3](https://github.com/actions/upload-artifact/releases) | V | dependabot |
 | tfenv                   | 3.0.0   | [3.0.0](https://github.com/tfutils/tfenv/releases)           | V | |
 | Terraform               | 1.10.5  | [1.10.5](https://developer.hashicorp.com/terraform/install?product_intent=terraform) | V | |
-| digitalocean/digitalocean |2.48.1 | [2.48.1](https://github.com/digitalocean/terraform-provider-digitalocean/releases) | V | dependabot |
+| digitalocean/digitalocean |2.48.2 | [2.48.2](https://github.com/digitalocean/terraform-provider-digitalocean/releases) | V | dependabot |
 | vexxhost/uptimerobot    | 0.8.2   | [0.8.2](https://github.com/vexxhost/terraform-provider-uptimerobot/releases) | V | dependabot |
 | wgebis/mailgun          | 0.7.7   | [0.7.7](https://github.com/wgebis/terraform-provider-mailgun/releases) | V | dependabot |
 | Ansible                 | 2.10.17 | [11.0.0](https://pypi.org/project/ansible/)           | X | #1531 #1737 |
