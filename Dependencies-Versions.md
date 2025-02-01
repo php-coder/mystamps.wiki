@@ -88,7 +88,7 @@
 | ----------------------- | ------- | -----------------| ----------- | ------- |
 | actions/cache           | 4.1.2   | [4.1.2](https://github.com/actions/cache/releases)           | V | dependabot |
 | actions/checkout        | 4.2.2   | [4.2.2](https://github.com/actions/checkout/releases)        | V | dependabot |
-| actions/setup-java      | 4.5.0   | [4.5.0](https://github.com/actions/setup-java/releases)      | V | dependabot |
+| actions/setup-java      | 4.7.0   | [4.7.0](https://github.com/actions/setup-java/releases)      | V | dependabot |
 | actions/upload-artifact | 4.4.3   | [4.4.3](https://github.com/actions/upload-artifact/releases) | V | dependabot |
 | tfenv                   | 3.0.0   | [3.0.0](https://github.com/tfutils/tfenv/releases)           | V | |
 | Terraform               | 1.10.5  | [1.10.5](https://developer.hashicorp.com/terraform/install?product_intent=terraform) | V | |
