@@ -7,7 +7,7 @@
 | Spring Security     | 5.3.13.RELEASE | [6.2.0.RELEASE](https://spring.io/projects/spring-security#support)  | X |         |
 | Thymeleaf           | 3.0.11.RELEASE | [3.1.2.RELEASE](https://www.thymeleaf.org/download.html)             | X | #1480 #1554 |
 | Hibernate Validator | 6.1.7.Final    | [8.0.1.Final](https://hibernate.org/validator/releases/)             | X | #1528 #1569 dependabot: only patch releases |
-| Liquibase           | 4.26.0         | [4.31.1](https://www.liquibase.com/download)                         | X | dependabot #1739 |
+| Liquibase           | 4.31.1         | [4.31.1](https://www.liquibase.com/download)                         | V | dependabot |
 | H2                  | 2.2.224        | [2.2.232](https://www.h2database.com/html/download.html)             | X | dependabot #1710 requires JDK 11 |
 | Togglz              | 2.0.1.RELEASE  | [4.4.0](https://github.com/togglz/togglz/releases)                   | X | #1460 #1644 |
 | thymeleaf-extras-togglz|2.0.1.RELEASE| [2.0.1.RELEASE](https://github.com/heneke/thymeleaf-extras-togglz)   | V |         |
@@ -77,16 +77,16 @@
 | selectize.js | 0.13.3  | [0.15.2](https://github.com/selectize/selectize.js/releases) | X | #1587 |
 | Bootstrap    | 3.4.1   | [5.3.3](https://github.com/twbs/bootstrap/releases) | X | #1209 #1667 |
 | React        | 16.8.6  | [18.2.0](https://github.com/facebook/react/releases) | X | #1188 planned for removal |
-| axios        | 0.19.2  | [1.6.2](https://github.com/axios/axios/releases) | X | #1497 |
+| axios        | 0.19.2  | [1.6.2](https://github.com/axios/axios/releases) | X | #1497 planned for removal |
 | jQuery       | 1.9.1   | [3.7.1](https://jquery.com/download/) | X | #1211 planned for removal |
-| NodeJS       | 10.16.0 | [20.10.0 LTS / 21.4.0](https://nodejs.org/en) | X | #1442 |
+| NodeJS       | 10.16.0 | [20.10.0 LTS / 21.4.0](https://nodejs.org/en) | X | #1442 planned for removal |
 
 
 ## CI Dependencies
 
 | Name                    | Version | Upstream Version | Up-to-date? | Comment |
 | ----------------------- | ------- | -----------------| ----------- | ------- |
-| actions/cache           | 4.1.2   | [4.1.2](https://github.com/actions/cache/releases)           | V | dependabot |
+| actions/cache           | 4.2.1   | [4.2.1](https://github.com/actions/cache/releases)           | V | dependabot |
 | actions/checkout        | 4.2.2   | [4.2.2](https://github.com/actions/checkout/releases)        | V | dependabot |
 | actions/setup-java      | 4.7.0   | [4.7.0](https://github.com/actions/setup-java/releases)      | V | dependabot |
 | actions/upload-artifact | 4.4.3   | [4.4.3](https://github.com/actions/upload-artifact/releases) | V | dependabot |
