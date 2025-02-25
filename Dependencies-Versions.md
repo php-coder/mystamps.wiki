@@ -54,7 +54,7 @@
 | Maven          | 3.6.3   | [3.9.9](https://github.com/apache/maven/releases)                    | X | #1542 |
 | Maven Wrapper  | 0.5.5   | ? | ? | |
 | Resources      | 3.2.0   | [3.3.1](https://maven.apache.org/plugins/maven-resources-plugin/) | X | #1592 used indirectly |
-| Compiler       | 3.12.1  | [3.12.1](https://maven.apache.org/plugins/maven-compiler-plugin/) | X | dependabot |
+| Compiler       | 3.14.0  | [3.14.0](https://maven.apache.org/plugins/maven-compiler-plugin/) | V | dependabot |
 | Clean          | 3.0.0   | [3.3.2](https://maven.apache.org/plugins/maven-clean-plugin/)     | X | used indirectly |
 | RobotFramework | 1.7.2   | | X | #1524 #1535 #1571 #1597 #1642 |
 | Wiremock       | 8.0.0   | [8.0.0](https://github.com/ipastusi/wiremock-maven-plugin/releases) | X | #1643 has dependency on `wiremock-jre8`; 8.0.0 requires JDK11 |
