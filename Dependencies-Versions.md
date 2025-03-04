@@ -94,8 +94,8 @@
 | Terraform               | 1.11.0  | [1.11.0](https://developer.hashicorp.com/terraform/install?product_intent=terraform) | V | only manual updates |
 | digitalocean/digitalocean |2.49.0 | [2.49.0](https://github.com/digitalocean/terraform-provider-digitalocean/releases) | V | dependabot |
 | vexxhost/uptimerobot    | 0.8.2   | [0.8.2](https://github.com/vexxhost/terraform-provider-uptimerobot/releases) | V | dependabot |
-| wgebis/mailgun          | 0.7.7   | [0.7.7](https://github.com/wgebis/terraform-provider-mailgun/releases) | V | dependabot |
-| Ansible                 | 2.10.17 | [11.0.0](https://pypi.org/project/ansible/)           | X | #1531 #1737 |
+| wgebis/mailgun          | 0.7.7   | [0.7.7](https://github.com/wgebis/terraform-provider-mailgun/releases)    | V | dependabot |
+| Ansible                 | 3.4.0   | [11.0.0](https://pypi.org/project/ansible/)                               | X | #1737 |
 | community.general       | 1.3.6   | [10.0.1](https://galaxy.ansible.com/ui/repo/published/community/general/) | X | require Ansible >= 2.15.0 |
 | ansible.posix           | 1.1.1   | [1.6.2](https://galaxy.ansible.com/ui/repo/published/ansible/posix/) | X | require Ansible >= 2.15.0 |
 | pdd                     | 0.24.0  | [0.24.0](https://github.com/cqfn/pdd/releases) | V | |
