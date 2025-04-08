@@ -90,8 +90,8 @@
 | actions/checkout        | 4.2.2   | [4.2.2](https://github.com/actions/checkout/releases)        | V | dependabot |
 | actions/setup-java      | 4.7.0   | [4.7.0](https://github.com/actions/setup-java/releases)      | V | dependabot |
 | actions/upload-artifact | 4.4.3   | [4.4.3](https://github.com/actions/upload-artifact/releases) | V | dependabot |
-| tfenv                   | 3.0.0   | [3.0.0](https://github.com/tfutils/tfenv/releases)           | V | |
-| Terraform               | 1.11.0  | [1.11.0](https://developer.hashicorp.com/terraform/install?product_intent=terraform) | V | only manual updates |
+| jdx/mise-action         | 2.1.11  | [2.1.11](https://github.com/jdx/mise-action/releases) | V | dependabot |
+| Terraform               | 1.11.3  | [1.11.3](https://developer.hashicorp.com/terraform/install?product_intent=terraform) | V | UPDATES MANUALLY |
 | digitalocean/digitalocean |2.49.0 | [2.49.0](https://github.com/digitalocean/terraform-provider-digitalocean/releases) | V | dependabot |
 | vexxhost/uptimerobot    | 0.8.2   | [0.8.2](https://github.com/vexxhost/terraform-provider-uptimerobot/releases) | V | dependabot |
 | wgebis/mailgun          | 0.7.7   | [0.7.7](https://github.com/wgebis/terraform-provider-mailgun/releases)    | V | dependabot |
@@ -99,6 +99,7 @@
 | community.general       | 1.3.6   | [10.0.1](https://galaxy.ansible.com/ui/repo/published/community/general/) | X | require Ansible >= 2.15.0 |
 | ansible.posix           | 1.1.1   | [1.6.2](https://galaxy.ansible.com/ui/repo/published/ansible/posix/) | X | require Ansible >= 2.15.0 |
 | pdd                     | 0.24.0  | [0.24.0](https://github.com/cqfn/pdd/releases) | V | |
+| mise                    | 2025.4.0| [2025.4.0](https://github.com/jdx/mise/releases) | V | UPDATES MANUALLY |
 
 ## Server Dependencies
 
