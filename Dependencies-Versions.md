@@ -20,7 +20,7 @@
 | thumbnailator       | 0.4.20         | [0.4.20](https://github.com/coobird/thumbnailator/releases)         | V | dependabot |
 | commons-lang3       | 3.17.0         | [3.17.0](https://commons.apache.org/proper/commons-lang/)           | V | dependabot |
 | commons-text        | 1.12.0         | [1.12.0](https://commons.apache.org/proper/commons-text/)           | V | dependabot |
-| jsoup               | 1.18.3         | [1.18.3](https://jsoup.org/news/)                                   | V | dependabot |
+| jsoup               | 1.20.1         | [1.20.1](https://jsoup.org/news/)                                   | V | dependabot |
 | slf4j               | 1.7.36         | [2.0.16](https://www.slf4j.org/download.html)                       | X | |
 | javax.servlet-api   | 4.0.1          | | | used indirectly |
 | Lombok              | 1.18.36        | [1.18.36](https://projectlombok.org/download)                       | V | dependabot |
@@ -90,10 +90,10 @@
 | actions/checkout        | 4.2.2   | [4.2.2](https://github.com/actions/checkout/releases)        | V | dependabot |
 | actions/setup-java      | 4.7.0   | [4.7.0](https://github.com/actions/setup-java/releases)      | V | dependabot |
 | actions/upload-artifact | 4.4.3   | [4.4.3](https://github.com/actions/upload-artifact/releases) | V | dependabot |
-| jdx/mise-action         | 2.1.11  | [2.1.11](https://github.com/jdx/mise-action/releases) | V | dependabot |
-| mise                    | 2025.4.1| [2025.4.0](https://github.com/jdx/mise/releases) | V | UPDATES MANUALLY |
-| Terraform               | 1.11.4  | [1.11.3](https://developer.hashicorp.com/terraform/install?product_intent=terraform) | V | UPDATES MANUALLY |
-| digitalocean/digitalocean |2.49.0 | [2.49.0](https://github.com/digitalocean/terraform-provider-digitalocean/releases) | V | dependabot |
+| jdx/mise-action         | 2.2.1   | [2.2.1](https://github.com/jdx/mise-action/releases) | V | dependabot |
+| mise                    | 2025.4.8| [2025.4.8](https://github.com/jdx/mise/releases) | V | UPDATES MANUALLY |
+| Terraform               | 1.11.4  | [1.11.4](https://developer.hashicorp.com/terraform/install?product_intent=terraform) | V | UPDATES MANUALLY |
+| digitalocean/digitalocean |2.52.0 | [2.52.0](https://github.com/digitalocean/terraform-provider-digitalocean/releases) | V | dependabot |
 | vexxhost/uptimerobot    | 0.8.2   | [0.8.2](https://github.com/vexxhost/terraform-provider-uptimerobot/releases) | V | dependabot |
 | wgebis/mailgun          | 0.7.7   | [0.7.7](https://github.com/wgebis/terraform-provider-mailgun/releases)    | V | dependabot |
 | Ansible                 | 3.4.0   | [11.0.0](https://pypi.org/project/ansible/)                               | X | #1737 |
