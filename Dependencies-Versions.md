@@ -24,7 +24,6 @@
 | slf4j               | 1.7.36         | [2.0.16](https://www.slf4j.org/download.html)                       | X | |
 | javax.servlet-api   | 4.0.1          | | | used indirectly |
 | Lombok              | 1.18.36        | [1.18.36](https://projectlombok.org/download)                       | V | dependabot |
-| Jetty               | 9.4.19.v20190610| [12.0.4](https://eclipse.dev/jetty/download.php)                   | X | consider using provided version |
 
 
 ## Testing Dependencies
